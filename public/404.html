@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>HabiTag</title>
+    <!--
+      GitHub Pages has no server-side rewrites, so a direct load or refresh on a
+      deep link (e.g. /habitag/gurgaon/dlf-phase-1) 404s here instead of reaching
+      React Router. This encodes the intended path into a query string and
+      redirects to the real index.html, which decodes it back before mounting.
+      Adapted from the well-known spa-github-pages pattern (rafgraph).
+    -->
+    <script>
+      var segmentsToKeep = 1; // keep "/habitag" as the app's base path
+      var l = window.location;
+      var path = l.pathname.split('/').slice(0, 1 + segmentsToKeep).join('/');
+      var rest = l.pathname.slice(path.length);
+      l.replace(
+        l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+          path + '/?redirect=' + encodeURIComponent(rest + l.search + l.hash),
+      );
+    </script>
+  </head>
+  <body></body>
+</html>
