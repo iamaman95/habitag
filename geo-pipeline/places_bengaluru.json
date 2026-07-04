@@ -1,0 +1,5816 @@
+[
+ {
+  "name": "Vidyaranyapura",
+  "lon": 77.5577315,
+  "lat": 13.0766407,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Domlur",
+  "lon": 77.6381958,
+  "lat": 12.9624669,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kodihalli",
+  "lon": 77.6479018,
+  "lat": 12.9628452,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Whitefield",
+  "lon": 77.7497448,
+  "lat": 12.9696365,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Brookefield",
+  "lon": 77.717936,
+  "lat": 12.9652094,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Srirampura",
+  "lon": 77.6196815,
+  "lat": 13.0660294,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "R K Hegde Nagara",
+  "lon": 77.6333905,
+  "lat": 13.0720352,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Shabarinagara",
+  "lon": 77.6379402,
+  "lat": 13.0713622,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kothanur",
+  "lon": 77.6493895,
+  "lat": 13.0613601,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Geddalahalli",
+  "lon": 77.6446688,
+  "lat": 13.0486343,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Chikkabyrathi",
+  "lon": 77.6495031,
+  "lat": 13.0553214,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Byrathi",
+  "lon": 77.6520993,
+  "lat": 13.0563529,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Seshadripuram",
+  "lon": 77.5753419,
+  "lat": 12.9931876,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Malleswaram",
+  "lon": 77.5703253,
+  "lat": 13.0027353,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sampangirama Nagar",
+  "lon": 77.5922609,
+  "lat": 12.9664555,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shanti Nagar",
+  "lon": 77.5924278,
+  "lat": 12.9555367,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Shivajinagar",
+  "lon": 77.6054496,
+  "lat": 12.9855286,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Gandhinagar",
+  "lon": 77.5800313,
+  "lat": 12.9771534,
+  "place_type": "suburb"
+ },
+ {
+  "name": "VV Puram",
+  "lon": 77.5761103,
+  "lat": 12.9531831,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Jayanagar",
+  "lon": 77.5824229,
+  "lat": 12.9292731,
+  "place_type": "suburb"
+ },
+ {
+  "name": "JP Nagar",
+  "lon": 77.5866067,
+  "lat": 12.9096941,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Banashankari 2nd Stage",
+  "lon": 77.5637191,
+  "lat": 12.9268667,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Chamarajapete",
+  "lon": 77.5629161,
+  "lat": 12.9584184,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sriramapuram",
+  "lon": 77.5638092,
+  "lat": 12.9909874,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Rajajinagar",
+  "lon": 77.554883,
+  "lat": 12.9882338,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Vijaya Nagar",
+  "lon": 77.5354092,
+  "lat": 12.9663993,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Hampi Nagar",
+  "lon": 77.5358407,
+  "lat": 12.9609115,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Mavalli",
+  "lon": 77.5819643,
+  "lat": 12.9528478,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Madiwala",
+  "lon": 77.617629,
+  "lat": 12.9238149,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Koramangala",
+  "lon": 77.624081,
+  "lat": 12.9357366,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Adugodi",
+  "lon": 77.6088867,
+  "lat": 12.9440234,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Wilson Garden",
+  "lon": 77.5968273,
+  "lat": 12.9489339,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Austin Town",
+  "lon": 77.6152935,
+  "lat": 12.9612736,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Ashok Nagar",
+  "lon": 77.6092319,
+  "lat": 12.9694359,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Viveknagar",
+  "lon": 77.6231374,
+  "lat": 12.9529247,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ejipura",
+  "lon": 77.6274776,
+  "lat": 12.945245,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Cubbonpet",
+  "lon": 77.5852286,
+  "lat": 12.9684991,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Old Tharagupete",
+  "lon": 77.576627,
+  "lat": 12.967815,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sultanpete",
+  "lon": 77.5738753,
+  "lat": 12.9699379,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ranasingpete",
+  "lon": 77.5724588,
+  "lat": 12.9675442,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chikkapete",
+  "lon": 77.5756901,
+  "lat": 12.9697837,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Balepet",
+  "lon": 77.5759323,
+  "lat": 12.9731178,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kalasipalyam",
+  "lon": 77.5768148,
+  "lat": 12.958189,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Marenahalli",
+  "lon": 77.5916651,
+  "lat": 12.9182594,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Basavanagudi",
+  "lon": 77.5755021,
+  "lat": 12.9417261,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Benson Town",
+  "lon": 77.6036815,
+  "lat": 12.997343,
+  "place_type": "quarter"
+ },
+ {
+  "name": "RT Nagar",
+  "lon": 77.595715,
+  "lat": 13.0227204,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Ganga Nagar",
+  "lon": 77.5883569,
+  "lat": 13.0232471,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Frazer Town",
+  "lon": 77.6136744,
+  "lat": 12.9975851,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Cox Town",
+  "lon": 77.6239259,
+  "lat": 12.9954832,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Richards Town",
+  "lon": 77.6170601,
+  "lat": 13.0042369,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Yelahanka",
+  "lon": 77.5963454,
+  "lat": 13.1006982,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Mathikere",
+  "lon": 77.5581786,
+  "lat": 13.0333587,
+  "place_type": "suburb"
+ },
+ {
+  "name": "BEL Colony",
+  "lon": 77.5539052,
+  "lat": 13.0470701,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jalahalli",
+  "lon": 77.5483803,
+  "lat": 13.0464531,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kalkere",
+  "lon": 77.6738079,
+  "lat": 13.0350897,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jayantinagara",
+  "lon": 77.6659373,
+  "lat": 13.0276391,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Marathahalli",
+  "lon": 77.6984163,
+  "lat": 12.9552572,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Ashwath Nagar",
+  "lon": 77.7031243,
+  "lat": 12.9582555,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ananda Nagara",
+  "lon": 77.7005306,
+  "lat": 12.9610371,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Doddanekundi",
+  "lon": 77.6964768,
+  "lat": 12.9713194,
+  "place_type": "quarter"
+ },
+ {
+  "name": "KR Puram",
+  "lon": 77.695935,
+  "lat": 13.007516,
+  "place_type": "suburb"
+ },
+ {
+  "name": "ITI Colony",
+  "lon": 77.6870604,
+  "lat": 13.0090688,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Ramamurthy Nagar",
+  "lon": 77.6777817,
+  "lat": 13.0120218,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kasturi Nagar",
+  "lon": 77.6603231,
+  "lat": 13.0044979,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Poojappa Layout",
+  "lon": 77.6435238,
+  "lat": 13.0347892,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Babusabpalya",
+  "lon": 77.650469,
+  "lat": 13.0283523,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "GNR Gardens",
+  "lon": 77.6463658,
+  "lat": 13.0299462,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Baiyyappanahalli",
+  "lon": 77.6533197,
+  "lat": 12.9963408,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Banaswadi",
+  "lon": 77.6518539,
+  "lat": 13.0141618,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Yeswanthpur",
+  "lon": 77.5530824,
+  "lat": 13.0221838,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Nandini Layout",
+  "lon": 77.5348261,
+  "lat": 13.0119743,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Bommanahalli",
+  "lon": 77.6239038,
+  "lat": 12.9089453,
+  "place_type": "quarter"
+ },
+ {
+  "name": "BTM Layout",
+  "lon": 77.6102821,
+  "lat": 12.9140008,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Puttenahalli",
+  "lon": 77.5806991,
+  "lat": 12.895432,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Padmanabha Nagar",
+  "lon": 77.5560752,
+  "lat": 12.916279,
+  "place_type": "quarter"
+ },
+ {
+  "name": "ISRO Layout",
+  "lon": 77.5573828,
+  "lat": 12.8974283,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kumaraswamy Layout",
+  "lon": 77.5595021,
+  "lat": 12.9067683,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Rajarajeshwari Nagar",
+  "lon": 77.5155224,
+  "lat": 12.9274413,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Jnana Bharathi",
+  "lon": 77.5112326,
+  "lat": 12.9433485,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Goragunte Palya",
+  "lon": 77.5373998,
+  "lat": 13.0267718,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Indiranagar",
+  "lon": 77.6404672,
+  "lat": 12.9732913,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Iblur",
+  "lon": 77.6633431,
+  "lat": 12.922544,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Bellanduru",
+  "lon": 77.6770417,
+  "lat": 12.9292114,
+  "place_type": "suburb"
+ },
+ {
+  "name": "HSR Layout",
+  "lon": 77.6388622,
+  "lat": 12.9116225,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Anjanapura",
+  "lon": 77.5540587,
+  "lat": 12.8601312,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Okalipuram",
+  "lon": 77.5660317,
+  "lat": 12.9832823,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Ramachandra Pura",
+  "lon": 77.5622224,
+  "lat": 12.9851843,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kengeri",
+  "lon": 77.4842926,
+  "lat": 12.9229728,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Jayamahal Extension",
+  "lon": 77.5969579,
+  "lat": 13.0011064,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Neelasandra",
+  "lon": 77.6140918,
+  "lat": 12.9521793,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Rajendranagar",
+  "lon": 77.6174963,
+  "lat": 12.9466371,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Austin Town BDA Layout",
+  "lon": 77.6153858,
+  "lat": 12.9566722,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shanthala Nagar",
+  "lon": 77.5994394,
+  "lat": 12.9714173,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Sadashivanagar",
+  "lon": 77.5808641,
+  "lat": 13.0110193,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Subrahmanya Nagar",
+  "lon": 77.557942,
+  "lat": 13.0039052,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Guttahalli",
+  "lon": 77.5803858,
+  "lat": 13.0004165,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Vasanth Nagar",
+  "lon": 77.591459,
+  "lat": 12.9921738,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Bismillah Nagar",
+  "lon": 77.6033847,
+  "lat": 12.9263385,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "NAL Layout",
+  "lon": 77.5988922,
+  "lat": 12.9253908,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Canara Bank Colony",
+  "lon": 77.5908939,
+  "lat": 12.9311905,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tilak Nagar",
+  "lon": 77.5947124,
+  "lat": 12.9275876,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jayanagar 8th Block",
+  "lon": 77.5776307,
+  "lat": 12.9197152,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Jayanagar 4th Block",
+  "lon": 77.5835041,
+  "lat": 12.9265737,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Jayanagar 5th Block",
+  "lon": 77.583381,
+  "lat": 12.9196037,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Jayanagar 7th Block",
+  "lon": 77.5775504,
+  "lat": 12.9254648,
+  "place_type": "quarter"
+ },
+ {
+  "name": "IAS Officers Colony",
+  "lon": 77.611496,
+  "lat": 12.9115924,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jayanagar 4T Block",
+  "lon": 77.5922433,
+  "lat": 12.9237881,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Jayanagar 9th Block",
+  "lon": 77.5921272,
+  "lat": 12.9189992,
+  "place_type": "quarter"
+ },
+ {
+  "name": "JP Nagar 1st Phase",
+  "lon": 77.5798871,
+  "lat": 12.9119148,
+  "place_type": "quarter"
+ },
+ {
+  "name": "JP Nagar 2nd Phase",
+  "lon": 77.5905671,
+  "lat": 12.9118413,
+  "place_type": "quarter"
+ },
+ {
+  "name": "JP Nagar 3rd Phase",
+  "lon": 77.5976188,
+  "lat": 12.9117853,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Koramangala 2nd Block",
+  "lon": 77.6242433,
+  "lat": 12.9243692,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MS Palaya",
+  "lon": 77.5468052,
+  "lat": 13.0828609,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kammagondanahalli",
+  "lon": 77.5354745,
+  "lat": 13.0620306,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Doddabomasandra",
+  "lon": 77.5585125,
+  "lat": 13.0627536,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Indiranagar 1st Stage",
+  "lon": 77.6391534,
+  "lat": 12.979342,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Indiranagar 2nd Stage",
+  "lon": 77.63869,
+  "lat": 12.9770856,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Motappanapalya",
+  "lon": 77.6388731,
+  "lat": 12.9731648,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jeevan Bhima Nagar",
+  "lon": 77.6568367,
+  "lat": 12.9678074,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Domlur 1st Stage",
+  "lon": 77.6377909,
+  "lat": 12.959142,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "New Thippasandra",
+  "lon": 77.6536931,
+  "lat": 12.9736956,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vimanapura",
+  "lon": 77.6635462,
+  "lat": 12.96218,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Murugeshpalaya",
+  "lon": 77.6575713,
+  "lat": 12.9561284,
+  "place_type": "quarter"
+ },
+ {
+  "name": "NR Colony",
+  "lon": 77.6567503,
+  "lat": 12.9617767,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Konena Agrahara",
+  "lon": 77.6623373,
+  "lat": 12.9586061,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Cooke Town",
+  "lon": 77.6251814,
+  "lat": 13.0021998,
+  "place_type": "quarter"
+ },
+ {
+  "name": "RMV 2nd Stage",
+  "lon": 77.5695288,
+  "lat": 13.0360109,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Hebbal",
+  "lon": 77.5919,
+  "lat": 13.0382184,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sanjay Nagara",
+  "lon": 77.577971,
+  "lat": 13.0364992,
+  "place_type": "quarter"
+ },
+ {
+  "name": "RMV 2nd Stage 2nd Block",
+  "lon": 77.5750273,
+  "lat": 13.0287429,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sundar Nagar",
+  "lon": 77.5588323,
+  "lat": 13.0405384,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sahakaranagara",
+  "lon": 77.5858824,
+  "lat": 13.0629067,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Arkavathy Layout",
+  "lon": 77.621897,
+  "lat": 13.067129,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Arkavathy Layout 7th Block",
+  "lon": 77.6098227,
+  "lat": 13.0747163,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arkavathy Layout 1st Block",
+  "lon": 77.6083207,
+  "lat": 13.0840392,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jakkur",
+  "lon": 77.6068938,
+  "lat": 13.0784743,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Arkavathy Layout 3rd Block",
+  "lon": 77.6203434,
+  "lat": 13.0757551,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MCECHS Layout",
+  "lon": 77.6152451,
+  "lat": 13.0725802,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Telecom Layout",
+  "lon": 77.6154768,
+  "lat": 13.0691775,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hanumanthanagar",
+  "lon": 77.6692734,
+  "lat": 13.0606148,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Agara",
+  "lon": 77.6468085,
+  "lat": 13.0386734,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chelekere",
+  "lon": 77.6424998,
+  "lat": 13.0286557,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kalyan Nagar",
+  "lon": 77.6403368,
+  "lat": 13.0221416,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Shree Vinayaka Layout",
+  "lon": 77.7004245,
+  "lat": 13.0115433,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dooravaninagar",
+  "lon": 77.6704866,
+  "lat": 13.0074103,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Lower Palace Orchard",
+  "lon": 77.5797506,
+  "lat": 13.0043153,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Uttarahalli",
+  "lon": 77.5455438,
+  "lat": 12.9055682,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Ullalu",
+  "lon": 77.4797902,
+  "lat": 12.9583897,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Mahadevapura",
+  "lon": 77.6897334,
+  "lat": 12.9912395,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kanaka Nagar",
+  "lon": 77.6082063,
+  "lat": 13.0374105,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "HMT Watch Factory Colony",
+  "lon": 77.5324669,
+  "lat": 13.0466974,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vinayaka Nagar B Block",
+  "lon": 77.658947,
+  "lat": 12.9545209,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "CNR Layout",
+  "lon": 77.6524936,
+  "lat": 13.0252226,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Malappa Layout",
+  "lon": 77.6511525,
+  "lat": 13.0270728,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bank Avenue Colony",
+  "lon": 77.6527986,
+  "lat": 13.0225678,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hennur Gardens",
+  "lon": 77.6432902,
+  "lat": 13.0376905,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sri Krishna Nagar",
+  "lon": 77.6535472,
+  "lat": 13.0775838,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Post & Telegraph Layout",
+  "lon": 77.6580404,
+  "lat": 13.0247314,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mohan Kumar Nagar",
+  "lon": 77.5511385,
+  "lat": 13.0310241,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gokula",
+  "lon": 77.5562302,
+  "lat": 13.040969,
+  "place_type": "quarter"
+ },
+ {
+  "name": "MSR Nagar",
+  "lon": 77.5668197,
+  "lat": 13.0333103,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Peenya 2nd Stage",
+  "lon": 77.5129632,
+  "lat": 13.0283168,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "C V Raman Nagar",
+  "lon": 77.6649767,
+  "lat": 12.9856478,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Raghavendra Colony",
+  "lon": 77.5275223,
+  "lat": 13.0645499,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Cottonpete",
+  "lon": 77.5658857,
+  "lat": 12.9656327,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prakruthi Township",
+  "lon": 77.6521533,
+  "lat": 13.0308767,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "High Grounds",
+  "lon": 77.5830766,
+  "lat": 12.9865133,
+  "place_type": "quarter"
+ },
+ {
+  "name": "L.R. Nagar 1st Stage",
+  "lon": 77.6156693,
+  "lat": 12.9498455,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "L.R. Nagar 2nd Stage",
+  "lon": 77.6174553,
+  "lat": 12.9496935,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ambedkar Nagar",
+  "lon": 77.6184873,
+  "lat": 12.9490851,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Goripalya",
+  "lon": 77.5494998,
+  "lat": 12.9629437,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hosahalli",
+  "lon": 77.5427797,
+  "lat": 12.9690686,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "AECS Layout",
+  "lon": 77.7130369,
+  "lat": 12.964118,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Hosakerehalli",
+  "lon": 77.5378332,
+  "lat": 12.9301881,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kasturibai Nagar",
+  "lon": 77.5512728,
+  "lat": 12.9541051,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Domlur 2nd Stage",
+  "lon": 77.6383676,
+  "lat": 12.9640664,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vannarapete",
+  "lon": 77.6176375,
+  "lat": 12.9599932,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bapuji Nagar",
+  "lon": 77.5402492,
+  "lat": 12.9556699,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Ganapathy Nagar",
+  "lon": 77.5396256,
+  "lat": 12.9463411,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Girinagar",
+  "lon": 77.5444995,
+  "lat": 12.9401439,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Byataranyapura",
+  "lon": 77.5413592,
+  "lat": 12.9476325,
+  "place_type": "quarter"
+ },
+ {
+  "name": "KHR Colony",
+  "lon": 77.5354516,
+  "lat": 12.9466873,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Defence Colony",
+  "lon": 77.6435315,
+  "lat": 12.976171,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Someshwaranagar",
+  "lon": 77.5921346,
+  "lat": 12.9420915,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nanjappa Garden",
+  "lon": 77.6504121,
+  "lat": 13.0234077,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gunjur",
+  "lon": 77.7361016,
+  "lat": 12.9209772,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Balagere",
+  "lon": 77.7280705,
+  "lat": 12.9377243,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Varthur",
+  "lon": 77.746988,
+  "lat": 12.9406508,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Bhuvaneshwari Nagar",
+  "lon": 77.5493787,
+  "lat": 12.9232498,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ittamadu",
+  "lon": 77.5444573,
+  "lat": 12.9250047,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "AGS Layout",
+  "lon": 77.5340498,
+  "lat": 12.9127651,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hanumantha Nagar",
+  "lon": 77.5635429,
+  "lat": 12.940641,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Katriguppe",
+  "lon": 77.5488835,
+  "lat": 12.9280952,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "HMT Layout",
+  "lon": 77.5921251,
+  "lat": 13.0276524,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "VV Nagar",
+  "lon": 77.5950711,
+  "lat": 13.0279472,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "St. Thomas Town",
+  "lon": 77.6224071,
+  "lat": 13.0065573,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Avalahalli",
+  "lon": 77.5402044,
+  "lat": 12.9437456,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Sector A",
+  "lon": 77.586453,
+  "lat": 13.0968434,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yelahanka New Town",
+  "lon": 77.5811889,
+  "lat": 13.0978039,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Sector B",
+  "lon": 77.581801,
+  "lat": 13.0982811,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "4th Phase",
+  "lon": 77.575315,
+  "lat": 13.1048382,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "5th Phase",
+  "lon": 77.5714776,
+  "lat": 13.1051471,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Judicial Layout",
+  "lon": 77.5860438,
+  "lat": 13.0837692,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Jagadish Nagar",
+  "lon": 77.6648221,
+  "lat": 12.9682545,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Immadihalli",
+  "lon": 77.762046,
+  "lat": 12.9663991,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Valmiki Nagar",
+  "lon": 77.55459,
+  "lat": 12.9567265,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vakil Marina Layout",
+  "lon": 77.6176267,
+  "lat": 12.9015883,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramagondanahalli",
+  "lon": 77.7405826,
+  "lat": 12.9558969,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Eshwara Layout",
+  "lon": 77.6337669,
+  "lat": 12.9743818,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "LBS Nagar",
+  "lon": 77.6322716,
+  "lat": 12.9764755,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dollars Colony",
+  "lon": 77.5678155,
+  "lat": 13.0413668,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nagashettyhalli",
+  "lon": 77.5736828,
+  "lat": 13.046814,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Bhoopasandra",
+  "lon": 77.5782619,
+  "lat": 13.0420008,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Venkatpura",
+  "lon": 77.6344738,
+  "lat": 12.9225582,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "ST Bed Layout",
+  "lon": 77.6324307,
+  "lat": 12.9347699,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nagarabhavi",
+  "lon": 77.5130777,
+  "lat": 12.9664182,
+  "place_type": "suburb"
+ },
+ {
+  "name": "NGEF Layout",
+  "lon": 77.5093895,
+  "lat": 12.9592694,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nallurahalli",
+  "lon": 77.7345023,
+  "lat": 12.9696615,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Green Domain Layout",
+  "lon": 77.7148942,
+  "lat": 12.9728468,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Akshaynagar Layout",
+  "lon": 77.6145886,
+  "lat": 12.8731964,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Domlur Village",
+  "lon": 77.635802,
+  "lat": 12.9624344,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Doopanahalli",
+  "lon": 77.6396382,
+  "lat": 12.9674584,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dattatreya Nagara",
+  "lon": 77.5392611,
+  "lat": 12.9265788,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Basaveshwaranagar 2nd Stage",
+  "lon": 77.5385709,
+  "lat": 12.986475,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Halasuru",
+  "lon": 77.6246697,
+  "lat": 12.9778793,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Hoodi",
+  "lon": 77.7162015,
+  "lat": 12.9919033,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Garudacharpalya",
+  "lon": 77.7005156,
+  "lat": 12.993425,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "B. Narayanapura",
+  "lon": 77.6848622,
+  "lat": 12.9980556,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Prashanth Extension",
+  "lon": 77.7489244,
+  "lat": 12.983525,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Carmelaram",
+  "lon": 77.7065133,
+  "lat": 12.9111998,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sitaramapalya",
+  "lon": 77.7164745,
+  "lat": 12.9824429,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Thubarahalli",
+  "lon": 77.7213154,
+  "lat": 12.9547872,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Siddapura",
+  "lon": 77.7309743,
+  "lat": 12.9542596,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kadugodi",
+  "lon": 77.7609716,
+  "lat": 12.9985767,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Pattanduru Agrahara",
+  "lon": 77.733422,
+  "lat": 12.9784752,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Manjunath Nagar",
+  "lon": 77.6543602,
+  "lat": 12.9536329,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "R. Narayanapura",
+  "lon": 77.7415588,
+  "lat": 12.9643292,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yelenahalli",
+  "lon": 77.6159019,
+  "lat": 12.8669074,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Cambridge Layout",
+  "lon": 77.6277757,
+  "lat": 12.9701231,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Udaya Nagar",
+  "lon": 77.6724503,
+  "lat": 12.9963615,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sai Layout",
+  "lon": 77.7522339,
+  "lat": 12.9728917,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tigalarapalya",
+  "lon": 77.7220587,
+  "lat": 12.9933277,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kadugodi Colony",
+  "lon": 77.7497624,
+  "lat": 12.9921197,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maithri Layout",
+  "lon": 77.7559192,
+  "lat": 12.9848621,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Attiguppe",
+  "lon": 77.5291685,
+  "lat": 12.9628474,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Vinayaka Layout",
+  "lon": 77.7521212,
+  "lat": 12.9688091,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pantarapalya",
+  "lon": 77.5285915,
+  "lat": 12.9407019,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Laggere",
+  "lon": 77.5207301,
+  "lat": 13.0108677,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sunkadakatte",
+  "lon": 77.5065272,
+  "lat": 12.995024,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Chandra Layout",
+  "lon": 77.5250913,
+  "lat": 12.9590406,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Pushpagiri Nagar",
+  "lon": 77.5333268,
+  "lat": 12.9297622,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pattanagere",
+  "lon": 77.506701,
+  "lat": 12.9200602,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kamakshipalya",
+  "lon": 77.5226376,
+  "lat": 12.9823617,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Andrahalli",
+  "lon": 77.4830332,
+  "lat": 13.0085936,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kundalahalli",
+  "lon": 77.7187843,
+  "lat": 12.9684441,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kaadubeesanahalli",
+  "lon": 77.6967935,
+  "lat": 12.9395328,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Panathur",
+  "lon": 77.7047541,
+  "lat": 12.9351457,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sorahunase",
+  "lon": 77.7538267,
+  "lat": 12.9472552,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Rajajinagar 1st Block",
+  "lon": 77.5511533,
+  "lat": 13.0031286,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rajajinagar 5th Block",
+  "lon": 77.5518985,
+  "lat": 12.9833269,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rajajinagar 3rd Block",
+  "lon": 77.5526874,
+  "lat": 12.9881787,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Postal Colony",
+  "lon": 77.5771223,
+  "lat": 13.0351918,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "KEB Layout",
+  "lon": 77.5804761,
+  "lat": 13.0309281,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "RMV 2nd Stage 1st Block",
+  "lon": 77.5781101,
+  "lat": 13.0222132,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kaithota",
+  "lon": 77.765051,
+  "lat": 12.9672769,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hagaduru",
+  "lon": 77.7572092,
+  "lat": 12.9662071,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kaveri Nagara",
+  "lon": 77.7052095,
+  "lat": 12.9977886,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Benniganahalli",
+  "lon": 77.6626028,
+  "lat": 12.9949194,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prithvi Layout",
+  "lon": 77.7436455,
+  "lat": 12.977178,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Darga Mohalla",
+  "lon": 77.6731578,
+  "lat": 12.9997859,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maheshwari Nagar",
+  "lon": 77.6907504,
+  "lat": 12.9917803,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "B Chikkanna Layout",
+  "lon": 77.6911122,
+  "lat": 12.9924965,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Saraswathi Nagar",
+  "lon": 77.688917,
+  "lat": 12.991282,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shivaganga Layout",
+  "lon": 77.6900125,
+  "lat": 12.989512,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BTM 2nd Stage",
+  "lon": 77.6188862,
+  "lat": 12.9140788,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Annasandra Palya",
+  "lon": 77.6729865,
+  "lat": 12.963659,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lal Bahadur Shastri Nagar",
+  "lon": 77.6715478,
+  "lat": 12.9678103,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Saraswathi Nagara",
+  "lon": 77.5290026,
+  "lat": 12.9716073,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prashanth Nagar",
+  "lon": 77.5313254,
+  "lat": 12.9776188,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Malagala",
+  "lon": 77.5161012,
+  "lat": 12.9778698,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BCC Layout",
+  "lon": 77.5313329,
+  "lat": 12.955703,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Dasarahalli",
+  "lon": 77.5427194,
+  "lat": 12.9784134,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kaveri Layout",
+  "lon": 77.5268568,
+  "lat": 12.9731025,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "HRBR Layout 2nd Block",
+  "lon": 77.6282108,
+  "lat": 13.0234478,
+  "place_type": "quarter"
+ },
+ {
+  "name": "HRBR Layout 3rd Block",
+  "lon": 77.6347105,
+  "lat": 13.0250556,
+  "place_type": "quarter"
+ },
+ {
+  "name": "GKW Layout",
+  "lon": 77.5284446,
+  "lat": 12.9681052,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "M C Layout",
+  "lon": 77.5353937,
+  "lat": 12.9730957,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Binny Layout",
+  "lon": 77.534246,
+  "lat": 12.9719088,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "ITI Layout",
+  "lon": 77.5016708,
+  "lat": 12.9665733,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "NHCS Layout",
+  "lon": 77.5310839,
+  "lat": 12.9725171,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Central Excise Layout",
+  "lon": 77.53298,
+  "lat": 12.9738535,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kurubara Halli",
+  "lon": 77.5364001,
+  "lat": 13.0007963,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Rajajinagar 6th Block",
+  "lon": 77.5537486,
+  "lat": 12.9783352,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Poojary Layout",
+  "lon": 77.5764654,
+  "lat": 13.0268483,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Srinagar",
+  "lon": 77.5541768,
+  "lat": 12.9438817,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Jayamahal",
+  "lon": 77.5971229,
+  "lat": 12.9990834,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Sulthanpalya",
+  "lon": 77.6046949,
+  "lat": 13.0294119,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kothandram Layout",
+  "lon": 77.6178772,
+  "lat": 12.9852683,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sampige Layout",
+  "lon": 77.528243,
+  "lat": 12.9764697,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Amarjyothi Nagar",
+  "lon": 77.5291201,
+  "lat": 12.9739241,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kaveri Pura",
+  "lon": 77.5255041,
+  "lat": 12.9769861,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Govindaraj Nagara",
+  "lon": 77.5361122,
+  "lat": 12.9771613,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Lakshmipuram",
+  "lon": 77.6306777,
+  "lat": 12.9775466,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "HAL 2nd Stage",
+  "lon": 77.6437106,
+  "lat": 12.9689409,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gunjur Palya",
+  "lon": 77.7188315,
+  "lat": 12.9228378,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Doddakannalli",
+  "lon": 77.6948847,
+  "lat": 12.9082413,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Vajrahalli",
+  "lon": 77.5471883,
+  "lat": 12.875925,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Thalaghattapura",
+  "lon": 77.5356688,
+  "lat": 12.8698169,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Binnamangala",
+  "lon": 77.6416769,
+  "lat": 12.9839881,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "RBI Layout",
+  "lon": 77.580509,
+  "lat": 12.8884396,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Navodaya Nagar",
+  "lon": 77.5828765,
+  "lat": 12.8823286,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shreyas Colony",
+  "lon": 77.5824835,
+  "lat": 12.8831747,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sri Rama Layout",
+  "lon": 77.5810914,
+  "lat": 12.8929519,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jagruthi Colony",
+  "lon": 77.5825355,
+  "lat": 12.8947001,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maruthi Extension",
+  "lon": 77.5631012,
+  "lat": 12.9976424,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gayatri Nagar",
+  "lon": 77.5590106,
+  "lat": 13.0000366,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sri Guru Raghavendra Nagar",
+  "lon": 77.5777361,
+  "lat": 12.8918543,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lakshmi Nagar",
+  "lon": 77.5786648,
+  "lat": 12.8925603,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yadava Layout",
+  "lon": 77.5759964,
+  "lat": 12.890563,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bank of Baroda Colony",
+  "lon": 77.5837404,
+  "lat": 12.893481,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sun City Layout",
+  "lon": 77.5854089,
+  "lat": 12.8853616,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yemaluru",
+  "lon": 77.6815209,
+  "lat": 12.9463287,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Ramappa Layout",
+  "lon": 77.5800418,
+  "lat": 12.8971719,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Malleshpalya",
+  "lon": 77.6743533,
+  "lat": 12.9744129,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Nataraja Layout",
+  "lon": 77.5836989,
+  "lat": 12.8900173,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "M S Ramaiah City",
+  "lon": 77.588126,
+  "lat": 12.8833125,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nrupathunga Nagar",
+  "lon": 77.5837803,
+  "lat": 12.8829972,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jaladarshini Layout",
+  "lon": 77.5696419,
+  "lat": 13.0307999,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tatanagar",
+  "lon": 77.5737868,
+  "lat": 13.0550859,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Maruthi Nagar",
+  "lon": 77.6756305,
+  "lat": 12.9746062,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Madhuranagara",
+  "lon": 77.7592972,
+  "lat": 12.9409303,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhattarahalli",
+  "lon": 77.714279,
+  "lat": 13.0258004,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gunjur Hosahalli",
+  "lon": 77.7423548,
+  "lat": 12.9198797,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "K R Layout",
+  "lon": 77.5828148,
+  "lat": 12.9034217,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Srinidhi Layout",
+  "lon": 77.5708953,
+  "lat": 12.8830861,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Govinda Reddy Layout",
+  "lon": 77.5946165,
+  "lat": 12.8917559,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mico Arekere Layout 1st Stage",
+  "lon": 77.5941914,
+  "lat": 12.8905542,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rustum Bagh",
+  "lon": 77.6491037,
+  "lat": 12.9548407,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kamdhenu Nagar",
+  "lon": 77.6864573,
+  "lat": 12.9960265,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Deewanarapalya",
+  "lon": 77.5611156,
+  "lat": 13.0233739,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anantapura",
+  "lon": 77.5679972,
+  "lat": 13.1150894,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Amarjyothi Nagara",
+  "lon": 77.5966914,
+  "lat": 13.0357115,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Coffee Board Layout",
+  "lon": 77.6060803,
+  "lat": 13.0503251,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kodigehalli",
+  "lon": 77.5767725,
+  "lat": 13.0601125,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Thindlu",
+  "lon": 77.5669771,
+  "lat": 13.0737171,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Shampura",
+  "lon": 77.6140682,
+  "lat": 13.0272035,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nagavara",
+  "lon": 77.623602,
+  "lat": 13.0374647,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Ayyappanagara",
+  "lon": 77.7094296,
+  "lat": 13.0027899,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Horamavu",
+  "lon": 77.6601508,
+  "lat": 13.0273312,
+  "place_type": "suburb"
+ },
+ {
+  "name": "K. Channasandra",
+  "lon": 77.6796248,
+  "lat": 13.040022,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Varanasi",
+  "lon": 77.6860657,
+  "lat": 13.0304962,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kaggadasapura",
+  "lon": 77.6784643,
+  "lat": 12.9819618,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Devasandra",
+  "lon": 77.7056756,
+  "lat": 13.0039325,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramesh Nagar",
+  "lon": 77.6800333,
+  "lat": 12.9633466,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vinayakanagar",
+  "lon": 77.7541058,
+  "lat": 12.9645584,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Thanisandra",
+  "lon": 77.6339258,
+  "lat": 13.054713,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kowdenahalli",
+  "lon": 77.6792809,
+  "lat": 13.0194149,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sampigehalli",
+  "lon": 77.6182669,
+  "lat": 13.0816353,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vijaya Bank Colony",
+  "lon": 77.6592222,
+  "lat": 13.0155749,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ferns Habitat",
+  "lon": 77.6907933,
+  "lat": 12.9786665,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Somasundarapalya",
+  "lon": 77.6524573,
+  "lat": 12.8994357,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Brookes Haven Layout",
+  "lon": 77.574927,
+  "lat": 12.8717255,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Islampur",
+  "lon": 77.6692313,
+  "lat": 12.9630327,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chinnappanahalli",
+  "lon": 77.7044101,
+  "lat": 12.9612778,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kareem Nagar",
+  "lon": 77.6712268,
+  "lat": 12.963786,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "AECS Layout D Block",
+  "lon": 77.7103962,
+  "lat": 12.9628131,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "AECS Layout B Block",
+  "lon": 77.7158229,
+  "lat": 12.9651088,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "AECS Layout A Block",
+  "lon": 77.711188,
+  "lat": 12.9645343,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nellurupuram",
+  "lon": 77.6649676,
+  "lat": 12.9670219,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BTM Layout 2nd Stage",
+  "lon": 77.607945,
+  "lat": 12.9140082,
+  "place_type": "quarter"
+ },
+ {
+  "name": "BTM Layout 1st Stage",
+  "lon": 77.6112906,
+  "lat": 12.9190004,
+  "place_type": "quarter"
+ },
+ {
+  "name": "MICO Layout",
+  "lon": 77.6037799,
+  "lat": 12.9129858,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mahadeshwara Nagara",
+  "lon": 77.6123722,
+  "lat": 12.9076689,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "DK Naik Nagar",
+  "lon": 77.5884756,
+  "lat": 12.9180954,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jayanagar 6th Block",
+  "lon": 77.5782213,
+  "lat": 12.9307493,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Jayanagar East",
+  "lon": 77.5909242,
+  "lat": 12.933659,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Yediyuru",
+  "lon": 77.5750504,
+  "lat": 12.9325983,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Domlur BDA Layout",
+  "lon": 77.6349677,
+  "lat": 12.9644251,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sanjay Nagar",
+  "lon": 77.6958748,
+  "lat": 12.9578658,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jakkasandra",
+  "lon": 77.637603,
+  "lat": 12.9243496,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Teacher's Colony",
+  "lon": 77.6341185,
+  "lat": 12.9188265,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "P R Layout",
+  "lon": 77.7033003,
+  "lat": 12.9530508,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nagadevanahalli",
+  "lon": 77.4954936,
+  "lat": 12.9395391,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 6",
+  "lon": 77.631707,
+  "lat": 12.9143405,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Doddabidarakallu",
+  "lon": 77.4939999,
+  "lat": 13.0352169,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Thimmah Reddy Colony",
+  "lon": 77.6548187,
+  "lat": 12.9584666,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BDA Layout",
+  "lon": 77.6585404,
+  "lat": 12.9619868,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BEML Township",
+  "lon": 77.6684717,
+  "lat": 12.9721937,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhoomi Reddy Colony",
+  "lon": 77.6521258,
+  "lat": 12.9752334,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "GM Palya",
+  "lon": 77.6654084,
+  "lat": 12.974779,
+  "place_type": "quarter"
+ },
+ {
+  "name": "HAL 3rd Stage",
+  "lon": 77.6497819,
+  "lat": 12.9715338,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Thippasandra",
+  "lon": 77.6509982,
+  "lat": 12.973936,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Vignananagar",
+  "lon": 77.6824619,
+  "lat": 12.9736159,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Sudgunte Palya",
+  "lon": 77.6566216,
+  "lat": 12.9832023,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 2",
+  "lon": 77.6483163,
+  "lat": 12.9088805,
+  "place_type": "quarter"
+ },
+ {
+  "name": "KR Garden",
+  "lon": 77.6565969,
+  "lat": 12.9549208,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sri Ram Nagar",
+  "lon": 77.6571392,
+  "lat": 12.9581991,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "NR Layout",
+  "lon": 77.6511086,
+  "lat": 12.9559345,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "SR Layout",
+  "lon": 77.6506725,
+  "lat": 12.954706,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mangamannapalya",
+  "lon": 77.6323745,
+  "lat": 12.905811,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 1",
+  "lon": 77.649014,
+  "lat": 12.9157227,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Sector 3",
+  "lon": 77.6414091,
+  "lat": 12.9090825,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Sector 4",
+  "lon": 77.6418499,
+  "lat": 12.9144684,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Sector 7",
+  "lon": 77.6351171,
+  "lat": 12.9100092,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Lakkasandra",
+  "lon": 77.5997061,
+  "lat": 12.9432228,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Varthur Kodi",
+  "lon": 77.7456311,
+  "lat": 12.9563879,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maruthi Nagara",
+  "lon": 77.6138927,
+  "lat": 12.9224501,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Air View Colony",
+  "lon": 77.6612636,
+  "lat": 12.9547408,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kudlu",
+  "lon": 77.6555716,
+  "lat": 12.8889126,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Vaikuntam Layout",
+  "lon": 77.713218,
+  "lat": 12.9595347,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Peenya",
+  "lon": 77.5273253,
+  "lat": 13.0329419,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Banashankari 1st Stage",
+  "lon": 77.5539819,
+  "lat": 12.9393328,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Banashankari 3rd Stage",
+  "lon": 77.5479272,
+  "lat": 12.9315578,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Thyagaraja Nagar",
+  "lon": 77.5683011,
+  "lat": 12.931392,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Annaniappa Layout",
+  "lon": 77.660725,
+  "lat": 12.9566767,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vinayaka Nagar A Block",
+  "lon": 77.6591919,
+  "lat": 12.9569693,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Muniyappa Layout",
+  "lon": 77.6532017,
+  "lat": 12.9530641,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jogupalya",
+  "lon": 77.628026,
+  "lat": 12.9746882,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Saraswathipuram",
+  "lon": 77.6316363,
+  "lat": 12.9748063,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gowthamapura",
+  "lon": 77.6253437,
+  "lat": 12.9689797,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "A Narayanapura",
+  "lon": 77.6753587,
+  "lat": 12.9930799,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Beguru",
+  "lon": 77.6227293,
+  "lat": 12.8747465,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Lingarajapuram",
+  "lon": 77.6267881,
+  "lat": 13.0093949,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Appareddipalaya",
+  "lon": 77.637243,
+  "lat": 12.9741879,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kadiranpalaya",
+  "lon": 77.635328,
+  "lat": 12.9867555,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "LIC Colony",
+  "lon": 77.6542086,
+  "lat": 12.9690711,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Old Thippasandra",
+  "lon": 77.6464991,
+  "lat": 12.9720823,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BM Kaval",
+  "lon": 77.6483709,
+  "lat": 12.9816939,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Michaelpalya",
+  "lon": 77.6465951,
+  "lat": 12.981094,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Eramma Layout",
+  "lon": 77.6027552,
+  "lat": 12.9456451,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Seven Hills Layout",
+  "lon": 77.5521201,
+  "lat": 12.9140392,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sadgunte Palya",
+  "lon": 77.6096252,
+  "lat": 12.9315457,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MEI Colony",
+  "lon": 77.5202254,
+  "lat": 13.0194736,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jayanagar 3rd Block",
+  "lon": 77.5830336,
+  "lat": 12.933863,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Rajotsava Nagar",
+  "lon": 77.5653751,
+  "lat": 12.9043655,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kalyani Nagara",
+  "lon": 77.5537191,
+  "lat": 12.8962755,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chikkalasandra",
+  "lon": 77.5476337,
+  "lat": 12.9121916,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kadirenahalli",
+  "lon": 77.5661511,
+  "lat": 12.9146164,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Lake City",
+  "lon": 77.6173368,
+  "lat": 12.8997376,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vyalikaval",
+  "lon": 77.5751704,
+  "lat": 13.0042636,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chakravarty Layout",
+  "lon": 77.5857284,
+  "lat": 12.9968123,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vittal Nagar",
+  "lon": 77.5550809,
+  "lat": 12.9012176,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Putanna Garden",
+  "lon": 77.6633556,
+  "lat": 12.9922512,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Puttappa Layout",
+  "lon": 77.6527383,
+  "lat": 12.9709603,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Palm Grove",
+  "lon": 77.6379716,
+  "lat": 13.0295035,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ashokanagara",
+  "lon": 77.5641719,
+  "lat": 12.9359484,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Amarjyothi Layout",
+  "lon": 77.6427434,
+  "lat": 12.9566279,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MV Garden",
+  "lon": 77.6228944,
+  "lat": 12.9792343,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gupta Layout",
+  "lon": 77.6247821,
+  "lat": 12.9796895,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Old Binnamangala",
+  "lon": 77.6415509,
+  "lat": 12.9795785,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Commercial Street Market",
+  "lon": 77.6086395,
+  "lat": 12.9825003,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Narayanappa Gardens",
+  "lon": 77.7506234,
+  "lat": 12.9657494,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Green Glen Layout",
+  "lon": 77.6701877,
+  "lat": 12.9269039,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tasker Town",
+  "lon": 77.605818,
+  "lat": 12.9801622,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anandapuram",
+  "lon": 77.659472,
+  "lat": 12.9645936,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Belure Ambedkar Nagar",
+  "lon": 77.6609288,
+  "lat": 12.9460886,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kaverappa Layout",
+  "lon": 77.7008465,
+  "lat": 12.9367661,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Belur Nagasandra",
+  "lon": 77.6556269,
+  "lat": 12.943102,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Challaghatta",
+  "lon": 77.651534,
+  "lat": 12.9451006,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kariyammana Agrahara",
+  "lon": 77.6873031,
+  "lat": 12.9371495,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "ITC Colony",
+  "lon": 77.6301239,
+  "lat": 12.9981729,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MSO Colony",
+  "lon": 77.628189,
+  "lat": 12.9995526,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kirloskar Layout",
+  "lon": 77.5009307,
+  "lat": 13.0669639,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nagegowdanapalya",
+  "lon": 77.5142974,
+  "lat": 12.8683303,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gattigerepalya",
+  "lon": 77.5019592,
+  "lat": 12.8819899,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ganakkal",
+  "lon": 77.5120658,
+  "lat": 12.8971756,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Chikkegowdanpalya",
+  "lon": 77.5144615,
+  "lat": 12.8801983,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gajendra Nagara",
+  "lon": 77.6085468,
+  "lat": 12.9508013,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hulimavu",
+  "lon": 77.6028031,
+  "lat": 12.8773486,
+  "place_type": "quarter"
+ },
+ {
+  "name": "MES Colony",
+  "lon": 77.6621295,
+  "lat": 12.9576935,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gandhi Nagar",
+  "lon": 77.7069486,
+  "lat": 12.9541555,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Atturu",
+  "lon": 77.5656853,
+  "lat": 13.1074705,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Singapura",
+  "lon": 77.5377059,
+  "lat": 13.0782386,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Babasaheb Colony",
+  "lon": 77.6433621,
+  "lat": 12.9659245,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gitanjali Layout",
+  "lon": 77.6537885,
+  "lat": 12.9758758,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ganigarpet",
+  "lon": 77.5833158,
+  "lat": 12.9667841,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mamulpete",
+  "lon": 77.5778022,
+  "lat": 12.9687279,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kothnur",
+  "lon": 77.5837252,
+  "lat": 12.8742546,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Krishna Nagar",
+  "lon": 77.5845488,
+  "lat": 12.8775024,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maistripalaya",
+  "lon": 77.6249486,
+  "lat": 12.9330208,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jothinagar",
+  "lon": 77.6671318,
+  "lat": 12.9661271,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "AECS Layout, A block",
+  "lon": 77.6494922,
+  "lat": 12.8843419,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Abshot Layout",
+  "lon": 77.5866428,
+  "lat": 12.9930728,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gurappana Palya",
+  "lon": 77.6033328,
+  "lat": 12.9207575,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Byadarahalli",
+  "lon": 77.4809397,
+  "lat": 12.983302,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Herohalli",
+  "lon": 77.4870119,
+  "lat": 12.9912345,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Hutting Colony",
+  "lon": 77.6431419,
+  "lat": 12.9814904,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "HBR Layout 5th Block",
+  "lon": 77.628799,
+  "lat": 13.0374664,
+  "place_type": "quarter"
+ },
+ {
+  "name": "HBR Layout",
+  "lon": 77.6280789,
+  "lat": 13.031992,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Akshaya Nagar",
+  "lon": 77.6831272,
+  "lat": 13.0195427,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Someshwarapura",
+  "lon": 77.6314169,
+  "lat": 12.9693316,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Corporation Colony",
+  "lon": 77.6468359,
+  "lat": 12.958343,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sivanchetti Gardens",
+  "lon": 77.6131984,
+  "lat": 12.9845768,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Munekolala",
+  "lon": 77.7090175,
+  "lat": 12.9480839,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Chokkanahalli",
+  "lon": 77.6263539,
+  "lat": 13.0850788,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Keshavaraj Layout",
+  "lon": 77.6269272,
+  "lat": 12.9708978,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Officers Colony",
+  "lon": 77.6150863,
+  "lat": 12.9632532,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yellagondanpalya",
+  "lon": 77.6130746,
+  "lat": 12.9624115,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Victoria Layout",
+  "lon": 77.6142682,
+  "lat": 12.9656579,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Xavier Layout",
+  "lon": 77.6127125,
+  "lat": 12.9646019,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yelachenahalli",
+  "lon": 77.5700846,
+  "lat": 12.897971,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gottigere",
+  "lon": 77.5877237,
+  "lat": 12.8565317,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Justice Bheemiah Layout",
+  "lon": 77.6945617,
+  "lat": 13.0029155,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Richmond Town",
+  "lon": 77.6015856,
+  "lat": 12.963555,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Gavipuram",
+  "lon": 77.5623929,
+  "lat": 12.9479343,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Concept City",
+  "lon": 77.4917699,
+  "lat": 12.9062295,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sudhama Nagar",
+  "lon": 77.6610345,
+  "lat": 12.9627471,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shivalingaiah Colony",
+  "lon": 77.6566232,
+  "lat": 12.9637948,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "HAL Township",
+  "lon": 77.6631129,
+  "lat": 12.9609594,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Krishna Reddy Colony",
+  "lon": 77.6371896,
+  "lat": 12.9562218,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Indiranagar 3rd Stage",
+  "lon": 77.6388125,
+  "lat": 12.9752555,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "New Baiyyappanahalli Extension",
+  "lon": 77.6457345,
+  "lat": 12.9870838,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sadananda Nagar",
+  "lon": 77.6578762,
+  "lat": 12.9959987,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramaswamy Layout",
+  "lon": 77.6471078,
+  "lat": 12.9887931,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Koramangala 7th Block",
+  "lon": 77.6134783,
+  "lat": 12.9364846,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jayaraj Nagar",
+  "lon": 77.6256751,
+  "lat": 12.9810639,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dodakattappa",
+  "lon": 77.6255794,
+  "lat": 12.9775809,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hoysala Nagar",
+  "lon": 77.6273767,
+  "lat": 12.9802093,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Someshwarpura",
+  "lon": 77.6228178,
+  "lat": 12.9757691,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hanumanthappa Layout",
+  "lon": 77.6168362,
+  "lat": 12.976384,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yellappa Chetty Layout",
+  "lon": 77.6182694,
+  "lat": 12.9775731,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Karishma Hills",
+  "lon": 77.5338176,
+  "lat": 12.8886141,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ambalipura",
+  "lon": 77.667161,
+  "lat": 12.9173303,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "ITI Industrial Estate",
+  "lon": 77.6983434,
+  "lat": 12.9965867,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Devasandra Industrial Estate",
+  "lon": 77.7004141,
+  "lat": 12.9970362,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kalahalli",
+  "lon": 77.6232254,
+  "lat": 12.9869375,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Papanna Layout",
+  "lon": 77.579307,
+  "lat": 13.0482241,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vishweshwaraiah Enclave",
+  "lon": 77.532776,
+  "lat": 13.0670785,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Abbigere",
+  "lon": 77.5288653,
+  "lat": 13.0742739,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kammanahalli",
+  "lon": 77.6382029,
+  "lat": 13.0148544,
+  "place_type": "suburb"
+ },
+ {
+  "name": "EPIP Zone",
+  "lon": 77.7246451,
+  "lat": 12.9781922,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Anandapura",
+  "lon": 77.6923621,
+  "lat": 13.0239276,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Govindapura",
+  "lon": 77.6198029,
+  "lat": 13.0341085,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Panduranga Nagar",
+  "lon": 77.5961351,
+  "lat": 12.8930758,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arekere",
+  "lon": 77.5960493,
+  "lat": 12.8872086,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Shivapura",
+  "lon": 77.5066577,
+  "lat": 13.0265988,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mallathahalli",
+  "lon": 77.5057232,
+  "lat": 12.9623214,
+  "place_type": "quarter"
+ },
+ {
+  "name": "PF Layout",
+  "lon": 77.5330469,
+  "lat": 12.9676849,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Meghanapalya",
+  "lon": 77.639375,
+  "lat": 13.0312889,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "K Narayanapura",
+  "lon": 77.6418078,
+  "lat": 13.0632795,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Grace Town",
+  "lon": 77.6328707,
+  "lat": 13.0290024,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "West of Chord Road 2nd Stage",
+  "lon": 77.5475363,
+  "lat": 12.9988263,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mahalakshmipuram",
+  "lon": 77.5460235,
+  "lat": 13.0012021,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Attur Layout",
+  "lon": 77.5680336,
+  "lat": 13.0994536,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Konanakunte",
+  "lon": 77.5697529,
+  "lat": 12.8792861,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Mahalakshmi Layout",
+  "lon": 77.5446972,
+  "lat": 13.0113153,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Basaveshwaranagar",
+  "lon": 77.5391325,
+  "lat": 12.9937572,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Shirdi Sai Nagara",
+  "lon": 77.6366043,
+  "lat": 13.0679511,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "NTY Layout",
+  "lon": 77.5426626,
+  "lat": 12.9499366,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kengeri Satelite Town",
+  "lon": 77.4869639,
+  "lat": 12.9236489,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sir MV Layout",
+  "lon": 77.4779463,
+  "lat": 12.9437937,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sonnenahalli",
+  "lon": 77.4801187,
+  "lat": 12.9433048,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Bhuvaneshwari Nagara 2nd Stage",
+  "lon": 77.4907297,
+  "lat": 12.9432604,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhuvaneshwari Nagara 1st Stage",
+  "lon": 77.4876344,
+  "lat": 12.9439871,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rajajinagara 1st R Block",
+  "lon": 77.5496417,
+  "lat": 13.0078062,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anepalya",
+  "lon": 77.6109188,
+  "lat": 12.9510168,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Craig Park Layout",
+  "lon": 77.6158386,
+  "lat": 12.9713834,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jakkur Layout",
+  "lon": 77.6011884,
+  "lat": 13.0701876,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Amrutahalli",
+  "lon": 77.6007646,
+  "lat": 13.0662319,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Rachenahalli",
+  "lon": 77.6232576,
+  "lat": 13.0588586,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Buvaneswari Nagara",
+  "lon": 77.6024303,
+  "lat": 13.0564103,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Amruthnagar",
+  "lon": 77.5981092,
+  "lat": 13.0569904,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kempapura",
+  "lon": 77.6038277,
+  "lat": 13.0533141,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Fair Field Layout",
+  "lon": 77.5862887,
+  "lat": 12.9853876,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "LR Bande",
+  "lon": 77.6091599,
+  "lat": 13.0285268,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "JC Nagar",
+  "lon": 77.5946063,
+  "lat": 13.0083576,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Deverajivanahalli",
+  "lon": 77.6054799,
+  "lat": 13.0129937,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kaval Byrasandra",
+  "lon": 77.6092887,
+  "lat": 13.0200235,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Postal and Telecom Colony",
+  "lon": 77.6178262,
+  "lat": 13.0124266,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kushal Nagar",
+  "lon": 77.6151144,
+  "lat": 13.0187848,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kadugondanahalli",
+  "lon": 77.6215464,
+  "lat": 13.0207029,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Anand Nagar",
+  "lon": 77.5944561,
+  "lat": 13.0346991,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MEI Layout",
+  "lon": 77.5038993,
+  "lat": 13.0611892,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bagalagunte",
+  "lon": 77.506941,
+  "lat": 13.0562928,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Nagamma Nagar",
+  "lon": 77.5625271,
+  "lat": 12.9694492,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shamana Nagar",
+  "lon": 77.5427484,
+  "lat": 12.9602094,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "RPC Layout",
+  "lon": 77.545613,
+  "lat": 12.9689605,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Cholourpalya",
+  "lon": 77.5497115,
+  "lat": 12.9708424,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Guddadahalli",
+  "lon": 77.5464445,
+  "lat": 12.9578934,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kempapura Agrahara",
+  "lon": 77.5553763,
+  "lat": 12.9706228,
+  "place_type": "suburb"
+ },
+ {
+  "name": "K H Ranganath Colony",
+  "lon": 77.5581551,
+  "lat": 12.9641406,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jagajeevanram Nagara",
+  "lon": 77.5558644,
+  "lat": 12.9653639,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Lakshmi Devi Nagar",
+  "lon": 77.527197,
+  "lat": 13.0161192,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pottery Town",
+  "lon": 77.6079476,
+  "lat": 13.001385,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Langford Town",
+  "lon": 77.6037312,
+  "lat": 12.957998,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kodichikkanahalli",
+  "lon": 77.6124269,
+  "lat": 12.8966996,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Madhav Nagar",
+  "lon": 77.5773021,
+  "lat": 12.9851431,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kacharakanahalli",
+  "lon": 77.6309556,
+  "lat": 13.0215678,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kamalanagara",
+  "lon": 77.5280677,
+  "lat": 12.9965592,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Sharadhanagar",
+  "lon": 77.5763941,
+  "lat": 13.0942392,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ketamaranahalli",
+  "lon": 77.5519539,
+  "lat": 13.0009723,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rajajinagar 4th Block",
+  "lon": 77.5571278,
+  "lat": 12.9874184,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rajajinagar 2nd Block",
+  "lon": 77.5532988,
+  "lat": 12.9946609,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Saneguruvanahalli",
+  "lon": 77.5422438,
+  "lat": 12.9904292,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shivanahalli",
+  "lon": 77.5467906,
+  "lat": 12.9879221,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sudhama Nagara",
+  "lon": 77.5881475,
+  "lat": 12.957551,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kempegowda Layout",
+  "lon": 77.5264728,
+  "lat": 13.0007892,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dubasi Palya",
+  "lon": 77.4966896,
+  "lat": 12.9295126,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rajiv Gandhi Nagar",
+  "lon": 77.5838453,
+  "lat": 13.0702555,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Roopena Agrahara",
+  "lon": 77.6238263,
+  "lat": 12.91064,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Canara Bank Layout",
+  "lon": 77.5783554,
+  "lat": 13.068572,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jooganahalli",
+  "lon": 77.5559972,
+  "lat": 12.9927527,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nagayana Palya",
+  "lon": 77.6373339,
+  "lat": 13.0017718,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sathyanagara",
+  "lon": 77.639603,
+  "lat": 12.9996366,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gattigere Extension",
+  "lon": 77.5255006,
+  "lat": 12.9202077,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Giridhama Layout",
+  "lon": 77.5281673,
+  "lat": 12.9186123,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Aditya Layout",
+  "lon": 77.5249278,
+  "lat": 12.9266771,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Marappa Layout",
+  "lon": 77.5232906,
+  "lat": 12.9292632,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Javaranadoddi",
+  "lon": 77.5233292,
+  "lat": 12.9309948,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ideal Homes Layout",
+  "lon": 77.5182504,
+  "lat": 12.9273325,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BEML Layout 3rd Stage",
+  "lon": 77.5202202,
+  "lat": 12.9196528,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BEML Layout 5th Stage",
+  "lon": 77.5209058,
+  "lat": 12.9083587,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Krishna Garden Layout",
+  "lon": 77.506908,
+  "lat": 12.9132852,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Concorde Layout",
+  "lon": 77.5093729,
+  "lat": 12.9071376,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BHEL Layout",
+  "lon": 77.5092496,
+  "lat": 12.9184375,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BEML Layout 7th Phase",
+  "lon": 77.4982509,
+  "lat": 12.9143909,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kodipalya",
+  "lon": 77.4871294,
+  "lat": 12.9004224,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Halagevaderahalli",
+  "lon": 77.5142194,
+  "lat": 12.9216416,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nobo Nagar",
+  "lon": 77.5962356,
+  "lat": 12.8679232,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Reflex Layout",
+  "lon": 77.5066931,
+  "lat": 12.9053658,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Banashankari 6th Stage, 11th Block",
+  "lon": 77.5096707,
+  "lat": 12.901464,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arab Lines",
+  "lon": 77.6060861,
+  "lat": 12.9653743,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "KHB Colony",
+  "lon": 77.5342619,
+  "lat": 12.9844493,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Langford Gardens",
+  "lon": 77.598018,
+  "lat": 12.9631709,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Akkithimmanahalli",
+  "lon": 77.5954485,
+  "lat": 12.9598852,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sindhi Colony",
+  "lon": 77.6165816,
+  "lat": 12.9946318,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Cleveland Town",
+  "lon": 77.6116055,
+  "lat": 12.9940417,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Nrupatunga Nagar",
+  "lon": 77.5098485,
+  "lat": 12.9570936,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nagapura",
+  "lon": 77.5462675,
+  "lat": 13.0023468,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Koramangala 8th Block",
+  "lon": 77.617338,
+  "lat": 12.9408685,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Koramangala 5th Block",
+  "lon": 77.6189768,
+  "lat": 12.9348429,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Koramangala 6th Block",
+  "lon": 77.6238477,
+  "lat": 12.9390255,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Koramangala 4th Block",
+  "lon": 77.6294052,
+  "lat": 12.9327778,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Koramangala 3rd Block",
+  "lon": 77.6254034,
+  "lat": 12.9282918,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Koramangala 1st Block",
+  "lon": 77.6327822,
+  "lat": 12.9277245,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rudrappa Garden",
+  "lon": 77.6183251,
+  "lat": 12.9569446,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anglo-Indian Quarters",
+  "lon": 77.6136258,
+  "lat": 12.9634244,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "SBI Colony",
+  "lon": 77.6325354,
+  "lat": 12.9259181,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "JCR Layout",
+  "lon": 77.7043284,
+  "lat": 12.933134,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Williams Town",
+  "lon": 77.6067556,
+  "lat": 12.9991567,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bilekahalli",
+  "lon": 77.6085699,
+  "lat": 12.8979703,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Vijaya Bank Layout",
+  "lon": 77.6077625,
+  "lat": 12.8929425,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Byatarayanapura",
+  "lon": 77.591967,
+  "lat": 13.0666526,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Meenakshi Layout",
+  "lon": 77.7244484,
+  "lat": 12.9546256,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Raja Ram Mohan Roy Extension",
+  "lon": 77.592769,
+  "lat": 12.9610275,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jakkur Plantation",
+  "lon": 77.5980019,
+  "lat": 13.0834599,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dr. Shivaram Karanth Nagar",
+  "lon": 77.6247704,
+  "lat": 13.0717866,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Sapthagiri Layout",
+  "lon": 77.4960405,
+  "lat": 13.0368052,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rukmini Nagara",
+  "lon": 77.5026011,
+  "lat": 13.0426689,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "ISRO Colony",
+  "lon": 77.633611,
+  "lat": 12.9677163,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Corporation Quarters",
+  "lon": 77.614511,
+  "lat": 12.9669792,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bethel Layout",
+  "lon": 77.6023659,
+  "lat": 12.9568426,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Milk Colony",
+  "lon": 77.5583026,
+  "lat": 13.0093324,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vishwanath Nagenahalli",
+  "lon": 77.6033449,
+  "lat": 13.0388225,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Singasandra",
+  "lon": 77.6490068,
+  "lat": 12.8810223,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Haralur",
+  "lon": 77.6654434,
+  "lat": 12.9044856,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Hongasandra",
+  "lon": 77.6250869,
+  "lat": 12.8974892,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Banashankari 6th Stage",
+  "lon": 77.5154846,
+  "lat": 12.8849238,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Subramanyapura",
+  "lon": 77.5377864,
+  "lat": 12.8963963,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Arkavathy Layout 20th Block",
+  "lon": 77.6434654,
+  "lat": 13.0341921,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arkavathy Layout 19th Block",
+  "lon": 77.6463836,
+  "lat": 13.0326974,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Venkateshapura",
+  "lon": 77.6192558,
+  "lat": 13.0742321,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Byrathikhane",
+  "lon": 77.6498008,
+  "lat": 13.0412474,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pillana Garden",
+  "lon": 77.6173527,
+  "lat": 13.0104535,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "New Bagalur Layout",
+  "lon": 77.6184726,
+  "lat": 13.0079918,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arkavathy Layout 16th Block",
+  "lon": 77.6366998,
+  "lat": 13.0461279,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arkavathy Layout 18th Block",
+  "lon": 77.6481432,
+  "lat": 13.0436932,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arkavathy Layout 8th Block",
+  "lon": 77.6186013,
+  "lat": 13.0697382,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arkavathy Layout 4th Block",
+  "lon": 77.6237619,
+  "lat": 13.0739708,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Srinivasapura",
+  "lon": 77.512241,
+  "lat": 12.9083759,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Channasandra",
+  "lon": 77.519837,
+  "lat": 12.9029431,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kumara Park West",
+  "lon": 77.577928,
+  "lat": 12.9910265,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kumara Park East",
+  "lon": 77.5796279,
+  "lat": 12.9886274,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vidyamanyanagar",
+  "lon": 77.4896353,
+  "lat": 13.0071319,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Lingadeeranahalli",
+  "lon": 77.4812722,
+  "lat": 12.9998117,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Chandana Layout",
+  "lon": 77.5067532,
+  "lat": 12.9863834,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Syndicate Bank Layout",
+  "lon": 77.4871355,
+  "lat": 12.9972558,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vigneshwara Nagara",
+  "lon": 77.5048569,
+  "lat": 12.9941222,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Madeshwara Nagara",
+  "lon": 77.4944741,
+  "lat": 12.9920653,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prasanna Layout",
+  "lon": 77.4970838,
+  "lat": 12.9974648,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hosahalli Golarapalya",
+  "lon": 77.4779731,
+  "lat": 12.9936752,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bharathnagar",
+  "lon": 77.4784076,
+  "lat": 12.9801263,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Hegganahalli",
+  "lon": 77.5127828,
+  "lat": 13.0035647,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kareemsab Nagar",
+  "lon": 77.5123483,
+  "lat": 12.9983586,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jogappa Layout",
+  "lon": 77.6100019,
+  "lat": 13.0400678,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gandhi Bazaar",
+  "lon": 77.5706743,
+  "lat": 12.9457868,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maruthi Seva Nagar",
+  "lon": 77.6326118,
+  "lat": 13.00317,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vivekananda Nagar",
+  "lon": 77.6280454,
+  "lat": 13.0044245,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Doddigunta",
+  "lon": 77.6225898,
+  "lat": 12.9926115,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Heerachand Layout",
+  "lon": 77.6266855,
+  "lat": 12.9959308,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Income Tax Layout",
+  "lon": 77.6563266,
+  "lat": 12.9972923,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Krishnaiahnapalya",
+  "lon": 77.6527619,
+  "lat": 12.9972741,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Old Baiyappanahalli",
+  "lon": 77.6409334,
+  "lat": 12.9943495,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jeevanahalli",
+  "lon": 77.6289225,
+  "lat": 12.996409,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kathalipalya",
+  "lon": 77.6381761,
+  "lat": 12.9922626,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jakkasandra Block",
+  "lon": 77.6303011,
+  "lat": 12.9288251,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sidhartha Colony",
+  "lon": 77.620393,
+  "lat": 12.9230999,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "RV Layout",
+  "lon": 77.5834429,
+  "lat": 12.9986435,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "D'Souza Layout",
+  "lon": 77.5968003,
+  "lat": 12.9696296,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kuvempu Nagar 1st Stage",
+  "lon": 77.5401252,
+  "lat": 13.0694142,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Doddabettahalli",
+  "lon": 77.5544482,
+  "lat": 13.0945892,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kuvempu Nagar 2nd Stage",
+  "lon": 77.5402433,
+  "lat": 13.0729153,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kanshiram Nagar",
+  "lon": 77.5389719,
+  "lat": 13.0895889,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Adithyanagara",
+  "lon": 77.5511706,
+  "lat": 13.0857328,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vinayaka Nagara",
+  "lon": 77.5446314,
+  "lat": 13.0831464,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prakash Nagar",
+  "lon": 77.5635409,
+  "lat": 12.9948984,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mount Joy",
+  "lon": 77.5616822,
+  "lat": 12.9397405,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lottegollahalli",
+  "lon": 77.5651503,
+  "lat": 13.0441348,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Venkatala",
+  "lon": 77.6026475,
+  "lat": 13.1122071,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yellukunte",
+  "lon": 77.6415825,
+  "lat": 12.9044961,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Siddhartha Nagar",
+  "lon": 77.6366023,
+  "lat": 12.9574233,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gowtham Colony",
+  "lon": 77.6398407,
+  "lat": 12.9574749,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Royal Placid Layout",
+  "lon": 77.6577616,
+  "lat": 12.9007678,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gollarahatti",
+  "lon": 77.4745667,
+  "lat": 12.9893002,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Bhoganahalli",
+  "lon": 77.7009129,
+  "lat": 12.9265141,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Munniswamy Garden",
+  "lon": 77.623145,
+  "lat": 12.9497693,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Virannapalya",
+  "lon": 77.6133289,
+  "lat": 13.0406772,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Judicial Officer's Layout",
+  "lon": 77.574479,
+  "lat": 13.0342601,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramakrishna Layout",
+  "lon": 77.5806494,
+  "lat": 13.027232,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Indira Gandhi Colony",
+  "lon": 77.6247597,
+  "lat": 12.9460051,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BDA Jnanabharathi Residential Enclave",
+  "lon": 77.4894315,
+  "lat": 12.9197902,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vijayashree Layout",
+  "lon": 77.4917114,
+  "lat": 12.9139498,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Krishnappa Layout",
+  "lon": 77.5301421,
+  "lat": 12.9233875,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Veerabhadra Nagara",
+  "lon": 77.5349593,
+  "lat": 12.9382936,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ashokapuram",
+  "lon": 77.5476086,
+  "lat": 13.0148047,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shankar Nagar",
+  "lon": 77.5437301,
+  "lat": 13.0159128,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramaswamypalya",
+  "lon": 77.6368886,
+  "lat": 13.0097427,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Swimming Pool Extension",
+  "lon": 77.5746989,
+  "lat": 12.9995765,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Valluvarpuram",
+  "lon": 77.568377,
+  "lat": 12.9951048,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shakambari Nagar",
+  "lon": 77.5759435,
+  "lat": 12.9135785,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "M Nanjappa Layout",
+  "lon": 77.6396566,
+  "lat": 13.0643377,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kuvempu Nagar",
+  "lon": 77.6137532,
+  "lat": 12.9144469,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "JP Nagar 9th Phase",
+  "lon": 77.5628221,
+  "lat": 12.8681419,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BOOHBCS Layout",
+  "lon": 77.553885,
+  "lat": 12.8720746,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Narayana Nagara",
+  "lon": 77.5553977,
+  "lat": 12.8818851,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "PNB Layout",
+  "lon": 77.5636965,
+  "lat": 12.8789514,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MKS Layout",
+  "lon": 77.5603169,
+  "lat": 12.8766766,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Byrathi Bande",
+  "lon": 77.6552081,
+  "lat": 13.0705325,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Parangipalya",
+  "lon": 77.6510668,
+  "lat": 12.9074791,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mariappanapalya",
+  "lon": 77.5544858,
+  "lat": 12.9972636,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Isaac Layout",
+  "lon": 77.5772202,
+  "lat": 13.1157467,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kenchenahalli",
+  "lon": 77.5849342,
+  "lat": 13.1200124,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Surabhi Layout",
+  "lon": 77.6002443,
+  "lat": 13.0930374,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "GKVK Layout",
+  "lon": 77.6034629,
+  "lat": 13.0827075,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Silver Springs Layout",
+  "lon": 77.7098778,
+  "lat": 12.9582324,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arkavathy Layout 6th Block",
+  "lon": 77.6405073,
+  "lat": 13.0607459,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramiah Reddy Layout",
+  "lon": 77.7211999,
+  "lat": 12.9942742,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hoody Garden",
+  "lon": 77.7203698,
+  "lat": 12.994363,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Basappa Garden",
+  "lon": 77.576897,
+  "lat": 12.9959346,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Adarsh Nagar",
+  "lon": 77.609433,
+  "lat": 13.0305452,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kaveri Nagar",
+  "lon": 77.6096168,
+  "lat": 13.0326126,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gruhalaxmi Layout",
+  "lon": 77.4985886,
+  "lat": 13.0288457,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rashad Nagar",
+  "lon": 77.6177591,
+  "lat": 13.0281505,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Munirangappa Layout",
+  "lon": 77.6057133,
+  "lat": 13.0186149,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Modi Garden",
+  "lon": 77.6024035,
+  "lat": 13.0165243,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Periyar Nagar",
+  "lon": 77.6121074,
+  "lat": 13.0099704,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sagayapura",
+  "lon": 77.6132409,
+  "lat": 13.0054097,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shankarapuram",
+  "lon": 77.5703309,
+  "lat": 12.9528538,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Srigandhakavalu",
+  "lon": 77.5017455,
+  "lat": 12.9786535,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Saraipalya",
+  "lon": 77.6278389,
+  "lat": 13.0504294,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rehamathnagara",
+  "lon": 77.5919026,
+  "lat": 13.0174886,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vinayaka Nagar",
+  "lon": 77.5230958,
+  "lat": 12.9872184,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sharada Colony",
+  "lon": 77.5359135,
+  "lat": 12.9900561,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "NGOs Colony",
+  "lon": 77.5257991,
+  "lat": 12.9960324,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kirloskar Colony",
+  "lon": 77.529404,
+  "lat": 12.9971785,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vrishabha Nagar",
+  "lon": 77.5223306,
+  "lat": 12.9908822,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Meenakshi Nagar",
+  "lon": 77.5323333,
+  "lat": 12.9881855,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Syndicate Bank Colony",
+  "lon": 77.5286425,
+  "lat": 12.9798772,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prem Nagar",
+  "lon": 77.5229642,
+  "lat": 12.9964086,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shakthi Ganapathi Nagar",
+  "lon": 77.5360361,
+  "lat": 12.993783,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Annapoorneshwari Nagara",
+  "lon": 77.5068873,
+  "lat": 12.9807183,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Devarabeesanahalli",
+  "lon": 77.6895136,
+  "lat": 12.9268618,
+  "place_type": "quarter"
+ },
+ {
+  "name": "KSRTC Layout",
+  "lon": 77.5934931,
+  "lat": 12.9128386,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BHBCS Layout",
+  "lon": 77.6006358,
+  "lat": 12.9151812,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sarakki",
+  "lon": 77.5798635,
+  "lat": 12.9087511,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mathru Layout",
+  "lon": 77.5748438,
+  "lat": 13.0970606,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BEL Layout",
+  "lon": 77.554357,
+  "lat": 13.0729675,
+  "place_type": "quarter"
+ },
+ {
+  "name": "LIG 3rd Stage",
+  "lon": 77.5776681,
+  "lat": 13.096158,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ashraya Layout",
+  "lon": 77.7054539,
+  "lat": 12.9858241,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "AKG Colony",
+  "lon": 77.7619868,
+  "lat": 12.9819454,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "VS Reddy Colony",
+  "lon": 77.7640629,
+  "lat": 12.9911506,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kaikondrahalli",
+  "lon": 77.6775268,
+  "lat": 12.9138348,
+  "place_type": "quarter"
+ },
+ {
+  "name": "N Thyagaraju Layout",
+  "lon": 77.6315922,
+  "lat": 13.0008352,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 5",
+  "lon": 77.6352346,
+  "lat": 12.9178503,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Further Extension",
+  "lon": 77.4906921,
+  "lat": 12.9660017,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "6th Block",
+  "lon": 77.4758433,
+  "lat": 12.9601467,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "5th Block",
+  "lon": 77.4821948,
+  "lat": 12.9599794,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "4th Block",
+  "lon": 77.4752425,
+  "lat": 12.9444211,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "3rd Block",
+  "lon": 77.4822806,
+  "lat": 12.9445884,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anand Nagar Colony",
+  "lon": 77.5906312,
+  "lat": 13.0313386,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "JP Nagar 4th Phase",
+  "lon": 77.5976425,
+  "lat": 12.9046372,
+  "place_type": "quarter"
+ },
+ {
+  "name": "HRBR Layout 1st Block",
+  "lon": 77.6452517,
+  "lat": 13.0198092,
+  "place_type": "quarter"
+ },
+ {
+  "name": "HBR Layout 3rd Block",
+  "lon": 77.6282197,
+  "lat": 13.0279415,
+  "place_type": "quarter"
+ },
+ {
+  "name": "HBR Layout 4th Block",
+  "lon": 77.6309958,
+  "lat": 13.0340406,
+  "place_type": "quarter"
+ },
+ {
+  "name": "D'Costa Square",
+  "lon": 77.6236546,
+  "lat": 13.0040769,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Balaji Layout",
+  "lon": 77.6236439,
+  "lat": 13.0014635,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lazar Layout",
+  "lon": 77.6198459,
+  "lat": 13.0015994,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chinnappa Garden",
+  "lon": 77.5986993,
+  "lat": 13.0049027,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Munireddypalya",
+  "lon": 77.6004052,
+  "lat": 13.0070771,
+  "place_type": "quarter"
+ },
+ {
+  "name": "SK Garden",
+  "lon": 77.6069927,
+  "lat": 13.0045682,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Marappa Garden",
+  "lon": 77.603538,
+  "lat": 13.0067007,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjanappa Garden",
+  "lon": 77.6001048,
+  "lat": 13.0082479,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anchappa Garden",
+  "lon": 77.59606,
+  "lat": 13.0100563,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Upper Palace Orchard",
+  "lon": 77.5810289,
+  "lat": 13.0074952,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rajajinagar 4M Block",
+  "lon": 77.5578707,
+  "lat": 12.982097,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dinnur",
+  "lon": 77.6032161,
+  "lat": 13.0229555,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jayanagar 3 East Block",
+  "lon": 77.5886035,
+  "lat": 12.93157,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Jayanagar 1st Block",
+  "lon": 77.5868976,
+  "lat": 12.9418488,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Jayanagar 2nd Block",
+  "lon": 77.5826382,
+  "lat": 12.9399039,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Hosakerehalli Layout",
+  "lon": 77.5423407,
+  "lat": 12.934592,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chikkabellanduru",
+  "lon": 77.7161372,
+  "lat": 12.912904,
+  "place_type": "quarter"
+ },
+ {
+  "name": "MCHS Colony",
+  "lon": 77.6264629,
+  "lat": 12.9155733,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "OMBR Layout",
+  "lon": 77.652778,
+  "lat": 13.0082113,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Madeena Nagar",
+  "lon": 77.6099861,
+  "lat": 12.9067393,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dwaraka Nagar",
+  "lon": 77.6186871,
+  "lat": 13.1208483,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bangarappa Nagar",
+  "lon": 77.5276422,
+  "lat": 12.9250188,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "RHB Colony",
+  "lon": 77.6969701,
+  "lat": 12.9938608,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Fatima Layout",
+  "lon": 77.6267123,
+  "lat": 13.0487624,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ilyas Nagar",
+  "lon": 77.569309,
+  "lat": 12.9070386,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pillaganahlli",
+  "lon": 77.581898,
+  "lat": 12.8472785,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "JHBCS Layout",
+  "lon": 77.564076,
+  "lat": 12.9122113,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kumaraswamy Layout 1st Stage",
+  "lon": 77.5637984,
+  "lat": 12.9078373,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kumaraswamy Layout 2nd Stage",
+  "lon": 77.5580746,
+  "lat": 12.9059,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vikram Nagar",
+  "lon": 77.5613308,
+  "lat": 12.8994971,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chandra Nagar",
+  "lon": 77.5631064,
+  "lat": 12.9008645,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bendre Nagar",
+  "lon": 77.5639218,
+  "lat": 12.910206,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Minaz Nagara",
+  "lon": 77.5617023,
+  "lat": 12.9119432,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shamanna Reddy Layout",
+  "lon": 77.6932286,
+  "lat": 12.9705428,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yashoda Nagar",
+  "lon": 77.5921065,
+  "lat": 13.0782791,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kogilu",
+  "lon": 77.6167721,
+  "lat": 13.103973,
+  "place_type": "quarter"
+ },
+ {
+  "name": "MLA Layout",
+  "lon": 77.5906795,
+  "lat": 13.0179119,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Subramanya Nagar 2nd Stage",
+  "lon": 77.5559556,
+  "lat": 13.0071764,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prakruthi Nagar",
+  "lon": 77.6157367,
+  "lat": 13.0978966,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pramodha Layout",
+  "lon": 77.5278756,
+  "lat": 12.9361971,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chikkabommasandra",
+  "lon": 77.5803933,
+  "lat": 13.0916685,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Doctors Layout",
+  "lon": 77.6581854,
+  "lat": 13.0053365,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sir M. Visvesvaraya Layout",
+  "lon": 77.6728073,
+  "lat": 12.8819431,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "TC Palya",
+  "lon": 77.7057327,
+  "lat": 13.0226152,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Karthik Nagar",
+  "lon": 77.6996751,
+  "lat": 12.9693761,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Royal Residency Layout",
+  "lon": 77.6119816,
+  "lat": 12.8811713,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tunga Nagar",
+  "lon": 77.4850273,
+  "lat": 12.9918039,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "SHBCS Layout",
+  "lon": 77.639603,
+  "lat": 12.928663,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "JK Pura",
+  "lon": 77.6007103,
+  "lat": 12.9513932,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Achaiah Chetty Layout",
+  "lon": 77.5830111,
+  "lat": 13.0134746,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rajajinagara 1st N Block",
+  "lon": 77.5523052,
+  "lat": 13.0051771,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Srikantan Layout",
+  "lon": 77.5820053,
+  "lat": 12.9880639,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gorkamantapalya",
+  "lon": 77.6645583,
+  "lat": 12.9763286,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nagavarapalaya",
+  "lon": 77.6640138,
+  "lat": 12.9898882,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Byrasandra",
+  "lon": 77.6657841,
+  "lat": 12.9822173,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kankanpalya",
+  "lon": 77.5839833,
+  "lat": 12.9421193,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chinnayanapalya",
+  "lon": 77.6009079,
+  "lat": 12.9479159,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pudupadacheri",
+  "lon": 77.6004437,
+  "lat": 12.9597921,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "D'Souza Nagar",
+  "lon": 77.5326392,
+  "lat": 12.9321399,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Abbaiah Reddy Layout",
+  "lon": 77.680936,
+  "lat": 12.9792262,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Krishnappa Garden",
+  "lon": 77.6593253,
+  "lat": 12.9774564,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Geleyara Balaga Layout",
+  "lon": 77.5061497,
+  "lat": 13.0712823,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Soundarya Layout",
+  "lon": 77.4967968,
+  "lat": 13.066906,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Muniswamappa Layout",
+  "lon": 77.4903689,
+  "lat": 13.0441126,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Defence Layout",
+  "lon": 77.5851779,
+  "lat": 13.0598706,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "LRDE Layout",
+  "lon": 77.7000388,
+  "lat": 12.9691435,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Alfa Gardens",
+  "lon": 77.7205333,
+  "lat": 13.0065256,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MSR Layout",
+  "lon": 77.701236,
+  "lat": 12.9519005,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nelagedaranahalli",
+  "lon": 77.5047107,
+  "lat": 13.0308565,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hanuman Nagar",
+  "lon": 77.6561147,
+  "lat": 12.9700949,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Junnasandra",
+  "lon": 77.6835161,
+  "lat": 12.9064203,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Thimanahalli",
+  "lon": 77.5369629,
+  "lat": 12.9768749,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arkavathy Layout 17th Block",
+  "lon": 77.6411292,
+  "lat": 13.0560811,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arkavathy Layout 5th Block",
+  "lon": 77.6405632,
+  "lat": 13.0634049,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Arkavathy Layout 11th Block",
+  "lon": 77.6260981,
+  "lat": 13.0596973,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ferrar Nagar",
+  "lon": 77.5642942,
+  "lat": 13.1164358,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "GarvebhaviPalya",
+  "lon": 77.6345825,
+  "lat": 12.8950661,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Papaiah Layout",
+  "lon": 77.6548058,
+  "lat": 13.0271602,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hennur",
+  "lon": 77.6413572,
+  "lat": 13.037077,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Ganigarapalya",
+  "lon": 77.5317085,
+  "lat": 12.8731989,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jai Bheema Nagar",
+  "lon": 77.6169759,
+  "lat": 12.9194294,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vasanthapura",
+  "lon": 77.5498322,
+  "lat": 12.8982552,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Geetha Colony",
+  "lon": 77.5854935,
+  "lat": 12.9297257,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Telecom Layout 10th Block",
+  "lon": 77.6297222,
+  "lat": 13.0411786,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chikka Kammanahalli",
+  "lon": 77.5998983,
+  "lat": 12.8487154,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "IDBI Layout",
+  "lon": 77.5861144,
+  "lat": 12.861657,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kalena Agrahara",
+  "lon": 77.5911918,
+  "lat": 12.8658068,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dodda Kammanahalli",
+  "lon": 77.5992545,
+  "lat": 12.8583256,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BHCS Layout",
+  "lon": 77.5283825,
+  "lat": 12.9013482,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "KFSC Layout",
+  "lon": 77.6331469,
+  "lat": 13.0123352,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "CQAL Layout",
+  "lon": 77.5682911,
+  "lat": 13.107164,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "B Channasandra",
+  "lon": 77.6602721,
+  "lat": 13.0099152,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chikka Banasawadi",
+  "lon": 77.6470247,
+  "lat": 13.0071136,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Subbayanapalya",
+  "lon": 77.641848,
+  "lat": 13.0081041,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Saitpalya",
+  "lon": 77.629416,
+  "lat": 13.0115982,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kariyannanapalya",
+  "lon": 77.6286113,
+  "lat": 13.0141331,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kasturi Nagar 2nd Stage",
+  "lon": 77.6618586,
+  "lat": 13.0014412,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jai Jawan Nagar",
+  "lon": 77.642654,
+  "lat": 13.0071751,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "RMS Colony",
+  "lon": 77.5767307,
+  "lat": 13.0395646,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gurudarshan Layout",
+  "lon": 77.5610766,
+  "lat": 13.0719654,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chamundeshwari Layout",
+  "lon": 77.5555723,
+  "lat": 13.0667714,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vaishnavi Layout",
+  "lon": 77.5529965,
+  "lat": 13.0768415,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "AMS Layout",
+  "lon": 77.5585759,
+  "lat": 13.0877316,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Narasipura Layout",
+  "lon": 77.5604872,
+  "lat": 13.0822398,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "HMT Colony",
+  "lon": 77.5575408,
+  "lat": 13.0837969,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nagasandra",
+  "lon": 77.5004286,
+  "lat": 13.0409678,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Banashankari",
+  "lon": 77.556621,
+  "lat": 12.9278196,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Byraveshwara Nagara",
+  "lon": 77.491124,
+  "lat": 13.0373801,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Venugopala Nagara",
+  "lon": 77.4939859,
+  "lat": 13.0397318,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chinnanna Layout",
+  "lon": 77.6110603,
+  "lat": 13.0256105,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Cholanayakanahalli",
+  "lon": 77.5975272,
+  "lat": 13.0364498,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "RBI Colony",
+  "lon": 77.5885498,
+  "lat": 13.0287777,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Krishnappa Block",
+  "lon": 77.5900049,
+  "lat": 13.0201254,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dollar Scheme Colony",
+  "lon": 77.6195361,
+  "lat": 12.9181537,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sri Sai Layout",
+  "lon": 77.64454,
+  "lat": 13.0395959,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chamundi Nagara",
+  "lon": 77.5993048,
+  "lat": 13.0341222,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rahat Bagh",
+  "lon": 77.6613684,
+  "lat": 12.9914863,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nehru Nagar",
+  "lon": 77.5755584,
+  "lat": 12.9869634,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jogi Colony",
+  "lon": 77.6128131,
+  "lat": 12.9309178,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Channama Layout",
+  "lon": 77.7126762,
+  "lat": 12.9791406,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sarovara Layout",
+  "lon": 77.5815573,
+  "lat": 13.0531468,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bestcounty2",
+  "lon": 77.5442803,
+  "lat": 13.0929046,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MCHS Layout",
+  "lon": 77.6053029,
+  "lat": 13.0734404,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramaswami Layout",
+  "lon": 77.7499679,
+  "lat": 12.9373974,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maruthi Layout",
+  "lon": 77.6067432,
+  "lat": 12.9204015,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "KPC Layout",
+  "lon": 77.6778517,
+  "lat": 12.9041861,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Muneshwara Layout",
+  "lon": 77.67165,
+  "lat": 13.0181811,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjanapura 10th Block",
+  "lon": 77.5703537,
+  "lat": 12.8559982,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjanapura 9th Block",
+  "lon": 77.5670063,
+  "lat": 12.8566677,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjanapura 8th Block",
+  "lon": 77.5549257,
+  "lat": 12.8588433,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjanapura 7th Block",
+  "lon": 77.5544965,
+  "lat": 12.8623159,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjanapura 6th Block",
+  "lon": 77.5518358,
+  "lat": 12.8536761,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjanapura 3rd Block",
+  "lon": 77.5557411,
+  "lat": 12.8644392,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjanapura 5th Block",
+  "lon": 77.5584447,
+  "lat": 12.8576509,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjanapura 4th Block",
+  "lon": 77.5597215,
+  "lat": 12.8586864,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjanapura 2nd Block",
+  "lon": 77.5498187,
+  "lat": 12.8628703,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjanapura 1st Block",
+  "lon": 77.5477588,
+  "lat": 12.8588538,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Syed Block",
+  "lon": 77.6744108,
+  "lat": 12.9659706,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gandhi Circle",
+  "lon": 77.7468721,
+  "lat": 12.9400923,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Palanahalli",
+  "lon": 77.6146643,
+  "lat": 13.1163349,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Talacauvery Layout",
+  "lon": 77.6803457,
+  "lat": 12.9672445,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kasavanahalli",
+  "lon": 77.6745075,
+  "lat": 12.8977737,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Tirumala Nagar",
+  "lon": 77.5637894,
+  "lat": 13.0985808,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Srinivas Nagar",
+  "lon": 77.554129,
+  "lat": 12.9363569,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Panathur Dinne",
+  "lon": 77.7123874,
+  "lat": 12.9308276,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "GJM Sai Garden Layout",
+  "lon": 77.7178296,
+  "lat": 12.9524185,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maruthi House Building Co-operative Society Layout",
+  "lon": 77.5418368,
+  "lat": 12.9977407,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhimajyothi LIC HBCS Layout",
+  "lon": 77.5414636,
+  "lat": 12.9980709,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Waseem Layout",
+  "lon": 77.6267338,
+  "lat": 13.1056449,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Fakir Colony",
+  "lon": 77.6285684,
+  "lat": 13.1061674,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ambedkar Colony",
+  "lon": 77.6951918,
+  "lat": 12.9708934,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Wasa Layout",
+  "lon": 77.6981476,
+  "lat": 12.9706019,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chettupalya",
+  "lon": 77.4852955,
+  "lat": 12.896025,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Brooke Bond",
+  "lon": 77.7493148,
+  "lat": 12.9635616,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pai Layout",
+  "lon": 77.6666772,
+  "lat": 12.993111,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gangappa Layout",
+  "lon": 77.6698294,
+  "lat": 12.9928585,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vasanthappa Block",
+  "lon": 77.588633,
+  "lat": 13.0258705,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Green Leaf Layout",
+  "lon": 77.6294703,
+  "lat": 12.9352939,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chandra Reddy Layout",
+  "lon": 77.6301,
+  "lat": 12.9352292,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Badrappa Layout",
+  "lon": 77.576034,
+  "lat": 13.0514401,
+  "place_type": "quarter"
+ },
+ {
+  "name": "N. G. R. Layout",
+  "lon": 77.6223618,
+  "lat": 12.9119629,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Thubarahalli Palya",
+  "lon": 77.7227717,
+  "lat": 12.9601044,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nanjappa Layout",
+  "lon": 77.5566819,
+  "lat": 13.0682587,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MEG Layout",
+  "lon": 77.677326,
+  "lat": 12.9922767,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kanakashree Layout",
+  "lon": 77.6542613,
+  "lat": 13.0517881,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Evergreen Layout",
+  "lon": 77.6504338,
+  "lat": 13.0581531,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kothnur Lake View Layout",
+  "lon": 77.5785586,
+  "lat": 12.8718026,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Wellington Paradise Layout",
+  "lon": 77.6408228,
+  "lat": 12.8785082,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramanna Gardens",
+  "lon": 77.5548354,
+  "lat": 13.0650738,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "SFHS Layout",
+  "lon": 77.6016337,
+  "lat": 12.9141537,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Subedar Garden",
+  "lon": 77.6435459,
+  "lat": 12.9800087,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramachandrapura",
+  "lon": 77.5517731,
+  "lat": 13.0620949,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bethel Nagar",
+  "lon": 77.7172101,
+  "lat": 13.0054071,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Muneshwara Nagar",
+  "lon": 77.7132511,
+  "lat": 13.0052451,
+  "place_type": "neighbourhood"
+ }
+]

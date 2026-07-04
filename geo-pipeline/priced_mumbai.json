@@ -1,0 +1,1658 @@
+[
+ {
+  "id": "bandra-west",
+  "name": "Bandra West",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 45000,
+   "max": 70000
+  },
+  "rent_2bhk": {
+   "min": 80000,
+   "max": 140000
+  },
+  "rent_3bhk": {
+   "min": 150000,
+   "max": 280000
+  },
+  "buy_price_per_sqft": {
+   "min": 35000,
+   "max": 55000
+  },
+  "data_confidence": "low",
+  "notes": "Iconic upscale suburb, celebrity homes"
+ },
+ {
+  "id": "bandra-east",
+  "name": "Bandra East",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 23000,
+   "max": 35500
+  },
+  "rent_2bhk": {
+   "min": 38200,
+   "max": 62600
+  },
+  "rent_3bhk": {
+   "min": 61700,
+   "max": 94100
+  },
+  "buy_price_per_sqft": {
+   "min": 10400,
+   "max": 16600
+  },
+  "data_confidence": "low",
+  "notes": "BKC-adjacent, redeveloping mill/slum-rehab mix"
+ },
+ {
+  "id": "santacruz-west",
+  "name": "Santacruz West",
+  "tier_rent": 1,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 34500,
+   "max": 55000
+  },
+  "rent_2bhk": {
+   "min": 64300,
+   "max": 104300
+  },
+  "rent_3bhk": {
+   "min": 121900,
+   "max": 215000
+  },
+  "buy_price_per_sqft": {
+   "min": 16600,
+   "max": 26500
+  },
+  "data_confidence": "low",
+  "notes": "Upscale western suburb"
+ },
+ {
+  "id": "santacruz-east",
+  "name": "Santacruz East",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 24700,
+   "max": 37200
+  },
+  "rent_2bhk": {
+   "min": 41700,
+   "max": 57200
+  },
+  "rent_3bhk": {
+   "min": 68300,
+   "max": 91200
+  },
+  "buy_price_per_sqft": {
+   "min": 10300,
+   "max": 15600
+  },
+  "data_confidence": "low",
+  "notes": "Airport-adjacent eastern suburb"
+ },
+ {
+  "id": "vile-parle-west",
+  "name": "Vile Parle West",
+  "tier_rent": 1,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 33500,
+   "max": 52300
+  },
+  "rent_2bhk": {
+   "min": 63100,
+   "max": 115800
+  },
+  "rent_3bhk": {
+   "min": 121700,
+   "max": 223300
+  },
+  "buy_price_per_sqft": {
+   "min": 16300,
+   "max": 27200
+  },
+  "data_confidence": "low",
+  "notes": "Upscale western suburb"
+ },
+ {
+  "id": "vile-parle-east",
+  "name": "Vile Parle East",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 23700,
+   "max": 34300
+  },
+  "rent_2bhk": {
+   "min": 41600,
+   "max": 63300
+  },
+  "rent_3bhk": {
+   "min": 61100,
+   "max": 99700
+  },
+  "buy_price_per_sqft": {
+   "min": 9900,
+   "max": 16800
+  },
+  "data_confidence": "low",
+  "notes": "Airport-adjacent eastern suburb"
+ },
+ {
+  "id": "andheri-west",
+  "name": "Andheri West",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 25000,
+   "max": 38000
+  },
+  "rent_2bhk": {
+   "min": 40000,
+   "max": 60000
+  },
+  "rent_3bhk": {
+   "min": 65000,
+   "max": 95000
+  },
+  "buy_price_per_sqft": {
+   "min": 18000,
+   "max": 26000
+  },
+  "data_confidence": "medium",
+  "notes": "Commercial + residential hub, well connected"
+ },
+ {
+  "id": "andheri-east",
+  "name": "Andheri East",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 23600,
+   "max": 36300
+  },
+  "rent_2bhk": {
+   "min": 41800,
+   "max": 58300
+  },
+  "rent_3bhk": {
+   "min": 63600,
+   "max": 91200
+  },
+  "buy_price_per_sqft": {
+   "min": 11000,
+   "max": 15100
+  },
+  "data_confidence": "low",
+  "notes": "Commercial/airport-adjacent, mixed residential"
+ },
+ {
+  "id": "juhu",
+  "name": "Juhu",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 40000,
+   "max": 60000
+  },
+  "rent_2bhk": {
+   "min": 70000,
+   "max": 120000
+  },
+  "rent_3bhk": {
+   "min": 130000,
+   "max": 240000
+  },
+  "buy_price_per_sqft": {
+   "min": 30000,
+   "max": 48000
+  },
+  "data_confidence": "low",
+  "notes": "Beachside premium locality"
+ },
+ {
+  "id": "versova",
+  "name": "Versova",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 24200,
+   "max": 37400
+  },
+  "rent_2bhk": {
+   "min": 38900,
+   "max": 60200
+  },
+  "rent_3bhk": {
+   "min": 61900,
+   "max": 90400
+  },
+  "buy_price_per_sqft": {
+   "min": 16000,
+   "max": 26900
+  },
+  "data_confidence": "low",
+  "notes": "Beachside western suburb, film industry"
+ },
+ {
+  "id": "jogeshwari-west",
+  "name": "Jogeshwari West",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 15400,
+   "max": 21900
+  },
+  "rent_2bhk": {
+   "min": 23900,
+   "max": 37900
+  },
+  "rent_3bhk": {
+   "min": 37300,
+   "max": 54600
+  },
+  "buy_price_per_sqft": {
+   "min": 10200,
+   "max": 16700
+  },
+  "data_confidence": "low",
+  "notes": "Established western suburb"
+ },
+ {
+  "id": "jogeshwari-east",
+  "name": "Jogeshwari East",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 15800,
+   "max": 22100
+  },
+  "rent_2bhk": {
+   "min": 24300,
+   "max": 34600
+  },
+  "rent_3bhk": {
+   "min": 38400,
+   "max": 52100
+  },
+  "buy_price_per_sqft": {
+   "min": 7500,
+   "max": 10600
+  },
+  "data_confidence": "low",
+  "notes": "Industrial-adjacent eastern suburb"
+ },
+ {
+  "id": "goregaon-west",
+  "name": "Goregaon West",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 22700,
+   "max": 34700
+  },
+  "rent_2bhk": {
+   "min": 41700,
+   "max": 63200
+  },
+  "rent_3bhk": {
+   "min": 63500,
+   "max": 96600
+  },
+  "buy_price_per_sqft": {
+   "min": 10800,
+   "max": 15100
+  },
+  "data_confidence": "low",
+  "notes": "Established suburb, good connectivity"
+ },
+ {
+  "id": "goregaon-east",
+  "name": "Goregaon East",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 15900,
+   "max": 24300
+  },
+  "rent_2bhk": {
+   "min": 23500,
+   "max": 34200
+  },
+  "rent_3bhk": {
+   "min": 36100,
+   "max": 52900
+  },
+  "buy_price_per_sqft": {
+   "min": 10300,
+   "max": 16300
+  },
+  "data_confidence": "low",
+  "notes": "Film City-adjacent, commercial growth"
+ },
+ {
+  "id": "malad-west",
+  "name": "Malad West",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 25100,
+   "max": 36600
+  },
+  "rent_2bhk": {
+   "min": 39900,
+   "max": 56600
+  },
+  "rent_3bhk": {
+   "min": 67100,
+   "max": 94100
+  },
+  "buy_price_per_sqft": {
+   "min": 10700,
+   "max": 16400
+  },
+  "data_confidence": "low",
+  "notes": "Established western suburb"
+ },
+ {
+  "id": "malad-east",
+  "name": "Malad East",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 15600,
+   "max": 23600
+  },
+  "rent_2bhk": {
+   "min": 24200,
+   "max": 36600
+  },
+  "rent_3bhk": {
+   "min": 36100,
+   "max": 56100
+  },
+  "buy_price_per_sqft": {
+   "min": 7500,
+   "max": 10400
+  },
+  "data_confidence": "low",
+  "notes": "Developing eastern suburb"
+ },
+ {
+  "id": "kandivali-west",
+  "name": "Kandivali West",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 13000,
+   "max": 19000
+  },
+  "rent_2bhk": {
+   "min": 20000,
+   "max": 29000
+  },
+  "rent_3bhk": {
+   "min": 31000,
+   "max": 44000
+  },
+  "buy_price_per_sqft": {
+   "min": 9500,
+   "max": 13000
+  },
+  "data_confidence": "medium",
+  "notes": "Value suburb, growing infra"
+ },
+ {
+  "id": "kandivali-east",
+  "name": "Kandivali East",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 16200,
+   "max": 22800
+  },
+  "rent_2bhk": {
+   "min": 25600,
+   "max": 35500
+  },
+  "rent_3bhk": {
+   "min": 37000,
+   "max": 55100
+  },
+  "buy_price_per_sqft": {
+   "min": 7500,
+   "max": 11300
+  },
+  "data_confidence": "low",
+  "notes": "Developing eastern suburb"
+ },
+ {
+  "id": "borivali-west",
+  "name": "Borivali West",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 15000,
+   "max": 21000
+  },
+  "rent_2bhk": {
+   "min": 23000,
+   "max": 33000
+  },
+  "rent_3bhk": {
+   "min": 35000,
+   "max": 50000
+  },
+  "buy_price_per_sqft": {
+   "min": 11000,
+   "max": 15000
+  },
+  "data_confidence": "medium",
+  "notes": "Family-friendly, near national park"
+ },
+ {
+  "id": "borivali-east",
+  "name": "Borivali East",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 16300,
+   "max": 23100
+  },
+  "rent_2bhk": {
+   "min": 24800,
+   "max": 34000
+  },
+  "rent_3bhk": {
+   "min": 39300,
+   "max": 52900
+  },
+  "buy_price_per_sqft": {
+   "min": 7600,
+   "max": 10900
+  },
+  "data_confidence": "low",
+  "notes": "Family suburb, national park adjacent"
+ },
+ {
+  "id": "worli",
+  "name": "Worli",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 50000,
+   "max": 75000
+  },
+  "rent_2bhk": {
+   "min": 90000,
+   "max": 160000
+  },
+  "rent_3bhk": {
+   "min": 170000,
+   "max": 320000
+  },
+  "buy_price_per_sqft": {
+   "min": 40000,
+   "max": 60000
+  },
+  "data_confidence": "low",
+  "notes": "Sea-facing luxury towers"
+ },
+ {
+  "id": "lower-parel",
+  "name": "Lower Parel",
+  "tier_rent": 1,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 35000,
+   "max": 50000
+  },
+  "rent_2bhk": {
+   "min": 55000,
+   "max": 85000
+  },
+  "rent_3bhk": {
+   "min": 90000,
+   "max": 150000
+  },
+  "buy_price_per_sqft": {
+   "min": 25000,
+   "max": 35000
+  },
+  "data_confidence": "medium",
+  "notes": "Redeveloped mill-land, corporate towers"
+ },
+ {
+  "id": "prabhadevi",
+  "name": "Prabhadevi",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 34100,
+   "max": 53600
+  },
+  "rent_2bhk": {
+   "min": 65200,
+   "max": 108700
+  },
+  "rent_3bhk": {
+   "min": 118400,
+   "max": 211200
+  },
+  "buy_price_per_sqft": {
+   "min": 27500,
+   "max": 49400
+  },
+  "data_confidence": "low",
+  "notes": "Prime central Mumbai, sea-facing"
+ },
+ {
+  "id": "dadar-west",
+  "name": "Dadar West",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 23600,
+   "max": 35300
+  },
+  "rent_2bhk": {
+   "min": 41700,
+   "max": 60700
+  },
+  "rent_3bhk": {
+   "min": 65300,
+   "max": 98800
+  },
+  "buy_price_per_sqft": {
+   "min": 16600,
+   "max": 26600
+  },
+  "data_confidence": "low",
+  "notes": "Prime central Mumbai, cultural hub"
+ },
+ {
+  "id": "dadar-east",
+  "name": "Dadar East",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 25400,
+   "max": 36300
+  },
+  "rent_2bhk": {
+   "min": 37700,
+   "max": 57600
+  },
+  "rent_3bhk": {
+   "min": 62100,
+   "max": 98900
+  },
+  "buy_price_per_sqft": {
+   "min": 10000,
+   "max": 16100
+  },
+  "data_confidence": "low",
+  "notes": "Central hub, mixed old/new development"
+ },
+ {
+  "id": "parel",
+  "name": "Parel",
+  "tier_rent": 1,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 36100,
+   "max": 55200
+  },
+  "rent_2bhk": {
+   "min": 63600,
+   "max": 104000
+  },
+  "rent_3bhk": {
+   "min": 123300,
+   "max": 210100
+  },
+  "buy_price_per_sqft": {
+   "min": 16800,
+   "max": 25200
+  },
+  "data_confidence": "low",
+  "notes": "Redeveloped mill land, corporate towers"
+ },
+ {
+  "id": "mahim",
+  "name": "Mahim",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 23400,
+   "max": 34800
+  },
+  "rent_2bhk": {
+   "min": 39100,
+   "max": 58800
+  },
+  "rent_3bhk": {
+   "min": 68800,
+   "max": 95800
+  },
+  "buy_price_per_sqft": {
+   "min": 16400,
+   "max": 25100
+  },
+  "data_confidence": "low",
+  "notes": "Central-west, heritage residential"
+ },
+ {
+  "id": "wadala",
+  "name": "Wadala",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 23200,
+   "max": 37700
+  },
+  "rent_2bhk": {
+   "min": 41300,
+   "max": 58700
+  },
+  "rent_3bhk": {
+   "min": 67200,
+   "max": 89800
+  },
+  "buy_price_per_sqft": {
+   "min": 11000,
+   "max": 15400
+  },
+  "data_confidence": "low",
+  "notes": "Central-east, improving infrastructure"
+ },
+ {
+  "id": "mazgaon",
+  "name": "Mazgaon",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 24500,
+   "max": 37200
+  },
+  "rent_2bhk": {
+   "min": 38000,
+   "max": 61500
+  },
+  "rent_3bhk": {
+   "min": 64100,
+   "max": 94400
+  },
+  "buy_price_per_sqft": {
+   "min": 10400,
+   "max": 16700
+  },
+  "data_confidence": "low",
+  "notes": "Port-adjacent central Mumbai"
+ },
+ {
+  "id": "colaba",
+  "name": "Colaba",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 34300,
+   "max": 53600
+  },
+  "rent_2bhk": {
+   "min": 65100,
+   "max": 103700
+  },
+  "rent_3bhk": {
+   "min": 115000,
+   "max": 221600
+  },
+  "buy_price_per_sqft": {
+   "min": 29000,
+   "max": 47500
+  },
+  "data_confidence": "low",
+  "notes": "South Mumbai landmark district"
+ },
+ {
+  "id": "cuffe-parade",
+  "name": "Cuffe Parade",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 34200,
+   "max": 53000
+  },
+  "rent_2bhk": {
+   "min": 65200,
+   "max": 104700
+  },
+  "rent_3bhk": {
+   "min": 121400,
+   "max": 213500
+  },
+  "buy_price_per_sqft": {
+   "min": 27800,
+   "max": 49500
+  },
+  "data_confidence": "low",
+  "notes": "Sea-facing South Mumbai luxury"
+ },
+ {
+  "id": "malabar-hill",
+  "name": "Malabar Hill",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 55000,
+   "max": 85000
+  },
+  "rent_2bhk": {
+   "min": 100000,
+   "max": 180000
+  },
+  "rent_3bhk": {
+   "min": 200000,
+   "max": 400000
+  },
+  "buy_price_per_sqft": {
+   "min": 50000,
+   "max": 80000
+  },
+  "data_confidence": "low",
+  "notes": "Most premium South Mumbai address"
+ },
+ {
+  "id": "fort",
+  "name": "Fort",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 33900,
+   "max": 56500
+  },
+  "rent_2bhk": {
+   "min": 64000,
+   "max": 105500
+  },
+  "rent_3bhk": {
+   "min": 116500,
+   "max": 217800
+  },
+  "buy_price_per_sqft": {
+   "min": 28400,
+   "max": 51800
+  },
+  "data_confidence": "low",
+  "notes": "Historic CBD, commercial-residential mix"
+ },
+ {
+  "id": "churchgate",
+  "name": "Churchgate",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 36700,
+   "max": 53700
+  },
+  "rent_2bhk": {
+   "min": 64400,
+   "max": 112200
+  },
+  "rent_3bhk": {
+   "min": 119200,
+   "max": 212000
+  },
+  "buy_price_per_sqft": {
+   "min": 27400,
+   "max": 51300
+  },
+  "data_confidence": "low",
+  "notes": "CBD South Mumbai, heritage premium"
+ },
+ {
+  "id": "girgaon",
+  "name": "Girgaon",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 24500,
+   "max": 37400
+  },
+  "rent_2bhk": {
+   "min": 40600,
+   "max": 58600
+  },
+  "rent_3bhk": {
+   "min": 62300,
+   "max": 89800
+  },
+  "buy_price_per_sqft": {
+   "min": 17200,
+   "max": 27500
+  },
+  "data_confidence": "low",
+  "notes": "Old Mumbai heritage neighborhood"
+ },
+ {
+  "id": "bandra-kurla-complex",
+  "name": "Bandra Kurla Complex",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 34900,
+   "max": 53900
+  },
+  "rent_2bhk": {
+   "min": 61800,
+   "max": 112800
+  },
+  "rent_3bhk": {
+   "min": 124300,
+   "max": 229000
+  },
+  "buy_price_per_sqft": {
+   "min": 27700,
+   "max": 47900
+  },
+  "data_confidence": "low",
+  "notes": "Mumbai's financial district, ultra-premium"
+ },
+ {
+  "id": "kurla-west",
+  "name": "Kurla West",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 16100,
+   "max": 22700
+  },
+  "rent_2bhk": {
+   "min": 23500,
+   "max": 35200
+  },
+  "rent_3bhk": {
+   "min": 36300,
+   "max": 54100
+  },
+  "buy_price_per_sqft": {
+   "min": 7200,
+   "max": 11600
+  },
+  "data_confidence": "low",
+  "notes": "Central transit hub"
+ },
+ {
+  "id": "kurla-east",
+  "name": "Kurla East",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 10300,
+   "max": 15000
+  },
+  "rent_2bhk": {
+   "min": 17700,
+   "max": 24000
+  },
+  "rent_3bhk": {
+   "min": 28500,
+   "max": 36000
+  },
+  "buy_price_per_sqft": {
+   "min": 7200,
+   "max": 10500
+  },
+  "data_confidence": "low",
+  "notes": "Industrial/transit hub, budget housing"
+ },
+ {
+  "id": "ghatkopar-west",
+  "name": "Ghatkopar West",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 15500,
+   "max": 24300
+  },
+  "rent_2bhk": {
+   "min": 24200,
+   "max": 34400
+  },
+  "rent_3bhk": {
+   "min": 36700,
+   "max": 53500
+  },
+  "buy_price_per_sqft": {
+   "min": 10000,
+   "max": 15500
+  },
+  "data_confidence": "low",
+  "notes": "Established, well-connected suburb"
+ },
+ {
+  "id": "ghatkopar-east",
+  "name": "Ghatkopar East",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 16000,
+   "max": 23000
+  },
+  "rent_2bhk": {
+   "min": 25000,
+   "max": 36000
+  },
+  "rent_3bhk": {
+   "min": 38000,
+   "max": 55000
+  },
+  "buy_price_per_sqft": {
+   "min": 12000,
+   "max": 16000
+  },
+  "data_confidence": "medium",
+  "notes": "Central suburb, metro hub"
+ },
+ {
+  "id": "vikhroli-west",
+  "name": "Vikhroli West",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 22800,
+   "max": 35100
+  },
+  "rent_2bhk": {
+   "min": 40100,
+   "max": 59600
+  },
+  "rent_3bhk": {
+   "min": 65800,
+   "max": 90800
+  },
+  "buy_price_per_sqft": {
+   "min": 10900,
+   "max": 15500
+  },
+  "data_confidence": "low",
+  "notes": "Established western suburb"
+ },
+ {
+  "id": "vikhroli-east",
+  "name": "Vikhroli East",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 16700,
+   "max": 21700
+  },
+  "rent_2bhk": {
+   "min": 24700,
+   "max": 34900
+  },
+  "rent_3bhk": {
+   "min": 37800,
+   "max": 55900
+  },
+  "buy_price_per_sqft": {
+   "min": 7700,
+   "max": 11000
+  },
+  "data_confidence": "low",
+  "notes": "Industrial-adjacent eastern suburb"
+ },
+ {
+  "id": "powai",
+  "name": "Powai",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 28000,
+   "max": 40000
+  },
+  "rent_2bhk": {
+   "min": 45000,
+   "max": 65000
+  },
+  "rent_3bhk": {
+   "min": 70000,
+   "max": 100000
+  },
+  "buy_price_per_sqft": {
+   "min": 20000,
+   "max": 28000
+  },
+  "data_confidence": "medium",
+  "notes": "IT hub, lakeside, family-friendly"
+ },
+ {
+  "id": "bhandup-west",
+  "name": "Bhandup West",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 16600,
+   "max": 23000
+  },
+  "rent_2bhk": {
+   "min": 23900,
+   "max": 37800
+  },
+  "rent_3bhk": {
+   "min": 38800,
+   "max": 57600
+  },
+  "buy_price_per_sqft": {
+   "min": 7400,
+   "max": 10500
+  },
+  "data_confidence": "low",
+  "notes": "Eastern suburb, improving connectivity"
+ },
+ {
+  "id": "bhandup-east",
+  "name": "Bhandup East",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 11000,
+   "max": 16300
+  },
+  "rent_2bhk": {
+   "min": 17900,
+   "max": 25900
+  },
+  "rent_3bhk": {
+   "min": 25500,
+   "max": 37200
+  },
+  "buy_price_per_sqft": {
+   "min": 7200,
+   "max": 10700
+  },
+  "data_confidence": "low",
+  "notes": "Industrial-adjacent eastern suburb"
+ },
+ {
+  "id": "mulund-west",
+  "name": "Mulund West",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 14000,
+   "max": 20000
+  },
+  "rent_2bhk": {
+   "min": 22000,
+   "max": 31000
+  },
+  "rent_3bhk": {
+   "min": 33000,
+   "max": 47000
+  },
+  "buy_price_per_sqft": {
+   "min": 10500,
+   "max": 14500
+  },
+  "data_confidence": "medium",
+  "notes": "Green, well-planned eastern suburb"
+ },
+ {
+  "id": "mulund-east",
+  "name": "Mulund East",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 15800,
+   "max": 22500
+  },
+  "rent_2bhk": {
+   "min": 25700,
+   "max": 35100
+  },
+  "rent_3bhk": {
+   "min": 37500,
+   "max": 53800
+  },
+  "buy_price_per_sqft": {
+   "min": 7300,
+   "max": 10800
+  },
+  "data_confidence": "low",
+  "notes": "Eastern extension of Mulund"
+ },
+ {
+  "id": "chembur",
+  "name": "Chembur",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 18000,
+   "max": 26000
+  },
+  "rent_2bhk": {
+   "min": 28000,
+   "max": 40000
+  },
+  "rent_3bhk": {
+   "min": 42000,
+   "max": 60000
+  },
+  "buy_price_per_sqft": {
+   "min": 13000,
+   "max": 18000
+  },
+  "data_confidence": "medium",
+  "notes": "Established, good metro connectivity"
+ },
+ {
+  "id": "deonar",
+  "name": "Deonar",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 10300,
+   "max": 15600
+  },
+  "rent_2bhk": {
+   "min": 16300,
+   "max": 25300
+  },
+  "rent_3bhk": {
+   "min": 28600,
+   "max": 40000
+  },
+  "buy_price_per_sqft": {
+   "min": 7300,
+   "max": 10900
+  },
+  "data_confidence": "low",
+  "notes": "Eastern suburb, industrial-adjacent"
+ },
+ {
+  "id": "khar-west",
+  "name": "Khar West",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 34500,
+   "max": 54300
+  },
+  "rent_2bhk": {
+   "min": 63300,
+   "max": 113500
+  },
+  "rent_3bhk": {
+   "min": 115400,
+   "max": 227700
+  },
+  "buy_price_per_sqft": {
+   "min": 26800,
+   "max": 49300
+  },
+  "data_confidence": "low",
+  "notes": "Upscale western suburb, Bandra-adjacent"
+ },
+ {
+  "id": "dahisar",
+  "name": "Dahisar",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 10400,
+   "max": 16600
+  },
+  "rent_2bhk": {
+   "min": 16500,
+   "max": 24000
+  },
+  "rent_3bhk": {
+   "min": 27600,
+   "max": 39300
+  },
+  "buy_price_per_sqft": {
+   "min": 7900,
+   "max": 11600
+  },
+  "data_confidence": "low",
+  "notes": "Northern extreme suburb, budget-friendly"
+ },
+ {
+  "id": "mira-road",
+  "name": "Mira Road",
+  "tier_rent": 4,
+  "tier_buy": 5,
+  "rent_1bhk": {
+   "min": 10400,
+   "max": 15200
+  },
+  "rent_2bhk": {
+   "min": 16900,
+   "max": 25300
+  },
+  "rent_3bhk": {
+   "min": 27100,
+   "max": 36800
+  },
+  "buy_price_per_sqft": {
+   "min": 4700,
+   "max": 6900
+  },
+  "data_confidence": "low",
+  "notes": "Far northern extension, budget-friendly"
+ },
+ {
+  "id": "matunga",
+  "name": "Matunga",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 25000,
+   "max": 33800
+  },
+  "rent_2bhk": {
+   "min": 39000,
+   "max": 63100
+  },
+  "rent_3bhk": {
+   "min": 66300,
+   "max": 98600
+  },
+  "buy_price_per_sqft": {
+   "min": 17900,
+   "max": 25600
+  },
+  "data_confidence": "low",
+  "notes": "Cultural hub, planned old-Mumbai layout"
+ },
+ {
+  "id": "sion",
+  "name": "Sion",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 24800,
+   "max": 37500
+  },
+  "rent_2bhk": {
+   "min": 38800,
+   "max": 59900
+  },
+  "rent_3bhk": {
+   "min": 63400,
+   "max": 99900
+  },
+  "buy_price_per_sqft": {
+   "min": 10300,
+   "max": 15400
+  },
+  "data_confidence": "low",
+  "notes": "Central Mumbai, well connected"
+ },
+ {
+  "id": "byculla",
+  "name": "Byculla",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 24000,
+   "max": 34900
+  },
+  "rent_2bhk": {
+   "min": 42200,
+   "max": 59200
+  },
+  "rent_3bhk": {
+   "min": 62700,
+   "max": 91300
+  },
+  "buy_price_per_sqft": {
+   "min": 9900,
+   "max": 16500
+  },
+  "data_confidence": "low",
+  "notes": "Central Mumbai, redeveloping mill land"
+ },
+ {
+  "id": "nepean-sea-road",
+  "name": "Nepean Sea Road",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 33700,
+   "max": 52900
+  },
+  "rent_2bhk": {
+   "min": 63800,
+   "max": 103900
+  },
+  "rent_3bhk": {
+   "min": 121500,
+   "max": 215700
+  },
+  "buy_price_per_sqft": {
+   "min": 26700,
+   "max": 48800
+  },
+  "data_confidence": "low",
+  "notes": "Ultra-premium South Mumbai address"
+ },
+ {
+  "id": "walkeshwar",
+  "name": "Walkeshwar",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 34900,
+   "max": 56700
+  },
+  "rent_2bhk": {
+   "min": 66800,
+   "max": 116200
+  },
+  "rent_3bhk": {
+   "min": 117100,
+   "max": 215100
+  },
+  "buy_price_per_sqft": {
+   "min": 26800,
+   "max": 52600
+  },
+  "data_confidence": "low",
+  "notes": "Ultra-premium South Mumbai hillside"
+ },
+ {
+  "id": "marine-lines",
+  "name": "Marine Lines",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 35900,
+   "max": 57000
+  },
+  "rent_2bhk": {
+   "min": 63600,
+   "max": 104600
+  },
+  "rent_3bhk": {
+   "min": 126600,
+   "max": 232000
+  },
+  "buy_price_per_sqft": {
+   "min": 26300,
+   "max": 50800
+  },
+  "data_confidence": "low",
+  "notes": "South Mumbai, sea-facing heritage"
+ },
+ {
+  "id": "kanjurmarg",
+  "name": "Kanjurmarg",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 15600,
+   "max": 23600
+  },
+  "rent_2bhk": {
+   "min": 25200,
+   "max": 34800
+  },
+  "rent_3bhk": {
+   "min": 36600,
+   "max": 54200
+  },
+  "buy_price_per_sqft": {
+   "min": 7700,
+   "max": 10700
+  },
+  "data_confidence": "low",
+  "notes": "Eastern suburb, IT office growth"
+ },
+ {
+  "id": "govandi",
+  "name": "Govandi",
+  "tier_rent": 5,
+  "tier_buy": 5,
+  "rent_1bhk": {
+   "min": 6600,
+   "max": 11000
+  },
+  "rent_2bhk": {
+   "min": 11000,
+   "max": 16600
+  },
+  "rent_3bhk": {
+   "min": 17100,
+   "max": 25100
+  },
+  "buy_price_per_sqft": {
+   "min": 4700,
+   "max": 6300
+  },
+  "data_confidence": "low",
+  "notes": "Industrial eastern periphery"
+ },
+ {
+  "id": "thane-west",
+  "name": "Thane West",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 11000,
+   "max": 16000
+  },
+  "rent_2bhk": {
+   "min": 17000,
+   "max": 25000
+  },
+  "rent_3bhk": {
+   "min": 27000,
+   "max": 38000
+  },
+  "buy_price_per_sqft": {
+   "min": 8000,
+   "max": 11500
+  },
+  "data_confidence": "low",
+  "notes": "Emerging satellite city, high growth"
+ },
+ {
+  "id": "thane-east",
+  "name": "Thane East",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 10200,
+   "max": 16400
+  },
+  "rent_2bhk": {
+   "min": 16100,
+   "max": 25300
+  },
+  "rent_3bhk": {
+   "min": 28100,
+   "max": 38600
+  },
+  "buy_price_per_sqft": {
+   "min": 7500,
+   "max": 10900
+  },
+  "data_confidence": "low",
+  "notes": "Industrial-adjacent Thane suburb"
+ },
+ {
+  "id": "vashi",
+  "name": "Vashi",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 10000,
+   "max": 15000
+  },
+  "rent_2bhk": {
+   "min": 16000,
+   "max": 23000
+  },
+  "rent_3bhk": {
+   "min": 25000,
+   "max": 36000
+  },
+  "buy_price_per_sqft": {
+   "min": 7500,
+   "max": 10500
+  },
+  "data_confidence": "low",
+  "notes": "Planned township, good value"
+ },
+ {
+  "id": "nerul",
+  "name": "Nerul",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 16200,
+   "max": 22200
+  },
+  "rent_2bhk": {
+   "min": 25400,
+   "max": 36200
+  },
+  "rent_3bhk": {
+   "min": 40000,
+   "max": 54500
+  },
+  "buy_price_per_sqft": {
+   "min": 7900,
+   "max": 11200
+  },
+  "data_confidence": "low",
+  "notes": "Well-planned Navi Mumbai sector"
+ },
+ {
+  "id": "kharghar",
+  "name": "Kharghar",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 10200,
+   "max": 15400
+  },
+  "rent_2bhk": {
+   "min": 17000,
+   "max": 23600
+  },
+  "rent_3bhk": {
+   "min": 27000,
+   "max": 36100
+  },
+  "buy_price_per_sqft": {
+   "min": 7800,
+   "max": 11300
+  },
+  "data_confidence": "low",
+  "notes": "Navi Mumbai hill-station township"
+ },
+ {
+  "id": "panvel",
+  "name": "Panvel",
+  "tier_rent": 5,
+  "tier_buy": 5,
+  "rent_1bhk": {
+   "min": 7000,
+   "max": 10500
+  },
+  "rent_2bhk": {
+   "min": 11000,
+   "max": 16000
+  },
+  "rent_3bhk": {
+   "min": 17000,
+   "max": 24000
+  },
+  "buy_price_per_sqft": {
+   "min": 4500,
+   "max": 6500
+  },
+  "data_confidence": "low",
+  "notes": "New growth corridor near upcoming airport"
+ },
+ {
+  "id": "airoli",
+  "name": "Airoli",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 11000,
+   "max": 15400
+  },
+  "rent_2bhk": {
+   "min": 16200,
+   "max": 24100
+  },
+  "rent_3bhk": {
+   "min": 27900,
+   "max": 40200
+  },
+  "buy_price_per_sqft": {
+   "min": 7400,
+   "max": 11300
+  },
+  "data_confidence": "low",
+  "notes": "Navi Mumbai IT corridor, planned township"
+ },
+ {
+  "id": "kopar-khairane",
+  "name": "Kopar Khairane",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 10800,
+   "max": 16000
+  },
+  "rent_2bhk": {
+   "min": 17200,
+   "max": 26400
+  },
+  "rent_3bhk": {
+   "min": 27800,
+   "max": 38800
+  },
+  "buy_price_per_sqft": {
+   "min": 7200,
+   "max": 11600
+  },
+  "data_confidence": "low",
+  "notes": "Navi Mumbai residential sector"
+ },
+ {
+  "id": "belapur",
+  "name": "Belapur",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 10200,
+   "max": 15700
+  },
+  "rent_2bhk": {
+   "min": 16300,
+   "max": 25900
+  },
+  "rent_3bhk": {
+   "min": 28500,
+   "max": 39500
+  },
+  "buy_price_per_sqft": {
+   "min": 7600,
+   "max": 11200
+  },
+  "data_confidence": "low",
+  "notes": "CBD Navi Mumbai, planned sector township"
+ }
+]

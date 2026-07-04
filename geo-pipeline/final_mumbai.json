@@ -1,0 +1,485 @@
+[
+ {
+  "name": "Bandra West",
+  "lon": 72.8242669,
+  "lat": 19.0583358,
+  "source": "osm-match",
+  "id": "bandra-west"
+ },
+ {
+  "name": "Bandra East",
+  "lon": 72.8558111,
+  "lat": 19.0616565,
+  "source": "osm-match",
+  "id": "bandra-east"
+ },
+ {
+  "name": "Santacruz West",
+  "lon": 72.8312899,
+  "lat": 19.0844004,
+  "source": "osm-match",
+  "id": "santacruz-west"
+ },
+ {
+  "name": "Santacruz East",
+  "lon": 72.8432899,
+  "lat": 19.0844004,
+  "source": "osm-match",
+  "id": "santacruz-east"
+ },
+ {
+  "name": "Vile Parle West",
+  "lon": 72.834301,
+  "lat": 19.103908,
+  "source": "osm-match",
+  "id": "vile-parle-west"
+ },
+ {
+  "name": "Vile Parle East",
+  "lon": 72.846301,
+  "lat": 19.103908,
+  "source": "osm-match",
+  "id": "vile-parle-east"
+ },
+ {
+  "name": "Andheri West",
+  "lon": 72.827968,
+  "lat": 19.1172495,
+  "source": "osm-match",
+  "id": "andheri-west"
+ },
+ {
+  "name": "Andheri East",
+  "lon": 72.860202,
+  "lat": 19.1158835,
+  "source": "osm-match",
+  "id": "andheri-east"
+ },
+ {
+  "name": "Juhu",
+  "lon": 72.8275275,
+  "lat": 19.1070215,
+  "source": "osm-match",
+  "id": "juhu"
+ },
+ {
+  "name": "Versova",
+  "lon": 72.8187345,
+  "lat": 19.1309837,
+  "source": "osm-match",
+  "id": "versova"
+ },
+ {
+  "name": "Jogeshwari West",
+  "lon": 72.8313817,
+  "lat": 19.136394,
+  "source": "osm-match",
+  "id": "jogeshwari-west"
+ },
+ {
+  "name": "Jogeshwari East",
+  "lon": 72.8433817,
+  "lat": 19.136394,
+  "source": "osm-match",
+  "id": "jogeshwari-east"
+ },
+ {
+  "name": "Goregaon West",
+  "lon": 72.8351995,
+  "lat": 19.1633281,
+  "source": "osm-match",
+  "id": "goregaon-west"
+ },
+ {
+  "name": "Goregaon East",
+  "lon": 72.8612548,
+  "lat": 19.1692623,
+  "source": "osm-match",
+  "id": "goregaon-east"
+ },
+ {
+  "name": "Malad West",
+  "lon": 72.8352155,
+  "lat": 19.1840129,
+  "source": "osm-match",
+  "id": "malad-west"
+ },
+ {
+  "name": "Malad East",
+  "lon": 72.8623181,
+  "lat": 19.1860219,
+  "source": "osm-match",
+  "id": "malad-east"
+ },
+ {
+  "name": "Kandivali West",
+  "lon": 72.8339273,
+  "lat": 19.2055321,
+  "source": "osm-match",
+  "id": "kandivali-west"
+ },
+ {
+  "name": "Kandivali East",
+  "lon": 72.8686165,
+  "lat": 19.2051958,
+  "source": "osm-match",
+  "id": "kandivali-east"
+ },
+ {
+  "name": "Borivali West",
+  "lon": 72.8559328,
+  "lat": 19.2267228,
+  "source": "osm-match",
+  "id": "borivali-west"
+ },
+ {
+  "name": "Borivali East",
+  "lon": 72.8679328,
+  "lat": 19.2267228,
+  "source": "osm-match",
+  "id": "borivali-east"
+ },
+ {
+  "name": "Worli",
+  "lon": 72.8178706,
+  "lat": 19.0117388,
+  "source": "osm-match",
+  "id": "worli"
+ },
+ {
+  "name": "Lower Parel",
+  "lon": 72.8303219,
+  "lat": 19.0029881,
+  "source": "osm-match",
+  "id": "lower-parel"
+ },
+ {
+  "name": "Prabhadevi",
+  "lon": 72.8279556,
+  "lat": 19.0148811,
+  "source": "osm-match",
+  "id": "prabhadevi"
+ },
+ {
+  "name": "Dadar West",
+  "lon": 72.8322236,
+  "lat": 19.0238887,
+  "source": "osm-match",
+  "id": "dadar-west"
+ },
+ {
+  "name": "Dadar East",
+  "lon": 72.8442236,
+  "lat": 19.0238887,
+  "source": "osm-match",
+  "id": "dadar-east"
+ },
+ {
+  "name": "Parel",
+  "lon": 72.842505,
+  "lat": 19.0084268,
+  "source": "osm-match",
+  "id": "parel"
+ },
+ {
+  "name": "Mahim",
+  "lon": 72.8398344,
+  "lat": 19.0423145,
+  "source": "osm-match",
+  "id": "mahim"
+ },
+ {
+  "name": "Wadala",
+  "lon": 72.8759337,
+  "lat": 19.0269192,
+  "source": "osm-match",
+  "id": "wadala"
+ },
+ {
+  "name": "Mazgaon",
+  "lon": 72.8406201,
+  "lat": 18.9697337,
+  "source": "osm-match",
+  "id": "mazgaon"
+ },
+ {
+  "name": "Colaba",
+  "lon": 72.8259691,
+  "lat": 18.915091,
+  "source": "osm-match",
+  "id": "colaba"
+ },
+ {
+  "name": "Cuffe Parade",
+  "lon": 72.8189036,
+  "lat": 18.9157866,
+  "source": "osm-match",
+  "id": "cuffe-parade"
+ },
+ {
+  "name": "Malabar Hill",
+  "lon": 72.8033665,
+  "lat": 18.9581616,
+  "source": "osm-match",
+  "id": "malabar-hill"
+ },
+ {
+  "name": "Fort",
+  "lon": 72.8345146,
+  "lat": 18.9332665,
+  "source": "osm-match",
+  "id": "fort"
+ },
+ {
+  "name": "Churchgate",
+  "lon": 72.8271436,
+  "lat": 18.9319334,
+  "source": "osm-match",
+  "id": "churchgate"
+ },
+ {
+  "name": "Girgaon",
+  "lon": 72.8179082,
+  "lat": 18.9543165,
+  "source": "osm-match",
+  "id": "girgaon"
+ },
+ {
+  "name": "Bandra Kurla Complex",
+  "lon": 72.8657245,
+  "lat": 19.067115,
+  "source": "osm-match",
+  "id": "bandra-kurla-complex"
+ },
+ {
+  "name": "Kurla West",
+  "lon": 72.870583,
+  "lat": 19.0686026,
+  "source": "osm-match",
+  "id": "kurla-west"
+ },
+ {
+  "name": "Kurla East",
+  "lon": 72.8885604,
+  "lat": 19.0628944,
+  "source": "osm-match",
+  "id": "kurla-east"
+ },
+ {
+  "name": "Ghatkopar West",
+  "lon": 72.8988035,
+  "lat": 19.0897439,
+  "source": "osm-match",
+  "id": "ghatkopar-west"
+ },
+ {
+  "name": "Ghatkopar East",
+  "lon": 72.9183246,
+  "lat": 19.0833438,
+  "source": "osm-match",
+  "id": "ghatkopar-east"
+ },
+ {
+  "name": "Vikhroli West",
+  "lon": 72.9197184,
+  "lat": 19.114541,
+  "source": "osm-match",
+  "id": "vikhroli-west"
+ },
+ {
+  "name": "Vikhroli East",
+  "lon": 72.9415194,
+  "lat": 19.1172592,
+  "source": "osm-match",
+  "id": "vikhroli-east"
+ },
+ {
+  "name": "Powai",
+  "lon": 72.9073476,
+  "lat": 19.1187195,
+  "source": "osm-match",
+  "id": "powai"
+ },
+ {
+  "name": "Bhandup West",
+  "lon": 72.9279461,
+  "lat": 19.1462636,
+  "source": "osm-match",
+  "id": "bhandup-west"
+ },
+ {
+  "name": "Bhandup East",
+  "lon": 72.9421964,
+  "lat": 19.1378308,
+  "source": "osm-match",
+  "id": "bhandup-east"
+ },
+ {
+  "name": "Mulund West",
+  "lon": 72.9451956,
+  "lat": 19.1719717,
+  "source": "osm-match",
+  "id": "mulund-west"
+ },
+ {
+  "name": "Mulund East",
+  "lon": 72.9670447,
+  "lat": 19.1704719,
+  "source": "osm-match",
+  "id": "mulund-east"
+ },
+ {
+  "name": "Chembur",
+  "lon": 72.8979713,
+  "lat": 19.054818,
+  "source": "osm-match",
+  "id": "chembur"
+ },
+ {
+  "name": "Deonar",
+  "lon": 72.9051895,
+  "lat": 19.0475502,
+  "source": "osm-match",
+  "id": "deonar"
+ },
+ {
+  "name": "Khar West",
+  "lon": 72.823799,
+  "lat": 19.0698569,
+  "source": "nominatim",
+  "id": "khar-west"
+ },
+ {
+  "name": "Dahisar",
+  "lon": 72.8596302,
+  "lat": 19.2493572,
+  "source": "nominatim",
+  "id": "dahisar"
+ },
+ {
+  "name": "Mira Road",
+  "lon": 72.8365955,
+  "lat": 19.1878962,
+  "source": "nominatim",
+  "id": "mira-road"
+ },
+ {
+  "name": "Matunga",
+  "lon": 72.8501467,
+  "lat": 19.0274356,
+  "source": "nominatim",
+  "id": "matunga"
+ },
+ {
+  "name": "Sion",
+  "lon": 72.8632834,
+  "lat": 19.0465213,
+  "source": "nominatim",
+  "id": "sion"
+ },
+ {
+  "name": "Byculla",
+  "lon": 72.8327936,
+  "lat": 18.9766219,
+  "source": "nominatim",
+  "id": "byculla"
+ },
+ {
+  "name": "Nepean Sea Road",
+  "lon": 72.8035239,
+  "lat": 18.9590583,
+  "source": "nominatim",
+  "id": "nepean-sea-road"
+ },
+ {
+  "name": "Walkeshwar",
+  "lon": 72.8038935,
+  "lat": 18.9524203,
+  "source": "nominatim",
+  "id": "walkeshwar"
+ },
+ {
+  "name": "Marine Lines",
+  "lon": 72.8237193,
+  "lat": 18.945764,
+  "source": "nominatim",
+  "id": "marine-lines"
+ },
+ {
+  "name": "Kanjurmarg",
+  "lon": 72.9385562,
+  "lat": 19.124102,
+  "source": "nominatim",
+  "id": "kanjurmarg"
+ },
+ {
+  "name": "Govandi",
+  "lon": 72.9150702,
+  "lat": 19.0553688,
+  "source": "nominatim",
+  "id": "govandi"
+ },
+ {
+  "name": "Thane West",
+  "lon": 72.9630861,
+  "lat": 19.2596635,
+  "source": "nominatim",
+  "id": "thane-west"
+ },
+ {
+  "name": "Thane East",
+  "lon": 73.0230413,
+  "lat": 19.0338169,
+  "source": "nominatim",
+  "id": "thane-east"
+ },
+ {
+  "name": "Vashi",
+  "lon": 72.9987966,
+  "lat": 19.0632481,
+  "source": "nominatim",
+  "id": "vashi"
+ },
+ {
+  "name": "Nerul",
+  "lon": 73.018164,
+  "lat": 19.0335938,
+  "source": "nominatim",
+  "id": "nerul"
+ },
+ {
+  "name": "Kharghar",
+  "lon": 73.0591845,
+  "lat": 19.025773,
+  "source": "nominatim",
+  "id": "kharghar"
+ },
+ {
+  "name": "Panvel",
+  "lon": 72.8646213,
+  "lat": 19.0442749,
+  "source": "nominatim",
+  "id": "panvel"
+ },
+ {
+  "name": "Airoli",
+  "lon": 72.9994019,
+  "lat": 19.1585147,
+  "source": "nominatim",
+  "id": "airoli"
+ },
+ {
+  "name": "Kopar Khairane",
+  "lon": 72.9988648,
+  "lat": 19.1056227,
+  "source": "nominatim",
+  "id": "kopar-khairane"
+ },
+ {
+  "name": "Belapur",
+  "lon": 73.0282853,
+  "lat": 19.0051696,
+  "source": "nominatim",
+  "id": "belapur"
+ }
+]

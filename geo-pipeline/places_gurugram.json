@@ -1,0 +1,998 @@
+[
+ {
+  "name": "Sector 14",
+  "lon": 77.0471827,
+  "lat": 28.473784,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 17",
+  "lon": 77.0607773,
+  "lat": 28.4758035,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 47",
+  "lon": 77.0475128,
+  "lat": 28.4251572,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 31",
+  "lon": 77.0497179,
+  "lat": 28.4540044,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 51",
+  "lon": 77.0666877,
+  "lat": 28.4287011,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 56",
+  "lon": 77.0985157,
+  "lat": 28.4253232,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 55",
+  "lon": 77.1097538,
+  "lat": 28.4274166,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 29",
+  "lon": 77.0671306,
+  "lat": 28.4669197,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Aravali Retreat",
+  "lon": 77.0123843,
+  "lat": 28.3146048,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 30",
+  "lon": 77.05688,
+  "lat": 28.4618719,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 57",
+  "lon": 77.0804487,
+  "lat": 28.4232478,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Espace",
+  "lon": 77.0649962,
+  "lat": 28.4120009,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 40",
+  "lon": 77.0577093,
+  "lat": 28.4500427,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Maruti Kunj",
+  "lon": 77.077969,
+  "lat": 28.3593202,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Islampur",
+  "lon": 76.9838785,
+  "lat": 28.4018679,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 26A",
+  "lon": 77.0993053,
+  "lat": 28.4703865,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 26",
+  "lon": 77.1032425,
+  "lat": 28.4779375,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 80",
+  "lon": 76.9611159,
+  "lat": 28.3702173,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 78",
+  "lon": 76.9702955,
+  "lat": 28.3725283,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 45",
+  "lon": 77.0663545,
+  "lat": 28.4449004,
+  "place_type": "suburb"
+ },
+ {
+  "name": "DLF Phase 1",
+  "lon": 77.090194,
+  "lat": 28.4765171,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 28",
+  "lon": 77.0825722,
+  "lat": 28.4741302,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 27",
+  "lon": 77.0839505,
+  "lat": 28.4646566,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 25",
+  "lon": 77.084224,
+  "lat": 28.4860888,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 43",
+  "lon": 77.0858864,
+  "lat": 28.4548735,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 24",
+  "lon": 77.1013038,
+  "lat": 28.4944811,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 25A",
+  "lon": 77.0906503,
+  "lat": 28.4961217,
+  "place_type": "suburb"
+ },
+ {
+  "name": "National Media Centre",
+  "lon": 77.0937936,
+  "lat": 28.4997047,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Caitriona",
+  "lon": 77.1003268,
+  "lat": 28.5028232,
+  "place_type": null
+ },
+ {
+  "name": "Sector 42",
+  "lon": 77.1084759,
+  "lat": 28.4558973,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 53",
+  "lon": 77.096805,
+  "lat": 28.4415191,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 54",
+  "lon": 77.1112654,
+  "lat": 28.4421059,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 52A",
+  "lon": 77.0905891,
+  "lat": 28.4396186,
+  "place_type": "suburb"
+ },
+ {
+  "name": "DLF 5",
+  "lon": 77.0937399,
+  "lat": 28.4471643,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 115",
+  "lon": 77.0062587,
+  "lat": 28.5357856,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 114",
+  "lon": 77.0122454,
+  "lat": 28.5327129,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 112",
+  "lon": 77.0188612,
+  "lat": 28.5203402,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 113",
+  "lon": 77.0250282,
+  "lat": 28.5286649,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sector 111",
+  "lon": 77.0336203,
+  "lat": 28.5222773,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 100",
+  "lon": 76.9712708,
+  "lat": 28.4613898,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 101",
+  "lon": 76.9803787,
+  "lat": 28.4684077,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 102",
+  "lon": 76.9711747,
+  "lat": 28.4754872,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 102A",
+  "lon": 76.9779064,
+  "lat": 28.4830826,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 103",
+  "lon": 76.9866453,
+  "lat": 28.493087,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 104",
+  "lon": 76.9937197,
+  "lat": 28.4795324,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 105",
+  "lon": 77.0081378,
+  "lat": 28.4943133,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 106",
+  "lon": 76.9967796,
+  "lat": 28.5060806,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 107",
+  "lon": 76.9752137,
+  "lat": 28.506941,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 108",
+  "lon": 76.9823615,
+  "lat": 28.5128994,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 109",
+  "lon": 77.0065956,
+  "lat": 28.5109205,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 110",
+  "lon": 77.018321,
+  "lat": 28.5069625,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 110A",
+  "lon": 77.0276475,
+  "lat": 28.5159108,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 99",
+  "lon": 76.9628585,
+  "lat": 28.4645549,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 99A",
+  "lon": 76.9510278,
+  "lat": 28.4554059,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 1",
+  "lon": 77.0425692,
+  "lat": 28.5175247,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 10",
+  "lon": 77.0025297,
+  "lat": 28.4539921,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 10A",
+  "lon": 77.0060231,
+  "lat": 28.4445813,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 11",
+  "lon": 77.0267159,
+  "lat": 28.4522331,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 11A",
+  "lon": 77.0325439,
+  "lat": 28.4574922,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 12",
+  "lon": 77.0259664,
+  "lat": 28.464066,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 12A",
+  "lon": 77.0315426,
+  "lat": 28.4701041,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 15-II",
+  "lon": 77.0460104,
+  "lat": 28.4614487,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 15-I",
+  "lon": 77.0376328,
+  "lat": 28.4529876,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 16",
+  "lon": 77.0511794,
+  "lat": 28.4687344,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 18",
+  "lon": 77.0710259,
+  "lat": 28.4913452,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 19",
+  "lon": 77.0817477,
+  "lat": 28.5030913,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 2",
+  "lon": 77.0342831,
+  "lat": 28.5090499,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 20",
+  "lon": 77.0847586,
+  "lat": 28.5107707,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 21",
+  "lon": 77.0730087,
+  "lat": 28.5143629,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 22",
+  "lon": 77.0655182,
+  "lat": 28.506318,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 23",
+  "lon": 77.0530094,
+  "lat": 28.510319,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 23A",
+  "lon": 77.0463022,
+  "lat": 28.5056942,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 3",
+  "lon": 77.020526,
+  "lat": 28.4973905,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 3A",
+  "lon": 77.0090778,
+  "lat": 28.4809525,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 4",
+  "lon": 77.0103535,
+  "lat": 28.4750063,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 5",
+  "lon": 77.0190946,
+  "lat": 28.4803924,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 6",
+  "lon": 77.0258279,
+  "lat": 28.4753259,
+  "place_type": "suburb"
+ },
+ {
+  "name": "New Colony",
+  "lon": 77.0142654,
+  "lat": 28.4662572,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 8",
+  "lon": 77.0198043,
+  "lat": 28.4598966,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 9",
+  "lon": 77.0000718,
+  "lat": 28.4621791,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 9A",
+  "lon": 76.9962811,
+  "lat": 28.4690266,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 33",
+  "lon": 77.0251655,
+  "lat": 28.4384785,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 82A",
+  "lon": 76.9639317,
+  "lat": 28.3858766,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 84",
+  "lon": 76.9630245,
+  "lat": 28.4082289,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 81",
+  "lon": 76.9475835,
+  "lat": 28.3873647,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 94",
+  "lon": 76.9297711,
+  "lat": 28.4219647,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 87",
+  "lon": 76.9291703,
+  "lat": 28.3922194,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 85",
+  "lon": 76.9531428,
+  "lat": 28.403652,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 90",
+  "lon": 76.9365562,
+  "lat": 28.4069974,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 89",
+  "lon": 76.9457567,
+  "lat": 28.4184455,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 95",
+  "lon": 76.9114892,
+  "lat": 28.4149443,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 86",
+  "lon": 76.9411257,
+  "lat": 28.3981205,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 91",
+  "lon": 76.9210802,
+  "lat": 28.4007588,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 88",
+  "lon": 76.9568078,
+  "lat": 28.4219647,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 81A",
+  "lon": 76.9513146,
+  "lat": 28.3810438,
+  "place_type": "suburb"
+ },
+ {
+  "name": "ROF sector 93 Gurgaon",
+  "lon": 76.931638,
+  "lat": 28.4156048,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 83",
+  "lon": 76.9732873,
+  "lat": 28.3981087,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 82",
+  "lon": 76.9588762,
+  "lat": 28.3931076,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 92",
+  "lon": 76.9155232,
+  "lat": 28.4089049,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 77",
+  "lon": 76.982557,
+  "lat": 28.3832337,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 75A",
+  "lon": 76.9944537,
+  "lat": 28.4004545,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 71",
+  "lon": 77.0233125,
+  "lat": 28.4064564,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 76",
+  "lon": 76.9900243,
+  "lat": 28.3910112,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 70",
+  "lon": 77.0223138,
+  "lat": 28.3947261,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 74A",
+  "lon": 76.9991194,
+  "lat": 28.4108506,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 73",
+  "lon": 77.0161691,
+  "lat": 28.4088081,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 74",
+  "lon": 77.0101209,
+  "lat": 28.4110081,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 70A",
+  "lon": 77.0220391,
+  "lat": 28.3846684,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 35",
+  "lon": 77.0018689,
+  "lat": 28.4145669,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 36",
+  "lon": 76.9889256,
+  "lat": 28.419334,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 75",
+  "lon": 77.0065896,
+  "lat": 28.3964476,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 37D",
+  "lon": 76.9697682,
+  "lat": 28.4480039,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 37B",
+  "lon": 76.9813419,
+  "lat": 28.4333189,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 36B",
+  "lon": 76.9682233,
+  "lat": 28.4289846,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 34",
+  "lon": 77.0115678,
+  "lat": 28.4280033,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 37",
+  "lon": 76.999294,
+  "lat": 28.4342681,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 37A",
+  "lon": 76.9919125,
+  "lat": 28.4416645,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 68",
+  "lon": 77.0459859,
+  "lat": 28.388897,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 72",
+  "lon": 77.0290772,
+  "lat": 28.4159257,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 37C",
+  "lon": 76.9880502,
+  "lat": 28.4489095,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 9B",
+  "lon": 76.981012,
+  "lat": 28.4563803,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 69",
+  "lon": 77.0372311,
+  "lat": 28.3960701,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 72A",
+  "lon": 77.0187775,
+  "lat": 28.4233234,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 48",
+  "lon": 77.0394627,
+  "lat": 28.4104903,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 36A",
+  "lon": 76.9719998,
+  "lat": 28.4202285,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 38",
+  "lon": 77.0403538,
+  "lat": 28.4351423,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 49",
+  "lon": 77.0498362,
+  "lat": 28.4128851,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 65",
+  "lon": 77.0695893,
+  "lat": 28.4030162,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 61",
+  "lon": 77.0963685,
+  "lat": 28.4110188,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 67",
+  "lon": 77.0598046,
+  "lat": 28.3864052,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 59",
+  "lon": 77.1066682,
+  "lat": 28.4030162,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 66",
+  "lon": 77.0538823,
+  "lat": 28.3974292,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 64",
+  "lon": 77.0761983,
+  "lat": 28.3914643,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 63",
+  "lon": 77.086498,
+  "lat": 28.3964476,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 58",
+  "lon": 77.1085564,
+  "lat": 28.4160012,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 60",
+  "lon": 77.0978276,
+  "lat": 28.3985617,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 62",
+  "lon": 77.0823781,
+  "lat": 28.407697,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 13",
+  "lon": 77.036719,
+  "lat": 28.4745997,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 41",
+  "lon": 77.0646046,
+  "lat": 28.4569188,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 32",
+  "lon": 77.0413169,
+  "lat": 28.4458035,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 39",
+  "lon": 77.0504724,
+  "lat": 28.4423675,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 46",
+  "lon": 77.0584045,
+  "lat": 28.4359133,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 44",
+  "lon": 77.0738281,
+  "lat": 28.4507064,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 52",
+  "lon": 77.0795276,
+  "lat": 28.4368166,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 50",
+  "lon": 77.0611745,
+  "lat": 28.4166536,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 88A",
+  "lon": 76.9539433,
+  "lat": 28.4337898,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sector 88B",
+  "lon": 76.9538495,
+  "lat": 28.4420223,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Industrial Modern Township Manesar",
+  "lon": 76.920669,
+  "lat": 28.3671851,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Baans Kusjla",
+  "lon": 76.9077579,
+  "lat": 28.3749344,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ashok Vihar Phase III Extension",
+  "lon": 77.0274408,
+  "lat": 28.4967161,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Palam Vihar Extension",
+  "lon": 77.0398992,
+  "lat": 28.5007712,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Carterpuri Village",
+  "lon": 77.0428174,
+  "lat": 28.5077104,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Noble Enclave",
+  "lon": 77.0621293,
+  "lat": 28.500922,
+  "place_type": "suburb"
+ },
+ {
+  "name": "The Close North",
+  "lon": 77.069389,
+  "lat": 28.4143744,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shivaji Nagar",
+  "lon": 77.0237905,
+  "lat": 28.4552808,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Om Nagar",
+  "lon": 77.0211592,
+  "lat": 28.4500334,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Raj Nagar",
+  "lon": 77.0180396,
+  "lat": 28.4480285,
+  "place_type": "suburb"
+ },
+ {
+  "name": "IFFCO Chowk",
+  "lon": 77.0722427,
+  "lat": 28.4724299,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Hans Enclave",
+  "lon": 77.0257583,
+  "lat": 28.4453686,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Naharpur Rupa",
+  "lon": 77.0209819,
+  "lat": 28.445846,
+  "place_type": "suburb"
+ },
+ {
+  "name": "The Close South",
+  "lon": 77.0691794,
+  "lat": 28.4120631,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tulip Orange",
+  "lon": 77.0288951,
+  "lat": 28.3947786,
+  "place_type": null
+ },
+ {
+  "name": "Vijay Rattan Vihar",
+  "lon": 77.0420819,
+  "lat": 28.4541973,
+  "place_type": null
+ },
+ {
+  "name": "Park View Apartments",
+  "lon": 77.0411056,
+  "lat": 28.4534919,
+  "place_type": null
+ },
+ {
+  "name": "M3M Golf Estate",
+  "lon": 77.0664133,
+  "lat": 28.4011436,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "South Dwarka",
+  "lon": 77.0149353,
+  "lat": 28.531436,
+  "place_type": "suburb"
+ }
+]

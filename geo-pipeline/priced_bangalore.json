@@ -1,0 +1,1298 @@
+[
+ {
+  "id": "indiranagar",
+  "name": "Indiranagar",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 22000,
+   "max": 32000
+  },
+  "rent_2bhk": {
+   "min": 35000,
+   "max": 55000
+  },
+  "rent_3bhk": {
+   "min": 60000,
+   "max": 95000
+  },
+  "buy_price_per_sqft": {
+   "min": 13000,
+   "max": 19000
+  },
+  "data_confidence": "medium",
+  "notes": "Trendy, central, nightlife hub"
+ },
+ {
+  "id": "koramangala",
+  "name": "Koramangala",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 20000,
+   "max": 30000
+  },
+  "rent_2bhk": {
+   "min": 33000,
+   "max": 52000
+  },
+  "rent_3bhk": {
+   "min": 55000,
+   "max": 90000
+  },
+  "buy_price_per_sqft": {
+   "min": 12500,
+   "max": 18000
+  },
+  "data_confidence": "medium",
+  "notes": "Startup hub, young professional favorite"
+ },
+ {
+  "id": "hsr-layout",
+  "name": "HSR Layout",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16000,
+   "max": 24000
+  },
+  "rent_2bhk": {
+   "min": 26000,
+   "max": 38000
+  },
+  "rent_3bhk": {
+   "min": 40000,
+   "max": 58000
+  },
+  "buy_price_per_sqft": {
+   "min": 8500,
+   "max": 12500
+  },
+  "data_confidence": "medium",
+  "notes": "Popular with startups, well-planned"
+ },
+ {
+  "id": "btm-layout",
+  "name": "BTM Layout",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12500,
+   "max": 18500
+  },
+  "rent_2bhk": {
+   "min": 20000,
+   "max": 29000
+  },
+  "rent_3bhk": {
+   "min": 31000,
+   "max": 44000
+  },
+  "buy_price_per_sqft": {
+   "min": 6800,
+   "max": 9800
+  },
+  "data_confidence": "medium",
+  "notes": "Central, well-connected, budget-friendly"
+ },
+ {
+  "id": "jayanagar",
+  "name": "Jayanagar",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16000,
+   "max": 23000
+  },
+  "rent_2bhk": {
+   "min": 25000,
+   "max": 36000
+  },
+  "rent_3bhk": {
+   "min": 38000,
+   "max": 55000
+  },
+  "buy_price_per_sqft": {
+   "min": 9000,
+   "max": 13000
+  },
+  "data_confidence": "medium",
+  "notes": "Established, leafy, family-friendly"
+ },
+ {
+  "id": "jp-nagar",
+  "name": "JP Nagar",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 13000,
+   "max": 19000
+  },
+  "rent_2bhk": {
+   "min": 21000,
+   "max": 30000
+  },
+  "rent_3bhk": {
+   "min": 32000,
+   "max": 46000
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 10000
+  },
+  "data_confidence": "medium",
+  "notes": "Good value, well-connected"
+ },
+ {
+  "id": "banashankari",
+  "name": "Banashankari",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 15800,
+   "max": 22400
+  },
+  "rent_2bhk": {
+   "min": 24200,
+   "max": 38000
+  },
+  "rent_3bhk": {
+   "min": 38500,
+   "max": 53600
+  },
+  "buy_price_per_sqft": {
+   "min": 9800,
+   "max": 14100
+  },
+  "data_confidence": "low",
+  "notes": "Established south Bangalore, family-friendly"
+ },
+ {
+  "id": "basavanagudi",
+  "name": "Basavanagudi",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 14600,
+   "max": 22100
+  },
+  "rent_2bhk": {
+   "min": 22900,
+   "max": 36200
+  },
+  "rent_3bhk": {
+   "min": 39200,
+   "max": 53700
+  },
+  "buy_price_per_sqft": {
+   "min": 9100,
+   "max": 13800
+  },
+  "data_confidence": "low",
+  "notes": "Old Bangalore heritage neighborhood"
+ },
+ {
+  "id": "malleswaram",
+  "name": "Malleswaram",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17000,
+   "max": 24000
+  },
+  "rent_2bhk": {
+   "min": 27000,
+   "max": 38000
+  },
+  "rent_3bhk": {
+   "min": 40000,
+   "max": 58000
+  },
+  "buy_price_per_sqft": {
+   "min": 10000,
+   "max": 14500
+  },
+  "data_confidence": "medium",
+  "notes": "Traditional, upscale, central"
+ },
+ {
+  "id": "rajajinagar",
+  "name": "Rajajinagar",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 15000,
+   "max": 22300
+  },
+  "rent_2bhk": {
+   "min": 24800,
+   "max": 36400
+  },
+  "rent_3bhk": {
+   "min": 37800,
+   "max": 55400
+  },
+  "buy_price_per_sqft": {
+   "min": 9700,
+   "max": 14400
+  },
+  "data_confidence": "low",
+  "notes": "Established west Bangalore, well-planned"
+ },
+ {
+  "id": "vijayanagar",
+  "name": "Vijayanagar",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11900,
+   "max": 18400
+  },
+  "rent_2bhk": {
+   "min": 19700,
+   "max": 28800
+  },
+  "rent_3bhk": {
+   "min": 29000,
+   "max": 43500
+  },
+  "buy_price_per_sqft": {
+   "min": 6900,
+   "max": 10100
+  },
+  "data_confidence": "low",
+  "notes": "Established west Bangalore"
+ },
+ {
+  "id": "vasanth-nagar",
+  "name": "Vasanth Nagar",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 20400,
+   "max": 29000
+  },
+  "rent_2bhk": {
+   "min": 31300,
+   "max": 49800
+  },
+  "rent_3bhk": {
+   "min": 54900,
+   "max": 91700
+  },
+  "buy_price_per_sqft": {
+   "min": 13000,
+   "max": 18200
+  },
+  "data_confidence": "low",
+  "notes": "Central premium, near Cantonment"
+ },
+ {
+  "id": "frazer-town",
+  "name": "Frazer Town",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 14500,
+   "max": 23200
+  },
+  "rent_2bhk": {
+   "min": 24100,
+   "max": 34200
+  },
+  "rent_3bhk": {
+   "min": 38700,
+   "max": 56800
+  },
+  "buy_price_per_sqft": {
+   "min": 10000,
+   "max": 14500
+  },
+  "data_confidence": "low",
+  "notes": "Heritage central neighborhood"
+ },
+ {
+  "id": "cooke-town",
+  "name": "Cooke Town",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 14900,
+   "max": 22900
+  },
+  "rent_2bhk": {
+   "min": 24300,
+   "max": 35100
+  },
+  "rent_3bhk": {
+   "min": 39000,
+   "max": 55800
+  },
+  "buy_price_per_sqft": {
+   "min": 9000,
+   "max": 13900
+  },
+  "data_confidence": "low",
+  "notes": "Heritage central neighborhood"
+ },
+ {
+  "id": "cox-town",
+  "name": "Cox Town",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 14600,
+   "max": 21500
+  },
+  "rent_2bhk": {
+   "min": 23100,
+   "max": 36300
+  },
+  "rent_3bhk": {
+   "min": 37400,
+   "max": 52000
+  },
+  "buy_price_per_sqft": {
+   "min": 6600,
+   "max": 9700
+  },
+  "data_confidence": "low",
+  "notes": "Central, mixed residential"
+ },
+ {
+  "id": "whitefield",
+  "name": "Whitefield",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 15000,
+   "max": 22000
+  },
+  "rent_2bhk": {
+   "min": 24000,
+   "max": 36000
+  },
+  "rent_3bhk": {
+   "min": 38000,
+   "max": 55000
+  },
+  "buy_price_per_sqft": {
+   "min": 7500,
+   "max": 11000
+  },
+  "data_confidence": "medium",
+  "notes": "IT corridor, tech park heavy"
+ },
+ {
+  "id": "marathahalli",
+  "name": "Marathahalli",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12000,
+   "max": 18000
+  },
+  "rent_2bhk": {
+   "min": 19000,
+   "max": 28000
+  },
+  "rent_3bhk": {
+   "min": 30000,
+   "max": 42000
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 9500
+  },
+  "data_confidence": "medium",
+  "notes": "IT corridor, budget-friendly"
+ },
+ {
+  "id": "bellandur",
+  "name": "Bellandur",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 15400,
+   "max": 23300
+  },
+  "rent_2bhk": {
+   "min": 24700,
+   "max": 36700
+  },
+  "rent_3bhk": {
+   "min": 37100,
+   "max": 55800
+  },
+  "buy_price_per_sqft": {
+   "min": 6800,
+   "max": 10300
+  },
+  "data_confidence": "low",
+  "notes": "IT corridor lake-adjacent, heavy traffic"
+ },
+ {
+  "id": "hal-2nd-stage",
+  "name": "HAL 2nd Stage",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 14100,
+   "max": 21900
+  },
+  "rent_2bhk": {
+   "min": 23700,
+   "max": 35800
+  },
+  "rent_3bhk": {
+   "min": 37800,
+   "max": 56800
+  },
+  "buy_price_per_sqft": {
+   "min": 9900,
+   "max": 14600
+  },
+  "data_confidence": "low",
+  "notes": "Upscale, Indiranagar-adjacent"
+ },
+ {
+  "id": "domlur",
+  "name": "Domlur",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 15100,
+   "max": 22100
+  },
+  "rent_2bhk": {
+   "min": 22800,
+   "max": 37300
+  },
+  "rent_3bhk": {
+   "min": 40100,
+   "max": 54100
+  },
+  "buy_price_per_sqft": {
+   "min": 9100,
+   "max": 14400
+  },
+  "data_confidence": "low",
+  "notes": "Central, IT-office adjacent"
+ },
+ {
+  "id": "cv-raman-nagar",
+  "name": "CV Raman Nagar",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11900,
+   "max": 17000
+  },
+  "rent_2bhk": {
+   "min": 19700,
+   "max": 26400
+  },
+  "rent_3bhk": {
+   "min": 28400,
+   "max": 40900
+  },
+  "buy_price_per_sqft": {
+   "min": 6200,
+   "max": 9700
+  },
+  "data_confidence": "low",
+  "notes": "Central-east, defence/PSU residential"
+ },
+ {
+  "id": "kr-puram",
+  "name": "KR Puram",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8800,
+   "max": 13400
+  },
+  "rent_2bhk": {
+   "min": 13600,
+   "max": 21600
+  },
+  "rent_3bhk": {
+   "min": 21700,
+   "max": 30900
+  },
+  "buy_price_per_sqft": {
+   "min": 5100,
+   "max": 7500
+  },
+  "data_confidence": "low",
+  "notes": "Eastern industrial/transit hub"
+ },
+ {
+  "id": "mahadevapura",
+  "name": "Mahadevapura",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12000,
+   "max": 17500
+  },
+  "rent_2bhk": {
+   "min": 18500,
+   "max": 27500
+  },
+  "rent_3bhk": {
+   "min": 30900,
+   "max": 42500
+  },
+  "buy_price_per_sqft": {
+   "min": 6600,
+   "max": 9700
+  },
+  "data_confidence": "low",
+  "notes": "IT corridor, eastern Bangalore"
+ },
+ {
+  "id": "bommanahalli",
+  "name": "Bommanahalli",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 12100,
+   "max": 17700
+  },
+  "rent_2bhk": {
+   "min": 18000,
+   "max": 26400
+  },
+  "rent_3bhk": {
+   "min": 28900,
+   "max": 43700
+  },
+  "buy_price_per_sqft": {
+   "min": 4500,
+   "max": 7200
+  },
+  "data_confidence": "low",
+  "notes": "Southern IT-adjacent suburb"
+ },
+ {
+  "id": "hongasandra",
+  "name": "Hongasandra",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8900,
+   "max": 13700
+  },
+  "rent_2bhk": {
+   "min": 14000,
+   "max": 19400
+  },
+  "rent_3bhk": {
+   "min": 22000,
+   "max": 32700
+  },
+  "buy_price_per_sqft": {
+   "min": 4700,
+   "max": 7100
+  },
+  "data_confidence": "low",
+  "notes": "Southern budget suburb"
+ },
+ {
+  "id": "begur",
+  "name": "Begur",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8400,
+   "max": 13300
+  },
+  "rent_2bhk": {
+   "min": 13400,
+   "max": 20200
+  },
+  "rent_3bhk": {
+   "min": 21500,
+   "max": 33200
+  },
+  "buy_price_per_sqft": {
+   "min": 4700,
+   "max": 7000
+  },
+  "data_confidence": "low",
+  "notes": "Southern developing suburb"
+ },
+ {
+  "id": "hebbal",
+  "name": "Hebbal",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 14000,
+   "max": 20000
+  },
+  "rent_2bhk": {
+   "min": 22000,
+   "max": 32000
+  },
+  "rent_3bhk": {
+   "min": 34000,
+   "max": 48000
+  },
+  "buy_price_per_sqft": {
+   "min": 7200,
+   "max": 10500
+  },
+  "data_confidence": "medium",
+  "notes": "North Bangalore, airport corridor"
+ },
+ {
+  "id": "yelahanka",
+  "name": "Yelahanka",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 9000,
+   "max": 13500
+  },
+  "rent_2bhk": {
+   "min": 14500,
+   "max": 21000
+  },
+  "rent_3bhk": {
+   "min": 23000,
+   "max": 33000
+  },
+  "buy_price_per_sqft": {
+   "min": 5000,
+   "max": 7200
+  },
+  "data_confidence": "low",
+  "notes": "North Bangalore, developing"
+ },
+ {
+  "id": "jakkur",
+  "name": "Jakkur",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12100,
+   "max": 16700
+  },
+  "rent_2bhk": {
+   "min": 18900,
+   "max": 26600
+  },
+  "rent_3bhk": {
+   "min": 30400,
+   "max": 41800
+  },
+  "buy_price_per_sqft": {
+   "min": 6200,
+   "max": 10300
+  },
+  "data_confidence": "low",
+  "notes": "North Bangalore, lake-adjacent, upcoming"
+ },
+ {
+  "id": "rt-nagar",
+  "name": "RT Nagar",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11400,
+   "max": 18400
+  },
+  "rent_2bhk": {
+   "min": 18200,
+   "max": 27300
+  },
+  "rent_3bhk": {
+   "min": 31300,
+   "max": 45300
+  },
+  "buy_price_per_sqft": {
+   "min": 6300,
+   "max": 9500
+  },
+  "data_confidence": "low",
+  "notes": "North-central established residential"
+ },
+ {
+  "id": "sanjay-nagar",
+  "name": "Sanjay Nagar",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11600,
+   "max": 17200
+  },
+  "rent_2bhk": {
+   "min": 18700,
+   "max": 29300
+  },
+  "rent_3bhk": {
+   "min": 28400,
+   "max": 41300
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 10100
+  },
+  "data_confidence": "low",
+  "notes": "North-central residential"
+ },
+ {
+  "id": "devanahalli",
+  "name": "Devanahalli",
+  "tier_rent": 5,
+  "tier_buy": 5,
+  "rent_1bhk": {
+   "min": 7000,
+   "max": 10500
+  },
+  "rent_2bhk": {
+   "min": 11000,
+   "max": 16000
+  },
+  "rent_3bhk": {
+   "min": 17000,
+   "max": 24000
+  },
+  "buy_price_per_sqft": {
+   "min": 3800,
+   "max": 5500
+  },
+  "data_confidence": "low",
+  "notes": "Airport corridor, land parcels, early-stage growth"
+ },
+ {
+  "id": "yeshwanthpur",
+  "name": "Yeshwanthpur",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11000,
+   "max": 18100
+  },
+  "rent_2bhk": {
+   "min": 18300,
+   "max": 26800
+  },
+  "rent_3bhk": {
+   "min": 30200,
+   "max": 44800
+  },
+  "buy_price_per_sqft": {
+   "min": 6100,
+   "max": 9600
+  },
+  "data_confidence": "low",
+  "notes": "Industrial/transit hub, developing"
+ },
+ {
+  "id": "peenya",
+  "name": "Peenya",
+  "tier_rent": 4,
+  "tier_buy": 5,
+  "rent_1bhk": {
+   "min": 8300,
+   "max": 12300
+  },
+  "rent_2bhk": {
+   "min": 14200,
+   "max": 19600
+  },
+  "rent_3bhk": {
+   "min": 20800,
+   "max": 31100
+  },
+  "buy_price_per_sqft": {
+   "min": 3500,
+   "max": 5300
+  },
+  "data_confidence": "low",
+  "notes": "Industrial estate, budget housing"
+ },
+ {
+  "id": "rajarajeshwari-nagar",
+  "name": "Rajarajeshwari Nagar",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 11200,
+   "max": 16800
+  },
+  "rent_2bhk": {
+   "min": 18300,
+   "max": 27900
+  },
+  "rent_3bhk": {
+   "min": 31500,
+   "max": 43900
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 7000
+  },
+  "data_confidence": "low",
+  "notes": "Western developing suburb"
+ },
+ {
+  "id": "kengeri",
+  "name": "Kengeri",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8800,
+   "max": 13100
+  },
+  "rent_2bhk": {
+   "min": 13900,
+   "max": 20500
+  },
+  "rent_3bhk": {
+   "min": 21800,
+   "max": 33500
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 7400
+  },
+  "data_confidence": "low",
+  "notes": "Western periphery, budget-friendly"
+ },
+ {
+  "id": "uttarahalli",
+  "name": "Uttarahalli",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8700,
+   "max": 13100
+  },
+  "rent_2bhk": {
+   "min": 14300,
+   "max": 19300
+  },
+  "rent_3bhk": {
+   "min": 20900,
+   "max": 30200
+  },
+  "buy_price_per_sqft": {
+   "min": 4700,
+   "max": 6900
+  },
+  "data_confidence": "low",
+  "notes": "Southwestern budget suburb"
+ },
+ {
+  "id": "nagarbhavi",
+  "name": "Nagarbhavi",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 11900,
+   "max": 16500
+  },
+  "rent_2bhk": {
+   "min": 20100,
+   "max": 28400
+  },
+  "rent_3bhk": {
+   "min": 31800,
+   "max": 43000
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 7500
+  },
+  "data_confidence": "low",
+  "notes": "Western residential, university-adjacent"
+ },
+ {
+  "id": "vidyaranyapura",
+  "name": "Vidyaranyapura",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8500,
+   "max": 13100
+  },
+  "rent_2bhk": {
+   "min": 14500,
+   "max": 20500
+  },
+  "rent_3bhk": {
+   "min": 21700,
+   "max": 33000
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 7700
+  },
+  "data_confidence": "low",
+  "notes": "North Bangalore, budget residential"
+ },
+ {
+  "id": "hennur",
+  "name": "Hennur",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12200,
+   "max": 16700
+  },
+  "rent_2bhk": {
+   "min": 18500,
+   "max": 29100
+  },
+  "rent_3bhk": {
+   "min": 28700,
+   "max": 41600
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 9500
+  },
+  "data_confidence": "low",
+  "notes": "North Bangalore, developing residential"
+ },
+ {
+  "id": "kalyan-nagar",
+  "name": "Kalyan Nagar",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 15000,
+   "max": 21500
+  },
+  "rent_2bhk": {
+   "min": 23500,
+   "max": 37600
+  },
+  "rent_3bhk": {
+   "min": 40100,
+   "max": 55600
+  },
+  "buy_price_per_sqft": {
+   "min": 6100,
+   "max": 10200
+  },
+  "data_confidence": "low",
+  "notes": "Northeast established residential"
+ },
+ {
+  "id": "horamavu",
+  "name": "Horamavu",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 11100,
+   "max": 17100
+  },
+  "rent_2bhk": {
+   "min": 18000,
+   "max": 28700
+  },
+  "rent_3bhk": {
+   "min": 31600,
+   "max": 45400
+  },
+  "buy_price_per_sqft": {
+   "min": 4500,
+   "max": 7700
+  },
+  "data_confidence": "low",
+  "notes": "Northeast developing suburb"
+ },
+ {
+  "id": "arekere",
+  "name": "Arekere",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11300,
+   "max": 18200
+  },
+  "rent_2bhk": {
+   "min": 19700,
+   "max": 28900
+  },
+  "rent_3bhk": {
+   "min": 29900,
+   "max": 45500
+  },
+  "buy_price_per_sqft": {
+   "min": 6200,
+   "max": 9300
+  },
+  "data_confidence": "low",
+  "notes": "Bannerghatta Road adjacent, residential"
+ },
+ {
+  "id": "kudlu",
+  "name": "Kudlu",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 11800,
+   "max": 18400
+  },
+  "rent_2bhk": {
+   "min": 19400,
+   "max": 29200
+  },
+  "rent_3bhk": {
+   "min": 31200,
+   "max": 40600
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 7300
+  },
+  "data_confidence": "low",
+  "notes": "Southeast IT-adjacent, developing"
+ },
+ {
+  "id": "sadashivanagar",
+  "name": "Sadashivanagar",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 20100,
+   "max": 28300
+  },
+  "rent_2bhk": {
+   "min": 33500,
+   "max": 54600
+  },
+  "rent_3bhk": {
+   "min": 55100,
+   "max": 92800
+  },
+  "buy_price_per_sqft": {
+   "min": 13500,
+   "max": 19600
+  },
+  "data_confidence": "low",
+  "notes": "Bangalore's most premium residential address"
+ },
+ {
+  "id": "seshadripuram",
+  "name": "Seshadripuram",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 15000,
+   "max": 22200
+  },
+  "rent_2bhk": {
+   "min": 22700,
+   "max": 37000
+  },
+  "rent_3bhk": {
+   "min": 37500,
+   "max": 56200
+  },
+  "buy_price_per_sqft": {
+   "min": 9300,
+   "max": 13700
+  },
+  "data_confidence": "low",
+  "notes": "Central, well-connected"
+ },
+ {
+  "id": "shivajinagar",
+  "name": "Shivajinagar",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 15000,
+   "max": 21300
+  },
+  "rent_2bhk": {
+   "min": 25300,
+   "max": 34500
+  },
+  "rent_3bhk": {
+   "min": 38800,
+   "max": 56400
+  },
+  "buy_price_per_sqft": {
+   "min": 6400,
+   "max": 9600
+  },
+  "data_confidence": "low",
+  "notes": "Central commercial-residential mix"
+ },
+ {
+  "id": "richmond-town",
+  "name": "Richmond Town",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 20700,
+   "max": 29400
+  },
+  "rent_2bhk": {
+   "min": 30200,
+   "max": 51700
+  },
+  "rent_3bhk": {
+   "min": 57200,
+   "max": 87300
+  },
+  "buy_price_per_sqft": {
+   "min": 12400,
+   "max": 19100
+  },
+  "data_confidence": "low",
+  "notes": "Central heritage premium"
+ },
+ {
+  "id": "ulsoor",
+  "name": "Ulsoor",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 15400,
+   "max": 23000
+  },
+  "rent_2bhk": {
+   "min": 24600,
+   "max": 36200
+  },
+  "rent_3bhk": {
+   "min": 39700,
+   "max": 57400
+  },
+  "buy_price_per_sqft": {
+   "min": 9800,
+   "max": 13600
+  },
+  "data_confidence": "low",
+  "notes": "Central, lake-adjacent"
+ },
+ {
+  "id": "sarjapur-road",
+  "name": "Sarjapur Road",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11000,
+   "max": 16000
+  },
+  "rent_2bhk": {
+   "min": 18000,
+   "max": 26000
+  },
+  "rent_3bhk": {
+   "min": 28000,
+   "max": 40000
+  },
+  "buy_price_per_sqft": {
+   "min": 6000,
+   "max": 9000
+  },
+  "data_confidence": "low",
+  "notes": "Fast-growing IT-adjacent corridor"
+ },
+ {
+  "id": "electronic-city",
+  "name": "Electronic City",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 10000,
+   "max": 15000
+  },
+  "rent_2bhk": {
+   "min": 16000,
+   "max": 23000
+  },
+  "rent_3bhk": {
+   "min": 25000,
+   "max": 35000
+  },
+  "buy_price_per_sqft": {
+   "min": 5000,
+   "max": 7500
+  },
+  "data_confidence": "medium",
+  "notes": "IT/BPO hub, corporate-affordable"
+ },
+ {
+  "id": "kanakapura-road",
+  "name": "Kanakapura Road",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12100,
+   "max": 16500
+  },
+  "rent_2bhk": {
+   "min": 18100,
+   "max": 27600
+  },
+  "rent_3bhk": {
+   "min": 29400,
+   "max": 42200
+  },
+  "buy_price_per_sqft": {
+   "min": 6400,
+   "max": 10000
+  },
+  "data_confidence": "low",
+  "notes": "Southern corridor, growing"
+ },
+ {
+  "id": "banashankari-stage-vi",
+  "name": "Banashankari Stage VI",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11100,
+   "max": 18000
+  },
+  "rent_2bhk": {
+   "min": 18500,
+   "max": 27500
+  },
+  "rent_3bhk": {
+   "min": 28600,
+   "max": 42500
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 9600
+  },
+  "data_confidence": "low",
+  "notes": "Newer extension, developing"
+ },
+ {
+  "id": "bannerghatta-road",
+  "name": "Bannerghatta Road",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 10000,
+   "max": 14500
+  },
+  "rent_2bhk": {
+   "min": 16000,
+   "max": 23000
+  },
+  "rent_3bhk": {
+   "min": 25000,
+   "max": 35000
+  },
+  "buy_price_per_sqft": {
+   "min": 5500,
+   "max": 8000
+  },
+  "data_confidence": "low",
+  "notes": "Growing corridor, greenery"
+ }
+]

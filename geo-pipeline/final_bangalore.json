@@ -1,0 +1,380 @@
+[
+ {
+  "name": "Indiranagar",
+  "lon": 77.6404672,
+  "lat": 12.9732913,
+  "source": "osm-match",
+  "id": "indiranagar"
+ },
+ {
+  "name": "Koramangala",
+  "lon": 77.624081,
+  "lat": 12.9357366,
+  "source": "osm-match",
+  "id": "koramangala"
+ },
+ {
+  "name": "HSR Layout",
+  "lon": 77.6388622,
+  "lat": 12.9116225,
+  "source": "osm-match",
+  "id": "hsr-layout"
+ },
+ {
+  "name": "BTM Layout",
+  "lon": 77.6102821,
+  "lat": 12.9140008,
+  "source": "osm-match",
+  "id": "btm-layout"
+ },
+ {
+  "name": "Jayanagar",
+  "lon": 77.5824229,
+  "lat": 12.9292731,
+  "source": "osm-match",
+  "id": "jayanagar"
+ },
+ {
+  "name": "JP Nagar",
+  "lon": 77.5866067,
+  "lat": 12.9096941,
+  "source": "osm-match",
+  "id": "jp-nagar"
+ },
+ {
+  "name": "Banashankari",
+  "lon": 77.556621,
+  "lat": 12.9278196,
+  "source": "osm-match",
+  "id": "banashankari"
+ },
+ {
+  "name": "Basavanagudi",
+  "lon": 77.5755021,
+  "lat": 12.9417261,
+  "source": "osm-match",
+  "id": "basavanagudi"
+ },
+ {
+  "name": "Malleswaram",
+  "lon": 77.5703253,
+  "lat": 13.0027353,
+  "source": "osm-match",
+  "id": "malleswaram"
+ },
+ {
+  "name": "Rajajinagar",
+  "lon": 77.554883,
+  "lat": 12.9882338,
+  "source": "osm-match",
+  "id": "rajajinagar"
+ },
+ {
+  "name": "Vijayanagar",
+  "lon": 77.5354092,
+  "lat": 12.9663993,
+  "source": "osm-match",
+  "id": "vijayanagar"
+ },
+ {
+  "name": "Vasanth Nagar",
+  "lon": 77.591459,
+  "lat": 12.9921738,
+  "source": "osm-match",
+  "id": "vasanth-nagar"
+ },
+ {
+  "name": "Frazer Town",
+  "lon": 77.6136744,
+  "lat": 12.9975851,
+  "source": "osm-match",
+  "id": "frazer-town"
+ },
+ {
+  "name": "Cooke Town",
+  "lon": 77.6251814,
+  "lat": 13.0021998,
+  "source": "osm-match",
+  "id": "cooke-town"
+ },
+ {
+  "name": "Cox Town",
+  "lon": 77.6239259,
+  "lat": 12.9954832,
+  "source": "osm-match",
+  "id": "cox-town"
+ },
+ {
+  "name": "Whitefield",
+  "lon": 77.7497448,
+  "lat": 12.9696365,
+  "source": "osm-match",
+  "id": "whitefield"
+ },
+ {
+  "name": "Marathahalli",
+  "lon": 77.6984163,
+  "lat": 12.9552572,
+  "source": "osm-match",
+  "id": "marathahalli"
+ },
+ {
+  "name": "Bellandur",
+  "lon": 77.6770417,
+  "lat": 12.9292114,
+  "source": "osm-match",
+  "id": "bellandur"
+ },
+ {
+  "name": "HAL 2nd Stage",
+  "lon": 77.6437106,
+  "lat": 12.9689409,
+  "source": "osm-match",
+  "id": "hal-2nd-stage"
+ },
+ {
+  "name": "Domlur",
+  "lon": 77.6381958,
+  "lat": 12.9624669,
+  "source": "osm-match",
+  "id": "domlur"
+ },
+ {
+  "name": "CV Raman Nagar",
+  "lon": 77.6649767,
+  "lat": 12.9856478,
+  "source": "osm-match",
+  "id": "cv-raman-nagar"
+ },
+ {
+  "name": "KR Puram",
+  "lon": 77.695935,
+  "lat": 13.007516,
+  "source": "osm-match",
+  "id": "kr-puram"
+ },
+ {
+  "name": "Mahadevapura",
+  "lon": 77.6897334,
+  "lat": 12.9912395,
+  "source": "osm-match",
+  "id": "mahadevapura"
+ },
+ {
+  "name": "Bommanahalli",
+  "lon": 77.6239038,
+  "lat": 12.9089453,
+  "source": "osm-match",
+  "id": "bommanahalli"
+ },
+ {
+  "name": "Hongasandra",
+  "lon": 77.6250869,
+  "lat": 12.8974892,
+  "source": "osm-match",
+  "id": "hongasandra"
+ },
+ {
+  "name": "Begur",
+  "lon": 77.6227293,
+  "lat": 12.8747465,
+  "source": "osm-match",
+  "id": "begur"
+ },
+ {
+  "name": "Hebbal",
+  "lon": 77.5919,
+  "lat": 13.0382184,
+  "source": "osm-match",
+  "id": "hebbal"
+ },
+ {
+  "name": "Yelahanka",
+  "lon": 77.5963454,
+  "lat": 13.1006982,
+  "source": "osm-match",
+  "id": "yelahanka"
+ },
+ {
+  "name": "Jakkur",
+  "lon": 77.6068938,
+  "lat": 13.0784743,
+  "source": "osm-match",
+  "id": "jakkur"
+ },
+ {
+  "name": "RT Nagar",
+  "lon": 77.595715,
+  "lat": 13.0227204,
+  "source": "osm-match",
+  "id": "rt-nagar"
+ },
+ {
+  "name": "Sanjay Nagar",
+  "lon": 77.6958748,
+  "lat": 12.9578658,
+  "source": "osm-match",
+  "id": "sanjay-nagar"
+ },
+ {
+  "name": "Devanahalli",
+  "lon": 77.6289225,
+  "lat": 12.996409,
+  "source": "osm-match",
+  "id": "devanahalli"
+ },
+ {
+  "name": "Yeshwanthpur",
+  "lon": 77.5530824,
+  "lat": 13.0221838,
+  "source": "osm-match",
+  "id": "yeshwanthpur"
+ },
+ {
+  "name": "Peenya",
+  "lon": 77.5273253,
+  "lat": 13.0329419,
+  "source": "osm-match",
+  "id": "peenya"
+ },
+ {
+  "name": "Rajarajeshwari Nagar",
+  "lon": 77.5155224,
+  "lat": 12.9274413,
+  "source": "osm-match",
+  "id": "rajarajeshwari-nagar"
+ },
+ {
+  "name": "Kengeri",
+  "lon": 77.4842926,
+  "lat": 12.9229728,
+  "source": "osm-match",
+  "id": "kengeri"
+ },
+ {
+  "name": "Uttarahalli",
+  "lon": 77.5455438,
+  "lat": 12.9055682,
+  "source": "osm-match",
+  "id": "uttarahalli"
+ },
+ {
+  "name": "Nagarbhavi",
+  "lon": 77.5130777,
+  "lat": 12.9664182,
+  "source": "osm-match",
+  "id": "nagarbhavi"
+ },
+ {
+  "name": "Vidyaranyapura",
+  "lon": 77.5577315,
+  "lat": 13.0766407,
+  "source": "osm-match",
+  "id": "vidyaranyapura"
+ },
+ {
+  "name": "Hennur",
+  "lon": 77.6413572,
+  "lat": 13.037077,
+  "source": "osm-match",
+  "id": "hennur"
+ },
+ {
+  "name": "Kalyan Nagar",
+  "lon": 77.6403368,
+  "lat": 13.0221416,
+  "source": "osm-match",
+  "id": "kalyan-nagar"
+ },
+ {
+  "name": "Horamavu",
+  "lon": 77.6601508,
+  "lat": 13.0273312,
+  "source": "osm-match",
+  "id": "horamavu"
+ },
+ {
+  "name": "Arekere",
+  "lon": 77.5960493,
+  "lat": 12.8872086,
+  "source": "osm-match",
+  "id": "arekere"
+ },
+ {
+  "name": "Kudlu",
+  "lon": 77.6555716,
+  "lat": 12.8889126,
+  "source": "osm-match",
+  "id": "kudlu"
+ },
+ {
+  "name": "Sadashivanagar",
+  "lon": 77.5808641,
+  "lat": 13.0110193,
+  "source": "osm-match",
+  "id": "sadashivanagar"
+ },
+ {
+  "name": "Seshadripuram",
+  "lon": 77.5753419,
+  "lat": 12.9931876,
+  "source": "osm-match",
+  "id": "seshadripuram"
+ },
+ {
+  "name": "Shivajinagar",
+  "lon": 77.6054496,
+  "lat": 12.9855286,
+  "source": "osm-match",
+  "id": "shivajinagar"
+ },
+ {
+  "name": "Richmond Town",
+  "lon": 77.6015856,
+  "lat": 12.963555,
+  "source": "osm-match",
+  "id": "richmond-town"
+ },
+ {
+  "name": "Ulsoor",
+  "lon": 77.6246697,
+  "lat": 12.9778793,
+  "source": "nominatim",
+  "id": "ulsoor"
+ },
+ {
+  "name": "Sarjapur Road",
+  "lon": 77.6382779,
+  "lat": 12.9246491,
+  "source": "nominatim",
+  "id": "sarjapur-road"
+ },
+ {
+  "name": "Electronic City",
+  "lon": 77.648253,
+  "lat": 12.8487599,
+  "source": "nominatim",
+  "id": "electronic-city"
+ },
+ {
+  "name": "Kanakapura Road",
+  "lon": 77.5258041,
+  "lat": 12.8559023,
+  "source": "nominatim",
+  "id": "kanakapura-road"
+ },
+ {
+  "name": "Banashankari Stage VI",
+  "lon": 77.5154846,
+  "lat": 12.8849238,
+  "source": "nominatim",
+  "id": "banashankari-stage-vi"
+ },
+ {
+  "name": "Bannerghatta Road",
+  "lon": 77.6005275,
+  "lat": 12.8986402,
+  "source": "nominatim",
+  "id": "bannerghatta-road"
+ }
+]

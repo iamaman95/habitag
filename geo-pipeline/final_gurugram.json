@@ -1,0 +1,1073 @@
+[
+ {
+  "name": "Sector 14",
+  "lon": 77.0471827,
+  "lat": 28.473784,
+  "source": "osm-sector",
+  "id": "sector-14"
+ },
+ {
+  "name": "Sector 17",
+  "lon": 77.0607773,
+  "lat": 28.4758035,
+  "source": "osm-sector",
+  "id": "sector-17"
+ },
+ {
+  "name": "Sector 47",
+  "lon": 77.0475128,
+  "lat": 28.4251572,
+  "source": "osm-sector",
+  "id": "sector-47"
+ },
+ {
+  "name": "Sector 31",
+  "lon": 77.0497179,
+  "lat": 28.4540044,
+  "source": "osm-sector",
+  "id": "sector-31"
+ },
+ {
+  "name": "Sector 51",
+  "lon": 77.0666877,
+  "lat": 28.4287011,
+  "source": "osm-sector",
+  "id": "sector-51"
+ },
+ {
+  "name": "Sector 56",
+  "lon": 77.0985157,
+  "lat": 28.4253232,
+  "source": "osm-sector",
+  "id": "sector-56"
+ },
+ {
+  "name": "Sector 55",
+  "lon": 77.1097538,
+  "lat": 28.4274166,
+  "source": "osm-sector",
+  "id": "sector-55"
+ },
+ {
+  "name": "Sector 29",
+  "lon": 77.0671306,
+  "lat": 28.4669197,
+  "source": "osm-sector",
+  "id": "sector-29"
+ },
+ {
+  "name": "Sector 30",
+  "lon": 77.05688,
+  "lat": 28.4618719,
+  "source": "osm-sector",
+  "id": "sector-30"
+ },
+ {
+  "name": "Sector 57",
+  "lon": 77.0804487,
+  "lat": 28.4232478,
+  "source": "osm-sector",
+  "id": "sector-57"
+ },
+ {
+  "name": "Sector 40",
+  "lon": 77.0577093,
+  "lat": 28.4500427,
+  "source": "osm-sector",
+  "id": "sector-40"
+ },
+ {
+  "name": "Sector 26A",
+  "lon": 77.0993053,
+  "lat": 28.4703865,
+  "source": "osm-sector",
+  "id": "sector-26a"
+ },
+ {
+  "name": "Sector 26",
+  "lon": 77.1032425,
+  "lat": 28.4779375,
+  "source": "osm-sector",
+  "id": "sector-26"
+ },
+ {
+  "name": "Sector 80",
+  "lon": 76.9611159,
+  "lat": 28.3702173,
+  "source": "osm-sector",
+  "id": "sector-80"
+ },
+ {
+  "name": "Sector 78",
+  "lon": 76.9702955,
+  "lat": 28.3725283,
+  "source": "osm-sector",
+  "id": "sector-78"
+ },
+ {
+  "name": "Sector 45",
+  "lon": 77.0663545,
+  "lat": 28.4449004,
+  "source": "osm-sector",
+  "id": "sector-45"
+ },
+ {
+  "name": "DLF Phase 1",
+  "lon": 77.090194,
+  "lat": 28.4765171,
+  "source": "osm-sector",
+  "id": "dlf-phase-1"
+ },
+ {
+  "name": "Sector 28",
+  "lon": 77.0825722,
+  "lat": 28.4741302,
+  "source": "osm-sector",
+  "id": "sector-28"
+ },
+ {
+  "name": "Sector 27",
+  "lon": 77.0839505,
+  "lat": 28.4646566,
+  "source": "osm-sector",
+  "id": "sector-27"
+ },
+ {
+  "name": "Sector 25",
+  "lon": 77.084224,
+  "lat": 28.4860888,
+  "source": "osm-sector",
+  "id": "sector-25"
+ },
+ {
+  "name": "Sector 43",
+  "lon": 77.0858864,
+  "lat": 28.4548735,
+  "source": "osm-sector",
+  "id": "sector-43"
+ },
+ {
+  "name": "Sector 24",
+  "lon": 77.1013038,
+  "lat": 28.4944811,
+  "source": "osm-sector",
+  "id": "sector-24"
+ },
+ {
+  "name": "Sector 25A",
+  "lon": 77.0906503,
+  "lat": 28.4961217,
+  "source": "osm-sector",
+  "id": "sector-25a"
+ },
+ {
+  "name": "Sector 42",
+  "lon": 77.1084759,
+  "lat": 28.4558973,
+  "source": "osm-sector",
+  "id": "sector-42"
+ },
+ {
+  "name": "Sector 53",
+  "lon": 77.096805,
+  "lat": 28.4415191,
+  "source": "osm-sector",
+  "id": "sector-53"
+ },
+ {
+  "name": "Sector 54",
+  "lon": 77.1112654,
+  "lat": 28.4421059,
+  "source": "osm-sector",
+  "id": "sector-54"
+ },
+ {
+  "name": "Sector 52A",
+  "lon": 77.0905891,
+  "lat": 28.4396186,
+  "source": "osm-sector",
+  "id": "sector-52a"
+ },
+ {
+  "name": "DLF 5",
+  "lon": 77.0937399,
+  "lat": 28.4471643,
+  "source": "osm-sector",
+  "id": "dlf-5"
+ },
+ {
+  "name": "Sector 115",
+  "lon": 77.0062587,
+  "lat": 28.5357856,
+  "source": "osm-sector",
+  "id": "sector-115"
+ },
+ {
+  "name": "Sector 114",
+  "lon": 77.0122454,
+  "lat": 28.5327129,
+  "source": "osm-sector",
+  "id": "sector-114"
+ },
+ {
+  "name": "Sector 112",
+  "lon": 77.0188612,
+  "lat": 28.5203402,
+  "source": "osm-sector",
+  "id": "sector-112"
+ },
+ {
+  "name": "Sector 113",
+  "lon": 77.0250282,
+  "lat": 28.5286649,
+  "source": "osm-sector",
+  "id": "sector-113"
+ },
+ {
+  "name": "Sector 111",
+  "lon": 77.0336203,
+  "lat": 28.5222773,
+  "source": "osm-sector",
+  "id": "sector-111"
+ },
+ {
+  "name": "Sector 100",
+  "lon": 76.9712708,
+  "lat": 28.4613898,
+  "source": "osm-sector",
+  "id": "sector-100"
+ },
+ {
+  "name": "Sector 101",
+  "lon": 76.9803787,
+  "lat": 28.4684077,
+  "source": "osm-sector",
+  "id": "sector-101"
+ },
+ {
+  "name": "Sector 102",
+  "lon": 76.9711747,
+  "lat": 28.4754872,
+  "source": "osm-sector",
+  "id": "sector-102"
+ },
+ {
+  "name": "Sector 102A",
+  "lon": 76.9779064,
+  "lat": 28.4830826,
+  "source": "osm-sector",
+  "id": "sector-102a"
+ },
+ {
+  "name": "Sector 103",
+  "lon": 76.9866453,
+  "lat": 28.493087,
+  "source": "osm-sector",
+  "id": "sector-103"
+ },
+ {
+  "name": "Sector 104",
+  "lon": 76.9937197,
+  "lat": 28.4795324,
+  "source": "osm-sector",
+  "id": "sector-104"
+ },
+ {
+  "name": "Sector 105",
+  "lon": 77.0081378,
+  "lat": 28.4943133,
+  "source": "osm-sector",
+  "id": "sector-105"
+ },
+ {
+  "name": "Sector 106",
+  "lon": 76.9967796,
+  "lat": 28.5060806,
+  "source": "osm-sector",
+  "id": "sector-106"
+ },
+ {
+  "name": "Sector 107",
+  "lon": 76.9752137,
+  "lat": 28.506941,
+  "source": "osm-sector",
+  "id": "sector-107"
+ },
+ {
+  "name": "Sector 108",
+  "lon": 76.9823615,
+  "lat": 28.5128994,
+  "source": "osm-sector",
+  "id": "sector-108"
+ },
+ {
+  "name": "Sector 109",
+  "lon": 77.0065956,
+  "lat": 28.5109205,
+  "source": "osm-sector",
+  "id": "sector-109"
+ },
+ {
+  "name": "Sector 110",
+  "lon": 77.018321,
+  "lat": 28.5069625,
+  "source": "osm-sector",
+  "id": "sector-110"
+ },
+ {
+  "name": "Sector 110A",
+  "lon": 77.0276475,
+  "lat": 28.5159108,
+  "source": "osm-sector",
+  "id": "sector-110a"
+ },
+ {
+  "name": "Sector 99",
+  "lon": 76.9628585,
+  "lat": 28.4645549,
+  "source": "osm-sector",
+  "id": "sector-99"
+ },
+ {
+  "name": "Sector 99A",
+  "lon": 76.9510278,
+  "lat": 28.4554059,
+  "source": "osm-sector",
+  "id": "sector-99a"
+ },
+ {
+  "name": "Sector 1",
+  "lon": 77.0425692,
+  "lat": 28.5175247,
+  "source": "osm-sector",
+  "id": "sector-1"
+ },
+ {
+  "name": "Sector 10",
+  "lon": 77.0025297,
+  "lat": 28.4539921,
+  "source": "osm-sector",
+  "id": "sector-10"
+ },
+ {
+  "name": "Sector 10A",
+  "lon": 77.0060231,
+  "lat": 28.4445813,
+  "source": "osm-sector",
+  "id": "sector-10a"
+ },
+ {
+  "name": "Sector 11",
+  "lon": 77.0267159,
+  "lat": 28.4522331,
+  "source": "osm-sector",
+  "id": "sector-11"
+ },
+ {
+  "name": "Sector 11A",
+  "lon": 77.0325439,
+  "lat": 28.4574922,
+  "source": "osm-sector",
+  "id": "sector-11a"
+ },
+ {
+  "name": "Sector 12",
+  "lon": 77.0259664,
+  "lat": 28.464066,
+  "source": "osm-sector",
+  "id": "sector-12"
+ },
+ {
+  "name": "Sector 12A",
+  "lon": 77.0315426,
+  "lat": 28.4701041,
+  "source": "osm-sector",
+  "id": "sector-12a"
+ },
+ {
+  "name": "Sector 15-II",
+  "lon": 77.0460104,
+  "lat": 28.4614487,
+  "source": "osm-sector",
+  "id": "sector-15-ii"
+ },
+ {
+  "name": "Sector 15-I",
+  "lon": 77.0376328,
+  "lat": 28.4529876,
+  "source": "osm-sector",
+  "id": "sector-15-i"
+ },
+ {
+  "name": "Sector 16",
+  "lon": 77.0511794,
+  "lat": 28.4687344,
+  "source": "osm-sector",
+  "id": "sector-16"
+ },
+ {
+  "name": "Sector 18",
+  "lon": 77.0710259,
+  "lat": 28.4913452,
+  "source": "osm-sector",
+  "id": "sector-18"
+ },
+ {
+  "name": "Sector 19",
+  "lon": 77.0817477,
+  "lat": 28.5030913,
+  "source": "osm-sector",
+  "id": "sector-19"
+ },
+ {
+  "name": "Sector 2",
+  "lon": 77.0342831,
+  "lat": 28.5090499,
+  "source": "osm-sector",
+  "id": "sector-2"
+ },
+ {
+  "name": "Sector 20",
+  "lon": 77.0847586,
+  "lat": 28.5107707,
+  "source": "osm-sector",
+  "id": "sector-20"
+ },
+ {
+  "name": "Sector 21",
+  "lon": 77.0730087,
+  "lat": 28.5143629,
+  "source": "osm-sector",
+  "id": "sector-21"
+ },
+ {
+  "name": "Sector 22",
+  "lon": 77.0655182,
+  "lat": 28.506318,
+  "source": "osm-sector",
+  "id": "sector-22"
+ },
+ {
+  "name": "Sector 23",
+  "lon": 77.0530094,
+  "lat": 28.510319,
+  "source": "osm-sector",
+  "id": "sector-23"
+ },
+ {
+  "name": "Sector 23A",
+  "lon": 77.0463022,
+  "lat": 28.5056942,
+  "source": "osm-sector",
+  "id": "sector-23a"
+ },
+ {
+  "name": "Sector 3",
+  "lon": 77.020526,
+  "lat": 28.4973905,
+  "source": "osm-sector",
+  "id": "sector-3"
+ },
+ {
+  "name": "Sector 3A",
+  "lon": 77.0090778,
+  "lat": 28.4809525,
+  "source": "osm-sector",
+  "id": "sector-3a"
+ },
+ {
+  "name": "Sector 4",
+  "lon": 77.0103535,
+  "lat": 28.4750063,
+  "source": "osm-sector",
+  "id": "sector-4"
+ },
+ {
+  "name": "Sector 5",
+  "lon": 77.0190946,
+  "lat": 28.4803924,
+  "source": "osm-sector",
+  "id": "sector-5"
+ },
+ {
+  "name": "Sector 6",
+  "lon": 77.0258279,
+  "lat": 28.4753259,
+  "source": "osm-sector",
+  "id": "sector-6"
+ },
+ {
+  "name": "Sector 8",
+  "lon": 77.0198043,
+  "lat": 28.4598966,
+  "source": "osm-sector",
+  "id": "sector-8"
+ },
+ {
+  "name": "Sector 9",
+  "lon": 77.0000718,
+  "lat": 28.4621791,
+  "source": "osm-sector",
+  "id": "sector-9"
+ },
+ {
+  "name": "Sector 9A",
+  "lon": 76.9962811,
+  "lat": 28.4690266,
+  "source": "osm-sector",
+  "id": "sector-9a"
+ },
+ {
+  "name": "Sector 33",
+  "lon": 77.0251655,
+  "lat": 28.4384785,
+  "source": "osm-sector",
+  "id": "sector-33"
+ },
+ {
+  "name": "Sector 82A",
+  "lon": 76.9639317,
+  "lat": 28.3858766,
+  "source": "osm-sector",
+  "id": "sector-82a"
+ },
+ {
+  "name": "Sector 84",
+  "lon": 76.9630245,
+  "lat": 28.4082289,
+  "source": "osm-sector",
+  "id": "sector-84"
+ },
+ {
+  "name": "Sector 81",
+  "lon": 76.9475835,
+  "lat": 28.3873647,
+  "source": "osm-sector",
+  "id": "sector-81"
+ },
+ {
+  "name": "Sector 94",
+  "lon": 76.9297711,
+  "lat": 28.4219647,
+  "source": "osm-sector",
+  "id": "sector-94"
+ },
+ {
+  "name": "Sector 87",
+  "lon": 76.9291703,
+  "lat": 28.3922194,
+  "source": "osm-sector",
+  "id": "sector-87"
+ },
+ {
+  "name": "Sector 85",
+  "lon": 76.9531428,
+  "lat": 28.403652,
+  "source": "osm-sector",
+  "id": "sector-85"
+ },
+ {
+  "name": "Sector 90",
+  "lon": 76.9365562,
+  "lat": 28.4069974,
+  "source": "osm-sector",
+  "id": "sector-90"
+ },
+ {
+  "name": "Sector 89",
+  "lon": 76.9457567,
+  "lat": 28.4184455,
+  "source": "osm-sector",
+  "id": "sector-89"
+ },
+ {
+  "name": "Sector 95",
+  "lon": 76.9114892,
+  "lat": 28.4149443,
+  "source": "osm-sector",
+  "id": "sector-95"
+ },
+ {
+  "name": "Sector 86",
+  "lon": 76.9411257,
+  "lat": 28.3981205,
+  "source": "osm-sector",
+  "id": "sector-86"
+ },
+ {
+  "name": "Sector 91",
+  "lon": 76.9210802,
+  "lat": 28.4007588,
+  "source": "osm-sector",
+  "id": "sector-91"
+ },
+ {
+  "name": "Sector 88",
+  "lon": 76.9568078,
+  "lat": 28.4219647,
+  "source": "osm-sector",
+  "id": "sector-88"
+ },
+ {
+  "name": "Sector 81A",
+  "lon": 76.9513146,
+  "lat": 28.3810438,
+  "source": "osm-sector",
+  "id": "sector-81a"
+ },
+ {
+  "name": "Sector 83",
+  "lon": 76.9732873,
+  "lat": 28.3981087,
+  "source": "osm-sector",
+  "id": "sector-83"
+ },
+ {
+  "name": "Sector 82",
+  "lon": 76.9588762,
+  "lat": 28.3931076,
+  "source": "osm-sector",
+  "id": "sector-82"
+ },
+ {
+  "name": "Sector 92",
+  "lon": 76.9155232,
+  "lat": 28.4089049,
+  "source": "osm-sector",
+  "id": "sector-92"
+ },
+ {
+  "name": "Sector 77",
+  "lon": 76.982557,
+  "lat": 28.3832337,
+  "source": "osm-sector",
+  "id": "sector-77"
+ },
+ {
+  "name": "Sector 75A",
+  "lon": 76.9944537,
+  "lat": 28.4004545,
+  "source": "osm-sector",
+  "id": "sector-75a"
+ },
+ {
+  "name": "Sector 71",
+  "lon": 77.0233125,
+  "lat": 28.4064564,
+  "source": "osm-sector",
+  "id": "sector-71"
+ },
+ {
+  "name": "Sector 76",
+  "lon": 76.9900243,
+  "lat": 28.3910112,
+  "source": "osm-sector",
+  "id": "sector-76"
+ },
+ {
+  "name": "Sector 70",
+  "lon": 77.0223138,
+  "lat": 28.3947261,
+  "source": "osm-sector",
+  "id": "sector-70"
+ },
+ {
+  "name": "Sector 74A",
+  "lon": 76.9991194,
+  "lat": 28.4108506,
+  "source": "osm-sector",
+  "id": "sector-74a"
+ },
+ {
+  "name": "Sector 73",
+  "lon": 77.0161691,
+  "lat": 28.4088081,
+  "source": "osm-sector",
+  "id": "sector-73"
+ },
+ {
+  "name": "Sector 74",
+  "lon": 77.0101209,
+  "lat": 28.4110081,
+  "source": "osm-sector",
+  "id": "sector-74"
+ },
+ {
+  "name": "Sector 70A",
+  "lon": 77.0220391,
+  "lat": 28.3846684,
+  "source": "osm-sector",
+  "id": "sector-70a"
+ },
+ {
+  "name": "Sector 35",
+  "lon": 77.0018689,
+  "lat": 28.4145669,
+  "source": "osm-sector",
+  "id": "sector-35"
+ },
+ {
+  "name": "Sector 36",
+  "lon": 76.9889256,
+  "lat": 28.419334,
+  "source": "osm-sector",
+  "id": "sector-36"
+ },
+ {
+  "name": "Sector 75",
+  "lon": 77.0065896,
+  "lat": 28.3964476,
+  "source": "osm-sector",
+  "id": "sector-75"
+ },
+ {
+  "name": "Sector 37D",
+  "lon": 76.9697682,
+  "lat": 28.4480039,
+  "source": "osm-sector",
+  "id": "sector-37d"
+ },
+ {
+  "name": "Sector 37B",
+  "lon": 76.9813419,
+  "lat": 28.4333189,
+  "source": "osm-sector",
+  "id": "sector-37b"
+ },
+ {
+  "name": "Sector 36B",
+  "lon": 76.9682233,
+  "lat": 28.4289846,
+  "source": "osm-sector",
+  "id": "sector-36b"
+ },
+ {
+  "name": "Sector 34",
+  "lon": 77.0115678,
+  "lat": 28.4280033,
+  "source": "osm-sector",
+  "id": "sector-34"
+ },
+ {
+  "name": "Sector 37",
+  "lon": 76.999294,
+  "lat": 28.4342681,
+  "source": "osm-sector",
+  "id": "sector-37"
+ },
+ {
+  "name": "Sector 37A",
+  "lon": 76.9919125,
+  "lat": 28.4416645,
+  "source": "osm-sector",
+  "id": "sector-37a"
+ },
+ {
+  "name": "Sector 68",
+  "lon": 77.0459859,
+  "lat": 28.388897,
+  "source": "osm-sector",
+  "id": "sector-68"
+ },
+ {
+  "name": "Sector 72",
+  "lon": 77.0290772,
+  "lat": 28.4159257,
+  "source": "osm-sector",
+  "id": "sector-72"
+ },
+ {
+  "name": "Sector 37C",
+  "lon": 76.9880502,
+  "lat": 28.4489095,
+  "source": "osm-sector",
+  "id": "sector-37c"
+ },
+ {
+  "name": "Sector 9B",
+  "lon": 76.981012,
+  "lat": 28.4563803,
+  "source": "osm-sector",
+  "id": "sector-9b"
+ },
+ {
+  "name": "Sector 69",
+  "lon": 77.0372311,
+  "lat": 28.3960701,
+  "source": "osm-sector",
+  "id": "sector-69"
+ },
+ {
+  "name": "Sector 72A",
+  "lon": 77.0187775,
+  "lat": 28.4233234,
+  "source": "osm-sector",
+  "id": "sector-72a"
+ },
+ {
+  "name": "Sector 48",
+  "lon": 77.0394627,
+  "lat": 28.4104903,
+  "source": "osm-sector",
+  "id": "sector-48"
+ },
+ {
+  "name": "Sector 36A",
+  "lon": 76.9719998,
+  "lat": 28.4202285,
+  "source": "osm-sector",
+  "id": "sector-36a"
+ },
+ {
+  "name": "Sector 38",
+  "lon": 77.0403538,
+  "lat": 28.4351423,
+  "source": "osm-sector",
+  "id": "sector-38"
+ },
+ {
+  "name": "Sector 49",
+  "lon": 77.0498362,
+  "lat": 28.4128851,
+  "source": "osm-sector",
+  "id": "sector-49"
+ },
+ {
+  "name": "Sector 65",
+  "lon": 77.0695893,
+  "lat": 28.4030162,
+  "source": "osm-sector",
+  "id": "sector-65"
+ },
+ {
+  "name": "Sector 61",
+  "lon": 77.0963685,
+  "lat": 28.4110188,
+  "source": "osm-sector",
+  "id": "sector-61"
+ },
+ {
+  "name": "Sector 67",
+  "lon": 77.0598046,
+  "lat": 28.3864052,
+  "source": "osm-sector",
+  "id": "sector-67"
+ },
+ {
+  "name": "Sector 59",
+  "lon": 77.1066682,
+  "lat": 28.4030162,
+  "source": "osm-sector",
+  "id": "sector-59"
+ },
+ {
+  "name": "Sector 66",
+  "lon": 77.0538823,
+  "lat": 28.3974292,
+  "source": "osm-sector",
+  "id": "sector-66"
+ },
+ {
+  "name": "Sector 64",
+  "lon": 77.0761983,
+  "lat": 28.3914643,
+  "source": "osm-sector",
+  "id": "sector-64"
+ },
+ {
+  "name": "Sector 63",
+  "lon": 77.086498,
+  "lat": 28.3964476,
+  "source": "osm-sector",
+  "id": "sector-63"
+ },
+ {
+  "name": "Sector 58",
+  "lon": 77.1085564,
+  "lat": 28.4160012,
+  "source": "osm-sector",
+  "id": "sector-58"
+ },
+ {
+  "name": "Sector 60",
+  "lon": 77.0978276,
+  "lat": 28.3985617,
+  "source": "osm-sector",
+  "id": "sector-60"
+ },
+ {
+  "name": "Sector 62",
+  "lon": 77.0823781,
+  "lat": 28.407697,
+  "source": "osm-sector",
+  "id": "sector-62"
+ },
+ {
+  "name": "Sector 13",
+  "lon": 77.036719,
+  "lat": 28.4745997,
+  "source": "osm-sector",
+  "id": "sector-13"
+ },
+ {
+  "name": "Sector 41",
+  "lon": 77.0646046,
+  "lat": 28.4569188,
+  "source": "osm-sector",
+  "id": "sector-41"
+ },
+ {
+  "name": "Sector 32",
+  "lon": 77.0413169,
+  "lat": 28.4458035,
+  "source": "osm-sector",
+  "id": "sector-32"
+ },
+ {
+  "name": "Sector 39",
+  "lon": 77.0504724,
+  "lat": 28.4423675,
+  "source": "osm-sector",
+  "id": "sector-39"
+ },
+ {
+  "name": "Sector 46",
+  "lon": 77.0584045,
+  "lat": 28.4359133,
+  "source": "osm-sector",
+  "id": "sector-46"
+ },
+ {
+  "name": "Sector 44",
+  "lon": 77.0738281,
+  "lat": 28.4507064,
+  "source": "osm-sector",
+  "id": "sector-44"
+ },
+ {
+  "name": "Sector 52",
+  "lon": 77.0795276,
+  "lat": 28.4368166,
+  "source": "osm-sector",
+  "id": "sector-52"
+ },
+ {
+  "name": "Sector 50",
+  "lon": 77.0611745,
+  "lat": 28.4166536,
+  "source": "osm-sector",
+  "id": "sector-50"
+ },
+ {
+  "name": "Sector 88A",
+  "lon": 76.9539433,
+  "lat": 28.4337898,
+  "source": "osm-sector",
+  "id": "sector-88a"
+ },
+ {
+  "name": "Sector 88B",
+  "lon": 76.9538495,
+  "lat": 28.4420223,
+  "source": "osm-sector",
+  "id": "sector-88b"
+ },
+ {
+  "name": "Industrial Modern Township Manesar",
+  "lon": 76.920669,
+  "lat": 28.3671851,
+  "source": "osm-sector",
+  "id": "industrial-modern-township-manesar"
+ },
+ {
+  "name": "Palam Vihar Extension",
+  "lon": 77.0398992,
+  "lat": 28.5007712,
+  "source": "osm-sector",
+  "id": "palam-vihar-extension"
+ },
+ {
+  "name": "IFFCO Chowk",
+  "lon": 77.0722427,
+  "lat": 28.4724299,
+  "source": "osm-sector",
+  "id": "iffco-chowk"
+ },
+ {
+  "name": "M3M Golf Estate",
+  "lon": 77.0664133,
+  "lat": 28.4011436,
+  "source": "osm-sector",
+  "id": "m3m-golf-estate"
+ },
+ {
+  "name": "South Dwarka",
+  "lon": 77.0149353,
+  "lat": 28.531436,
+  "source": "osm-sector",
+  "id": "south-dwarka"
+ },
+ {
+  "name": "Golf Course Road",
+  "lon": 77.0945126,
+  "lat": 28.4680723,
+  "source": "osm-named",
+  "id": "golf-course-road"
+ },
+ {
+  "name": "Cyber City",
+  "lon": 77.0892567,
+  "lat": 28.4980703,
+  "source": "osm-named",
+  "id": "cyber-city"
+ },
+ {
+  "name": "Sushant Lok 1",
+  "lon": 77.0826249,
+  "lat": 28.4545693,
+  "source": "osm-named",
+  "id": "sushant-lok-1"
+ },
+ {
+  "name": "South City 1",
+  "lon": 77.0440293,
+  "lat": 28.4188433,
+  "source": "osm-named",
+  "id": "south-city-1"
+ },
+ {
+  "name": "Udyog Vihar",
+  "lon": 77.0819718,
+  "lat": 28.4917349,
+  "source": "osm-named",
+  "id": "udyog-vihar"
+ },
+ {
+  "name": "Sohna Road",
+  "lon": 77.0545096,
+  "lat": 28.3799384,
+  "source": "osm-named",
+  "id": "sohna-road"
+ },
+ {
+  "name": "Manesar",
+  "lon": 76.9263787,
+  "lat": 28.3247096,
+  "source": "osm-named",
+  "id": "manesar"
+ },
+ {
+  "name": "Palam Vihar",
+  "lon": 77.0203007,
+  "lat": 28.4983353,
+  "source": "osm-named",
+  "id": "palam-vihar"
+ },
+ {
+  "name": "Golf Course Extension Road",
+  "lon": 77.0242311,
+  "lat": 28.4007315,
+  "source": "osm-named",
+  "id": "golf-course-extension-road"
+ }
+]

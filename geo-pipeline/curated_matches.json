@@ -1,0 +1,623 @@
+{
+ "mumbai": {
+  "matched": [
+   {
+    "target": "Bandra West",
+    "lon": 72.8302669,
+    "lat": 19.0583358,
+    "osm_name": "Bandra West"
+   },
+   {
+    "target": "Bandra East",
+    "lon": 72.8498111,
+    "lat": 19.0616565,
+    "osm_name": "Bandra East"
+   },
+   {
+    "target": "Santacruz West",
+    "lon": 72.8372899,
+    "lat": 19.0844004,
+    "osm_name": "Santacruz West"
+   },
+   {
+    "target": "Santacruz East",
+    "lon": 72.8372899,
+    "lat": 19.0844004,
+    "osm_name": "Santacruz West"
+   },
+   {
+    "target": "Vile Parle West",
+    "lon": 72.840301,
+    "lat": 19.103908,
+    "osm_name": "Vile Parle West"
+   },
+   {
+    "target": "Vile Parle East",
+    "lon": 72.840301,
+    "lat": 19.103908,
+    "osm_name": "Vile Parle West"
+   },
+   {
+    "target": "Andheri West",
+    "lon": 72.833968,
+    "lat": 19.1172495,
+    "osm_name": "Andheri West"
+   },
+   {
+    "target": "Andheri East",
+    "lon": 72.854202,
+    "lat": 19.1158835,
+    "osm_name": "Andheri East"
+   },
+   {
+    "target": "Juhu",
+    "lon": 72.8275275,
+    "lat": 19.1070215,
+    "osm_name": "Juhu"
+   },
+   {
+    "target": "Versova",
+    "lon": 72.8187345,
+    "lat": 19.1309837,
+    "osm_name": "Versova"
+   },
+   {
+    "target": "Jogeshwari West",
+    "lon": 72.8373817,
+    "lat": 19.136394,
+    "osm_name": "Jogeshwari West"
+   },
+   {
+    "target": "Jogeshwari East",
+    "lon": 72.8373817,
+    "lat": 19.136394,
+    "osm_name": "Jogeshwari West"
+   },
+   {
+    "target": "Goregaon West",
+    "lon": 72.8411995,
+    "lat": 19.1633281,
+    "osm_name": "Goregaon West"
+   },
+   {
+    "target": "Goregaon East",
+    "lon": 72.8552548,
+    "lat": 19.1692623,
+    "osm_name": "Goregaon East"
+   },
+   {
+    "target": "Malad West",
+    "lon": 72.8412155,
+    "lat": 19.1840129,
+    "osm_name": "Malad West"
+   },
+   {
+    "target": "Malad East",
+    "lon": 72.8563181,
+    "lat": 19.1860219,
+    "osm_name": "Malad East"
+   },
+   {
+    "target": "Kandivali West",
+    "lon": 72.8399273,
+    "lat": 19.2055321,
+    "osm_name": "Kandivali West"
+   },
+   {
+    "target": "Kandivali East",
+    "lon": 72.8626165,
+    "lat": 19.2051958,
+    "osm_name": "Kandivali East"
+   },
+   {
+    "target": "Borivali West",
+    "lon": 72.8619328,
+    "lat": 19.2267228,
+    "osm_name": "Borivali East"
+   },
+   {
+    "target": "Borivali East",
+    "lon": 72.8619328,
+    "lat": 19.2267228,
+    "osm_name": "Borivali East"
+   },
+   {
+    "target": "Worli",
+    "lon": 72.8178706,
+    "lat": 19.0117388,
+    "osm_name": "Worli"
+   },
+   {
+    "target": "Lower Parel",
+    "lon": 72.8303219,
+    "lat": 19.0029881,
+    "osm_name": "Lower Parel"
+   },
+   {
+    "target": "Prabhadevi",
+    "lon": 72.8279556,
+    "lat": 19.0148811,
+    "osm_name": "Prabhadevi"
+   },
+   {
+    "target": "Dadar West",
+    "lon": 72.8382236,
+    "lat": 19.0238887,
+    "osm_name": "Dadar West"
+   },
+   {
+    "target": "Dadar East",
+    "lon": 72.8382236,
+    "lat": 19.0238887,
+    "osm_name": "Dadar West"
+   },
+   {
+    "target": "Parel",
+    "lon": 72.842505,
+    "lat": 19.0084268,
+    "osm_name": "Parel"
+   },
+   {
+    "target": "Mahim",
+    "lon": 72.8398344,
+    "lat": 19.0423145,
+    "osm_name": "Mahim"
+   },
+   {
+    "target": "Wadala",
+    "lon": 72.8759337,
+    "lat": 19.0269192,
+    "osm_name": "Wadala"
+   },
+   {
+    "target": "Mazgaon",
+    "lon": 72.8406201,
+    "lat": 18.9697337,
+    "osm_name": "Mazgaon"
+   },
+   {
+    "target": "Colaba",
+    "lon": 72.8259691,
+    "lat": 18.915091,
+    "osm_name": "Colaba"
+   },
+   {
+    "target": "Cuffe Parade",
+    "lon": 72.8189036,
+    "lat": 18.9157866,
+    "osm_name": "Cuffe Parade"
+   },
+   {
+    "target": "Malabar Hill",
+    "lon": 72.8033665,
+    "lat": 18.9581616,
+    "osm_name": "Malabar Hill"
+   },
+   {
+    "target": "Fort",
+    "lon": 72.8345146,
+    "lat": 18.9332665,
+    "osm_name": "Fort"
+   },
+   {
+    "target": "Churchgate",
+    "lon": 72.8271436,
+    "lat": 18.9319334,
+    "osm_name": "Churchgate"
+   },
+   {
+    "target": "Girgaon",
+    "lon": 72.8179082,
+    "lat": 18.9543165,
+    "osm_name": "Girgaon"
+   },
+   {
+    "target": "Bandra Kurla Complex",
+    "lon": 72.8657245,
+    "lat": 19.067115,
+    "osm_name": "Bandra Kurla Complex"
+   },
+   {
+    "target": "Kurla West",
+    "lon": 72.876583,
+    "lat": 19.0686026,
+    "osm_name": "Kurla West"
+   },
+   {
+    "target": "Kurla East",
+    "lon": 72.8825604,
+    "lat": 19.0628944,
+    "osm_name": "Kurla East"
+   },
+   {
+    "target": "Ghatkopar West",
+    "lon": 72.9048035,
+    "lat": 19.0897439,
+    "osm_name": "Ghatkopar West"
+   },
+   {
+    "target": "Ghatkopar East",
+    "lon": 72.9123246,
+    "lat": 19.0833438,
+    "osm_name": "Ghatkopar East"
+   },
+   {
+    "target": "Vikhroli West",
+    "lon": 72.9257184,
+    "lat": 19.114541,
+    "osm_name": "Vikhroli West"
+   },
+   {
+    "target": "Vikhroli East",
+    "lon": 72.9355194,
+    "lat": 19.1172592,
+    "osm_name": "Vikhroli East"
+   },
+   {
+    "target": "Powai",
+    "lon": 72.9073476,
+    "lat": 19.1187195,
+    "osm_name": "Powai"
+   },
+   {
+    "target": "Bhandup West",
+    "lon": 72.9339461,
+    "lat": 19.1462636,
+    "osm_name": "Bhandup West"
+   },
+   {
+    "target": "Bhandup East",
+    "lon": 72.9361964,
+    "lat": 19.1378308,
+    "osm_name": "Bhandup East"
+   },
+   {
+    "target": "Mulund West",
+    "lon": 72.9511956,
+    "lat": 19.1719717,
+    "osm_name": "Mulund West"
+   },
+   {
+    "target": "Mulund East",
+    "lon": 72.9610447,
+    "lat": 19.1704719,
+    "osm_name": "Mulund East"
+   },
+   {
+    "target": "Chembur",
+    "lon": 72.8979713,
+    "lat": 19.054818,
+    "osm_name": "Chembur"
+   },
+   {
+    "target": "Deonar",
+    "lon": 72.9051895,
+    "lat": 19.0475502,
+    "osm_name": "Deonar"
+   }
+  ],
+  "missing": [
+   "Khar West",
+   "Dahisar",
+   "Mira Road",
+   "Matunga",
+   "Sion",
+   "Byculla",
+   "Nepean Sea Road",
+   "Walkeshwar",
+   "Marine Lines",
+   "Kanjurmarg",
+   "Govandi",
+   "Thane West",
+   "Thane East",
+   "Vashi",
+   "Nerul",
+   "Kharghar",
+   "Panvel",
+   "Airoli",
+   "Kopar Khairane",
+   "Belapur"
+  ]
+ },
+ "bengaluru": {
+  "matched": [
+   {
+    "target": "Indiranagar",
+    "lon": 77.6404672,
+    "lat": 12.9732913,
+    "osm_name": "Indiranagar"
+   },
+   {
+    "target": "Koramangala",
+    "lon": 77.624081,
+    "lat": 12.9357366,
+    "osm_name": "Koramangala"
+   },
+   {
+    "target": "HSR Layout",
+    "lon": 77.6388622,
+    "lat": 12.9116225,
+    "osm_name": "HSR Layout"
+   },
+   {
+    "target": "BTM Layout",
+    "lon": 77.6102821,
+    "lat": 12.9140008,
+    "osm_name": "BTM Layout"
+   },
+   {
+    "target": "Jayanagar",
+    "lon": 77.5824229,
+    "lat": 12.9292731,
+    "osm_name": "Jayanagar"
+   },
+   {
+    "target": "JP Nagar",
+    "lon": 77.5866067,
+    "lat": 12.9096941,
+    "osm_name": "JP Nagar"
+   },
+   {
+    "target": "Banashankari",
+    "lon": 77.556621,
+    "lat": 12.9278196,
+    "osm_name": "Banashankari"
+   },
+   {
+    "target": "Basavanagudi",
+    "lon": 77.5755021,
+    "lat": 12.9417261,
+    "osm_name": "Basavanagudi"
+   },
+   {
+    "target": "Malleswaram",
+    "lon": 77.5703253,
+    "lat": 13.0027353,
+    "osm_name": "Malleswaram"
+   },
+   {
+    "target": "Rajajinagar",
+    "lon": 77.554883,
+    "lat": 12.9882338,
+    "osm_name": "Rajajinagar"
+   },
+   {
+    "target": "Vijayanagar",
+    "lon": 77.5354092,
+    "lat": 12.9663993,
+    "osm_name": "Vijaya Nagar"
+   },
+   {
+    "target": "Vasanth Nagar",
+    "lon": 77.591459,
+    "lat": 12.9921738,
+    "osm_name": "Vasanth Nagar"
+   },
+   {
+    "target": "Frazer Town",
+    "lon": 77.6136744,
+    "lat": 12.9975851,
+    "osm_name": "Frazer Town"
+   },
+   {
+    "target": "Cooke Town",
+    "lon": 77.6251814,
+    "lat": 13.0021998,
+    "osm_name": "Cooke Town"
+   },
+   {
+    "target": "Cox Town",
+    "lon": 77.6239259,
+    "lat": 12.9954832,
+    "osm_name": "Cox Town"
+   },
+   {
+    "target": "Whitefield",
+    "lon": 77.7497448,
+    "lat": 12.9696365,
+    "osm_name": "Whitefield"
+   },
+   {
+    "target": "Marathahalli",
+    "lon": 77.6984163,
+    "lat": 12.9552572,
+    "osm_name": "Marathahalli"
+   },
+   {
+    "target": "Bellandur",
+    "lon": 77.6770417,
+    "lat": 12.9292114,
+    "osm_name": "Bellanduru"
+   },
+   {
+    "target": "HAL 2nd Stage",
+    "lon": 77.6437106,
+    "lat": 12.9689409,
+    "osm_name": "HAL 2nd Stage"
+   },
+   {
+    "target": "Domlur",
+    "lon": 77.6381958,
+    "lat": 12.9624669,
+    "osm_name": "Domlur"
+   },
+   {
+    "target": "CV Raman Nagar",
+    "lon": 77.6649767,
+    "lat": 12.9856478,
+    "osm_name": "C V Raman Nagar"
+   },
+   {
+    "target": "KR Puram",
+    "lon": 77.695935,
+    "lat": 13.007516,
+    "osm_name": "KR Puram"
+   },
+   {
+    "target": "Mahadevapura",
+    "lon": 77.6897334,
+    "lat": 12.9912395,
+    "osm_name": "Mahadevapura"
+   },
+   {
+    "target": "Bommanahalli",
+    "lon": 77.6239038,
+    "lat": 12.9089453,
+    "osm_name": "Bommanahalli"
+   },
+   {
+    "target": "Hongasandra",
+    "lon": 77.6250869,
+    "lat": 12.8974892,
+    "osm_name": "Hongasandra"
+   },
+   {
+    "target": "Begur",
+    "lon": 77.6227293,
+    "lat": 12.8747465,
+    "osm_name": "Beguru"
+   },
+   {
+    "target": "Hebbal",
+    "lon": 77.5919,
+    "lat": 13.0382184,
+    "osm_name": "Hebbal"
+   },
+   {
+    "target": "Yelahanka",
+    "lon": 77.5963454,
+    "lat": 13.1006982,
+    "osm_name": "Yelahanka"
+   },
+   {
+    "target": "Jakkur",
+    "lon": 77.6068938,
+    "lat": 13.0784743,
+    "osm_name": "Jakkur"
+   },
+   {
+    "target": "RT Nagar",
+    "lon": 77.595715,
+    "lat": 13.0227204,
+    "osm_name": "RT Nagar"
+   },
+   {
+    "target": "Sanjay Nagar",
+    "lon": 77.6958748,
+    "lat": 12.9578658,
+    "osm_name": "Sanjay Nagar"
+   },
+   {
+    "target": "Devanahalli",
+    "lon": 77.6289225,
+    "lat": 12.996409,
+    "osm_name": "Jeevanahalli"
+   },
+   {
+    "target": "Yeshwanthpur",
+    "lon": 77.5530824,
+    "lat": 13.0221838,
+    "osm_name": "Yeswanthpur"
+   },
+   {
+    "target": "Peenya",
+    "lon": 77.5273253,
+    "lat": 13.0329419,
+    "osm_name": "Peenya"
+   },
+   {
+    "target": "Rajarajeshwari Nagar",
+    "lon": 77.5155224,
+    "lat": 12.9274413,
+    "osm_name": "Rajarajeshwari Nagar"
+   },
+   {
+    "target": "Kengeri",
+    "lon": 77.4842926,
+    "lat": 12.9229728,
+    "osm_name": "Kengeri"
+   },
+   {
+    "target": "Uttarahalli",
+    "lon": 77.5455438,
+    "lat": 12.9055682,
+    "osm_name": "Uttarahalli"
+   },
+   {
+    "target": "Nagarbhavi",
+    "lon": 77.5130777,
+    "lat": 12.9664182,
+    "osm_name": "Nagarabhavi"
+   },
+   {
+    "target": "Vidyaranyapura",
+    "lon": 77.5577315,
+    "lat": 13.0766407,
+    "osm_name": "Vidyaranyapura"
+   },
+   {
+    "target": "Hennur",
+    "lon": 77.6413572,
+    "lat": 13.037077,
+    "osm_name": "Hennur"
+   },
+   {
+    "target": "Kalyan Nagar",
+    "lon": 77.6403368,
+    "lat": 13.0221416,
+    "osm_name": "Kalyan Nagar"
+   },
+   {
+    "target": "Horamavu",
+    "lon": 77.6601508,
+    "lat": 13.0273312,
+    "osm_name": "Horamavu"
+   },
+   {
+    "target": "Arekere",
+    "lon": 77.5960493,
+    "lat": 12.8872086,
+    "osm_name": "Arekere"
+   },
+   {
+    "target": "Kudlu",
+    "lon": 77.6555716,
+    "lat": 12.8889126,
+    "osm_name": "Kudlu"
+   },
+   {
+    "target": "Sadashivanagar",
+    "lon": 77.5808641,
+    "lat": 13.0110193,
+    "osm_name": "Sadashivanagar"
+   },
+   {
+    "target": "Seshadripuram",
+    "lon": 77.5753419,
+    "lat": 12.9931876,
+    "osm_name": "Seshadripuram"
+   },
+   {
+    "target": "Shivajinagar",
+    "lon": 77.6054496,
+    "lat": 12.9855286,
+    "osm_name": "Shivajinagar"
+   },
+   {
+    "target": "Richmond Town",
+    "lon": 77.6015856,
+    "lat": 12.963555,
+    "osm_name": "Richmond Town"
+   }
+  ],
+  "missing": [
+   "Ulsoor",
+   "Sarjapur Road",
+   "Electronic City",
+   "Kanakapura Road",
+   "Banashankari Stage VI",
+   "Bannerghatta Road",
+   "Chandapura"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "Golf Course Road": {
+  "lon": 77.0945126,
+  "lat": 28.4680723
+ },
+ "Cyber City": {
+  "lon": 77.0892567,
+  "lat": 28.4980703
+ },
+ "Sushant Lok 1": {
+  "lon": 77.0826249,
+  "lat": 28.4545693
+ },
+ "South City 1": {
+  "lon": 77.0440293,
+  "lat": 28.4188433
+ },
+ "Udyog Vihar": {
+  "lon": 77.0819718,
+  "lat": 28.4917349
+ },
+ "Sohna Road": {
+  "lon": 77.0545096,
+  "lat": 28.3799384
+ },
+ "Manesar": {
+  "lon": 76.9263787,
+  "lat": 28.3247096
+ },
+ "Palam Vihar": {
+  "lon": 77.0203007,
+  "lat": 28.4983353
+ },
+ "Golf Course Extension Road": {
+  "lon": 77.0242311,
+  "lat": 28.4007315
+ }
+}

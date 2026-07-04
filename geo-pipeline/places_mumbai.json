@@ -1,0 +1,3566 @@
+[
+ {
+  "name": "Churchgate",
+  "lon": 72.8271436,
+  "lat": 18.9319334,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Navjeevan Wadi",
+  "lon": 72.8262921,
+  "lat": 18.9429941,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mustafa Bazaar",
+  "lon": 72.8393799,
+  "lat": 18.9759291,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lalbaug",
+  "lon": 72.8364587,
+  "lat": 18.9914237,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Priyadarshini Ambica Nagar",
+  "lon": 72.8548908,
+  "lat": 18.9911218,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rajiv Gandhi Nagar",
+  "lon": 72.8599349,
+  "lat": 18.9996351,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ambedkar Nagar",
+  "lon": 72.8475097,
+  "lat": 19.003999,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ambapada",
+  "lon": 72.8905892,
+  "lat": 19.0115373,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Korba Mithagar",
+  "lon": 72.8655421,
+  "lat": 19.0157176,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lal Bahadur Shastri Nagar",
+  "lon": 72.865426,
+  "lat": 19.0137508,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Panchsheel Nagar",
+  "lon": 72.8674746,
+  "lat": 19.0173423,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Barkat Ali Nagar",
+  "lon": 72.8689016,
+  "lat": 19.0192545,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prayag Nagar",
+  "lon": 72.9091655,
+  "lat": 19.018329,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vishnu Nagar",
+  "lon": 72.9061681,
+  "lat": 19.0250002,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sri Ganesh Patel Nagar",
+  "lon": 72.8891898,
+  "lat": 19.0255252,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "CGS Colony",
+  "lon": 72.8693989,
+  "lat": 19.0295314,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BP Colony",
+  "lon": 72.8990875,
+  "lat": 19.0360956,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Payal Pada",
+  "lon": 72.9449,
+  "lat": 19.035,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Upper Trombay",
+  "lon": 72.9508938,
+  "lat": 19.0364591,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kapad Bazar",
+  "lon": 72.8394547,
+  "lat": 19.0371475,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Guru Tegh Bahadur Nagar",
+  "lon": 72.8621647,
+  "lat": 19.0369905,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Trombay Koliwada",
+  "lon": 72.9488998,
+  "lat": 19.0332068,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "TIFR Colony",
+  "lon": 72.9389,
+  "lat": 19.0397,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhatiya Nagar",
+  "lon": 72.8481,
+  "lat": 19.0412,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Collector Colony",
+  "lon": 72.8918081,
+  "lat": 19.0432474,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Fishermen Colony",
+  "lon": 72.8410029,
+  "lat": 19.0463395,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vijay Nagar",
+  "lon": 72.8901279,
+  "lat": 19.0445775,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Borla Society",
+  "lon": 72.9025304,
+  "lat": 19.046357,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "VES HOSTEL",
+  "lon": 72.8904687,
+  "lat": 19.0458988,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maitri Park",
+  "lon": 72.9054038,
+  "lat": 19.0492112,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chembur Colony",
+  "lon": 72.8875786,
+  "lat": 19.0485257,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kala Qila",
+  "lon": 72.8602953,
+  "lat": 19.0498216,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mahatma Phule Nagar",
+  "lon": 72.8788,
+  "lat": 19.0492,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "PMGP Colony",
+  "lon": 72.8611572,
+  "lat": 19.0505605,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramji Ambedkar Nagar",
+  "lon": 72.8869208,
+  "lat": 19.0513907,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shivneri Nagar",
+  "lon": 72.9114314,
+  "lat": 19.0514135,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ganesh Nagar",
+  "lon": 72.8938192,
+  "lat": 19.0552238,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Naik Nagar",
+  "lon": 72.880498,
+  "lat": 19.0570035,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shivshrushti",
+  "lon": 72.882453,
+  "lat": 19.0573887,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Subhash Nagar",
+  "lon": 72.9055659,
+  "lat": 19.0579562,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Postal Colony",
+  "lon": 72.8949685,
+  "lat": 19.0607418,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nehru Nagar",
+  "lon": 72.881,
+  "lat": 19.061,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sai Baba Nagar",
+  "lon": 72.8910418,
+  "lat": 19.0627075,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shivaji Nagar",
+  "lon": 72.9249,
+  "lat": 19.0637885,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Phule Nagar",
+  "lon": 72.9019425,
+  "lat": 19.0628728,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jyoti Nagar",
+  "lon": 72.9008764,
+  "lat": 19.0646267,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ram Manohar Lohia Nagar",
+  "lon": 72.8728237,
+  "lat": 19.0627798,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Naware Baug Jagruti Nagar",
+  "lon": 72.8819,
+  "lat": 19.0656,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sabale Nagar",
+  "lon": 72.8873276,
+  "lat": 19.0679783,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pestom Sagar Colony",
+  "lon": 72.9019227,
+  "lat": 19.0692541,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vidya Nagari",
+  "lon": 72.8625539,
+  "lat": 19.0732808,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ambedkar Colony",
+  "lon": 72.8284323,
+  "lat": 19.0729921,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Netaji Nagar",
+  "lon": 72.8815,
+  "lat": 19.074,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Garodia Nagar",
+  "lon": 72.9085221,
+  "lat": 19.0741334,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Premier Colony",
+  "lon": 72.8880556,
+  "lat": 19.076457,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vithaldas Nagar",
+  "lon": 72.8319138,
+  "lat": 19.076153,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Samata Colony",
+  "lon": 72.9155,
+  "lat": 19.0801,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sai Sagar",
+  "lon": 72.8941,
+  "lat": 19.0806,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Naidu Colony",
+  "lon": 72.9159,
+  "lat": 19.0815,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vidya Vihar East",
+  "lon": 72.9003536,
+  "lat": 19.0777344,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Ghatkopar",
+  "lon": 72.918635,
+  "lat": 19.0842323,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kothu Wadi",
+  "lon": 72.8405847,
+  "lat": 19.0903449,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chandrabai Nagar",
+  "lon": 72.8277,
+  "lat": 19.0875,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MSEB Colony",
+  "lon": 72.8409782,
+  "lat": 19.089584,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sunder Baug",
+  "lon": 72.8871292,
+  "lat": 19.0873708,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gangawadi",
+  "lon": 72.9092006,
+  "lat": 19.0911867,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Laxmi Nagar",
+  "lon": 72.9167981,
+  "lat": 19.0908037,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Narayan Nagar",
+  "lon": 72.8957166,
+  "lat": 19.0942142,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jagdusha Nagar",
+  "lon": 72.9088175,
+  "lat": 19.094884,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sainath Nagar",
+  "lon": 72.9108609,
+  "lat": 19.0941665,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shiv Premi Nagar",
+  "lon": 72.8975984,
+  "lat": 19.0958613,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Damodar Park",
+  "lon": 72.913591,
+  "lat": 19.0948913,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Asalpha",
+  "lon": 72.8945,
+  "lat": 19.097,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kulkarni Wadi",
+  "lon": 72.8971921,
+  "lat": 19.0989932,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bamanwada",
+  "lon": 72.8585612,
+  "lat": 19.1034624,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Amrut Nagar",
+  "lon": 72.9118196,
+  "lat": 19.1008449,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Park Site Colony",
+  "lon": 72.9144376,
+  "lat": 19.1016318,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chimatpada",
+  "lon": 72.8793994,
+  "lat": 19.1061867,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Navpada",
+  "lon": 72.8756308,
+  "lat": 19.1068264,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pirojsha Godrej Nagar",
+  "lon": 72.9236504,
+  "lat": 19.1016734,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Godrej Station Side Colony",
+  "lon": 72.9289886,
+  "lat": 19.1073949,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hariyali",
+  "lon": 72.929775,
+  "lat": 19.1136865,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Varsha Nagar",
+  "lon": 72.9148393,
+  "lat": 19.1088244,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vasant Nagar",
+  "lon": 72.9173693,
+  "lat": 19.1094051,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kannamwar Nagar I",
+  "lon": 72.9351762,
+  "lat": 19.113294,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chandivali",
+  "lon": 72.8945793,
+  "lat": 19.1091482,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Chakala",
+  "lon": 72.8618085,
+  "lat": 19.1152873,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kannamwar Nagar II",
+  "lon": 72.9401198,
+  "lat": 19.1168383,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Munshi Nagar",
+  "lon": 72.8376829,
+  "lat": 19.1237521,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chandan Nagar",
+  "lon": 72.923203,
+  "lat": 19.1217086,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Paspoli Village",
+  "lon": 72.8975934,
+  "lat": 19.1336235,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Joseph Patel Wadi",
+  "lon": 72.8149,
+  "lat": 19.1312,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Peru Baug",
+  "lon": 72.9048058,
+  "lat": 19.1391201,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jamil Nagar",
+  "lon": 72.9251908,
+  "lat": 19.1433206,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Samarath Nagar",
+  "lon": 72.9244247,
+  "lat": 19.1442447,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Behram Baug",
+  "lon": 72.8353779,
+  "lat": 19.1432444,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Christian Wada",
+  "lon": 72.7890879,
+  "lat": 19.1403402,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dhondewadi",
+  "lon": 72.7989598,
+  "lat": 19.143234,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Santoshi Mata Hill",
+  "lon": 72.9241119,
+  "lat": 19.1479253,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pascal Wadi",
+  "lon": 72.7980352,
+  "lat": 19.143928,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sai Nagar",
+  "lon": 72.9257057,
+  "lat": 19.1490182,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhattipada",
+  "lon": 72.9372099,
+  "lat": 19.1491416,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sarvoday Nagar",
+  "lon": 72.9309976,
+  "lat": 19.1507737,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Motilal Nagar I",
+  "lon": 72.8378546,
+  "lat": 19.148587,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tembhipada",
+  "lon": 72.9273657,
+  "lat": 19.1560835,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tanajiwadi",
+  "lon": 72.9290662,
+  "lat": 19.1592749,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhandup Industrial Area",
+  "lon": 72.9394015,
+  "lat": 19.1543344,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tulshethpada",
+  "lon": 72.9302769,
+  "lat": 19.1599327,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Agaripada",
+  "lon": 72.8829275,
+  "lat": 19.155105,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sonapur",
+  "lon": 72.934172,
+  "lat": 19.1628583,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shastri Nagar",
+  "lon": 72.8359531,
+  "lat": 19.1582101,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shrirampada",
+  "lon": 72.9311,
+  "lat": 19.1582,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Fazalbhoy Wadi",
+  "lon": 72.784141,
+  "lat": 19.1585671,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tatanagar",
+  "lon": 72.9562251,
+  "lat": 19.1624658,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vaithara Nagar",
+  "lon": 72.9488873,
+  "lat": 19.1661238,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "LIC Housing Colony",
+  "lon": 72.9546392,
+  "lat": 19.165823,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Motilal Nagar III",
+  "lon": 72.8395324,
+  "lat": 19.1642497,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Khindipada",
+  "lon": 72.9304173,
+  "lat": 19.165035,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Unnat Nagar",
+  "lon": 72.8425,
+  "lat": 19.1619,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MHADA Colony",
+  "lon": 72.9676413,
+  "lat": 19.1672245,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mahakali Nagar",
+  "lon": 72.9619708,
+  "lat": 19.1658979,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Keshav Pada",
+  "lon": 72.9463808,
+  "lat": 19.1717774,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Udyog Nagar",
+  "lon": 72.846,
+  "lat": 19.17,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Veena Nagar",
+  "lon": 72.9451907,
+  "lat": 19.1827053,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ram Nagar",
+  "lon": 72.832,
+  "lat": 19.1759,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rampada",
+  "lon": 72.939614,
+  "lat": 19.182319,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yogi Hills",
+  "lon": 72.9399737,
+  "lat": 19.1843222,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rai Pada",
+  "lon": 72.8435,
+  "lat": 19.1809,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chanakya Nagar",
+  "lon": 72.8548369,
+  "lat": 19.2046539,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Thakur Village",
+  "lon": 72.8759248,
+  "lat": 19.2097189,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kandivali East",
+  "lon": 72.8626165,
+  "lat": 19.2051958,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Boraspada",
+  "lon": 72.8475671,
+  "lat": 19.2133612,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Poisar",
+  "lon": 72.8468858,
+  "lat": 19.2119251,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Charkop Sector 7",
+  "lon": 72.8300268,
+  "lat": 19.22144,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jai Jawan Nagar",
+  "lon": 72.8611566,
+  "lat": 19.2221864,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Devipada",
+  "lon": 72.8651415,
+  "lat": 19.2252681,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Navapada",
+  "lon": 72.8768029,
+  "lat": 19.227044,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mafco Colony",
+  "lon": 72.8740024,
+  "lat": 19.2300299,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ashtavinayak Nagar",
+  "lon": 72.8393605,
+  "lat": 19.2296994,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ovaripada",
+  "lon": 72.8630086,
+  "lat": 19.2414963,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ashokvan",
+  "lon": 72.8712,
+  "lat": 19.2493,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vaishali Nagar",
+  "lon": 72.8727,
+  "lat": 19.2546,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dharkhadi",
+  "lon": 72.8744785,
+  "lat": 19.2528641,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ketkipada",
+  "lon": 72.8748351,
+  "lat": 19.2560922,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gaondevi",
+  "lon": 72.858848,
+  "lat": 19.2595846,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Malabar Hill",
+  "lon": 72.8033665,
+  "lat": 18.9581616,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Gamdevi",
+  "lon": 72.8122522,
+  "lat": 18.9584855,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Dhobi Ghat",
+  "lon": 72.8252534,
+  "lat": 18.9826851,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Agripada",
+  "lon": 72.8250555,
+  "lat": 18.97504,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mahalakshmi",
+  "lon": 72.8186798,
+  "lat": 18.9892129,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sewri",
+  "lon": 72.8542575,
+  "lat": 19.001418,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sangam Nagar",
+  "lon": 72.8721003,
+  "lat": 19.0242996,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bharatiya Kamala Nagar",
+  "lon": 72.8728751,
+  "lat": 19.0266907,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tulsi Wadi",
+  "lon": 72.8191822,
+  "lat": 18.9779948,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Mariammar Nagar",
+  "lon": 72.8175234,
+  "lat": 18.9927572,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Worli Koliwada",
+  "lon": 72.8173559,
+  "lat": 19.0215609,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sion East",
+  "lon": 72.8653563,
+  "lat": 19.0428153,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kajori Wadi",
+  "lon": 72.7857512,
+  "lat": 19.2406289,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Juipada",
+  "lon": 72.7930382,
+  "lat": 19.2421038,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Om Wadi",
+  "lon": 72.7824124,
+  "lat": 19.216843,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Motempada",
+  "lon": 72.7871502,
+  "lat": 19.2202389,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pali Hill",
+  "lon": 72.8270326,
+  "lat": 19.0649126,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Cumballa Hill",
+  "lon": 72.8068368,
+  "lat": 18.968623,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Cowasji Jehangir Colony",
+  "lon": 72.8167156,
+  "lat": 18.9718255,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kamathipura",
+  "lon": 72.8261833,
+  "lat": 18.9650659,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kalbadevi",
+  "lon": 72.8279382,
+  "lat": 18.9492575,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Mahul",
+  "lon": 72.8972339,
+  "lat": 19.0141778,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Samrat Ashok Nagar",
+  "lon": 72.9134872,
+  "lat": 19.0543142,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mathuradas Colony",
+  "lon": 72.8592947,
+  "lat": 19.0767716,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bandra West",
+  "lon": 72.8302669,
+  "lat": 19.0583358,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Bandra East",
+  "lon": 72.8498111,
+  "lat": 19.0616565,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Khar",
+  "lon": 72.8337068,
+  "lat": 19.0724575,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Santacruz West",
+  "lon": 72.8372899,
+  "lat": 19.0844004,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Anushakti Nagar",
+  "lon": 72.9221562,
+  "lat": 19.0395778,
+  "place_type": "suburb"
+ },
+ {
+  "name": "New Navy Nagar",
+  "lon": 72.8098311,
+  "lat": 18.9097659,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Cheeta Camp",
+  "lon": 72.948554,
+  "lat": 19.0391452,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Aarey Milk Colony",
+  "lon": 72.8707223,
+  "lat": 19.1561292,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Bhakti Park",
+  "lon": 72.8795682,
+  "lat": 19.0278681,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Agarwada Colony",
+  "lon": 72.8631472,
+  "lat": 19.040076,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Social Nagar",
+  "lon": 72.8601127,
+  "lat": 19.043942,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Joglekar Nagar",
+  "lon": 72.8579262,
+  "lat": 19.0407158,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mahim",
+  "lon": 72.8398344,
+  "lat": 19.0423145,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Dadar West",
+  "lon": 72.8382236,
+  "lat": 19.0238887,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Chembur",
+  "lon": 72.8979713,
+  "lat": 19.054818,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Jyotiba Phule Nagar",
+  "lon": 72.9195901,
+  "lat": 19.1325956,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Laxmi Baug",
+  "lon": 72.8587682,
+  "lat": 19.0454948,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sheshwadi",
+  "lon": 72.8493536,
+  "lat": 19.042571,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kamgar Nagar",
+  "lon": 72.8274009,
+  "lat": 19.0102201,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gopal Nagar",
+  "lon": 72.8236294,
+  "lat": 19.0066978,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hanuman Nagar",
+  "lon": 72.8236164,
+  "lat": 19.0080072,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prabhadevi",
+  "lon": 72.8279556,
+  "lat": 19.0148811,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Lower Parel",
+  "lon": 72.8303219,
+  "lat": 19.0029881,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Worli",
+  "lon": 72.8178706,
+  "lat": 19.0117388,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Bandstand",
+  "lon": 72.8218606,
+  "lat": 19.0504556,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Parmanand Wadi",
+  "lon": 72.8469378,
+  "lat": 19.0005743,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sadbhavana Nagar",
+  "lon": 72.8566581,
+  "lat": 19.0079697,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Wadala",
+  "lon": 72.8759337,
+  "lat": 19.0269192,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Wadi Bandar",
+  "lon": 72.8411014,
+  "lat": 18.9566459,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mazgaon",
+  "lon": 72.8406201,
+  "lat": 18.9697337,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Dock Labour Colony",
+  "lon": 72.8454005,
+  "lat": 18.9896188,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sewri Koliwada",
+  "lon": 72.8573567,
+  "lat": 19.000664,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ambewadi",
+  "lon": 72.8412564,
+  "lat": 18.990666,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Darukhana",
+  "lon": 72.8490768,
+  "lat": 18.9770363,
+  "place_type": "suburb"
+ },
+ {
+  "name": "I C Colony",
+  "lon": 72.8489125,
+  "lat": 19.2467725,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Goregaon West",
+  "lon": 72.8411995,
+  "lat": 19.1633281,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Andheri East",
+  "lon": 72.854202,
+  "lat": 19.1158835,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kandivali West",
+  "lon": 72.8399273,
+  "lat": 19.2055321,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Jogeshwari West",
+  "lon": 72.8373817,
+  "lat": 19.136394,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Bhuleshwar",
+  "lon": 72.8274755,
+  "lat": 18.9537706,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Nagpada",
+  "lon": 72.8286009,
+  "lat": 18.9681782,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Byculla East",
+  "lon": 72.8367795,
+  "lat": 18.9736935,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Linking Road Shopping area",
+  "lon": 72.8342325,
+  "lat": 19.0655007,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dana Bandar",
+  "lon": 72.8394907,
+  "lat": 18.9541066,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "S.V. Patel Nagar",
+  "lon": 72.820645,
+  "lat": 19.1392063,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Milat Nagar",
+  "lon": 72.8267729,
+  "lat": 19.1507707,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prakash Nagar",
+  "lon": 72.836697,
+  "lat": 19.1505477,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yamuna Nagar",
+  "lon": 72.827599,
+  "lat": 19.1481254,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Andheri West",
+  "lon": 72.833968,
+  "lat": 19.1172495,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Suresh Nagar",
+  "lon": 72.8269553,
+  "lat": 19.1336719,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhudargarh Colony",
+  "lon": 72.8296589,
+  "lat": 19.1323339,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhagat Singh Nagar",
+  "lon": 72.8334032,
+  "lat": 19.1563461,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Oshiwara",
+  "lon": 72.8342294,
+  "lat": 19.1502437,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Versova",
+  "lon": 72.8187345,
+  "lat": 19.1309837,
+  "place_type": "suburb"
+ },
+ {
+  "name": "P&T Colony",
+  "lon": 72.8618508,
+  "lat": 19.1014909,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dattani Park",
+  "lon": 72.870794,
+  "lat": 19.2133591,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MESB Colony",
+  "lon": 72.8795821,
+  "lat": 19.213938,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mandvi",
+  "lon": 72.8355858,
+  "lat": 18.9576845,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yashodham",
+  "lon": 72.8550274,
+  "lat": 19.1723644,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gokuldham",
+  "lon": 72.8670935,
+  "lat": 19.1738527,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Wadala Village",
+  "lon": 72.8550732,
+  "lat": 19.0158783,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Matunga East",
+  "lon": 72.8520846,
+  "lat": 19.0261579,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Matunga West",
+  "lon": 72.8433917,
+  "lat": 19.0317259,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Koliwada",
+  "lon": 72.8537044,
+  "lat": 19.0465755,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Buddha Colony",
+  "lon": 72.8797604,
+  "lat": 19.0730876,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hallow Pul",
+  "lon": 72.8799569,
+  "lat": 19.0757274,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kurla West",
+  "lon": 72.876583,
+  "lat": 19.0686026,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Deonar",
+  "lon": 72.9051895,
+  "lat": 19.0475502,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Govandi East",
+  "lon": 72.9224217,
+  "lat": 19.0566802,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Jawahar Nagar",
+  "lon": 72.8475308,
+  "lat": 19.1607297,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Charkop",
+  "lon": 72.8258652,
+  "lat": 19.2141193,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Malwani",
+  "lon": 72.8195942,
+  "lat": 19.185596,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kalina",
+  "lon": 72.8612672,
+  "lat": 19.079273,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sant Dnyaneshwar Nagar",
+  "lon": 72.8534765,
+  "lat": 19.0642162,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dadabhai Naoroji Nagar",
+  "lon": 72.8326176,
+  "lat": 19.1273336,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Dindoshi",
+  "lon": 72.8695219,
+  "lat": 19.1740198,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sen Nagar",
+  "lon": 72.8435302,
+  "lat": 19.0828379,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Orlem",
+  "lon": 72.8389662,
+  "lat": 19.1944819,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Byculla West",
+  "lon": 72.8282502,
+  "lat": 18.9750879,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Chinch Bunder",
+  "lon": 72.8416378,
+  "lat": 18.9641312,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Colaba",
+  "lon": 72.8259691,
+  "lat": 18.915091,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Girgaon",
+  "lon": 72.8179082,
+  "lat": 18.9543165,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Masjid Bunder",
+  "lon": 72.8396237,
+  "lat": 18.9519858,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Tardeo",
+  "lon": 72.8203423,
+  "lat": 18.9722351,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Nariman Point",
+  "lon": 72.8235859,
+  "lat": 18.927089,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Borivali East",
+  "lon": 72.8619328,
+  "lat": 19.2267228,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Malad East",
+  "lon": 72.8563181,
+  "lat": 19.1860219,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Malad West",
+  "lon": 72.8412155,
+  "lat": 19.1840129,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Dahisar East",
+  "lon": 72.8640593,
+  "lat": 19.2486925,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Goregaon East",
+  "lon": 72.8552548,
+  "lat": 19.1692623,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Juhu",
+  "lon": 72.8275275,
+  "lat": 19.1070215,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Versova Koliwada",
+  "lon": 72.8051956,
+  "lat": 19.1422869,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vile Parle West",
+  "lon": 72.840301,
+  "lat": 19.103908,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Mankhurd",
+  "lon": 72.9339158,
+  "lat": 19.0520835,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kurla East",
+  "lon": 72.8825604,
+  "lat": 19.0628944,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Vidya Vihar West",
+  "lon": 72.894854,
+  "lat": 19.0812972,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Parel",
+  "lon": 72.842505,
+  "lat": 19.0084268,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Dongri",
+  "lon": 72.836795,
+  "lat": 18.9622265,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Cotton Green",
+  "lon": 72.8436536,
+  "lat": 18.9856662,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Fertilizer Colony",
+  "lon": 72.8960683,
+  "lat": 19.0368069,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Ghatkopar East",
+  "lon": 72.9123246,
+  "lat": 19.0833438,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Ghatkopar West",
+  "lon": 72.9048035,
+  "lat": 19.0897439,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Saki Naka",
+  "lon": 72.8828404,
+  "lat": 19.108206,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Vikhroli East",
+  "lon": 72.9355194,
+  "lat": 19.1172592,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Vikhroli West",
+  "lon": 72.9257184,
+  "lat": 19.114541,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Bandra Reclamation",
+  "lon": 72.8326014,
+  "lat": 19.0512275,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bandra Kurla Complex",
+  "lon": 72.8657245,
+  "lat": 19.067115,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Bhandup West",
+  "lon": 72.9339461,
+  "lat": 19.1462636,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Bhandup East",
+  "lon": 72.9361964,
+  "lat": 19.1378308,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Kanjur West",
+  "lon": 72.9225983,
+  "lat": 19.1289914,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Nahur Gaon",
+  "lon": 72.9478998,
+  "lat": 19.1618994,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Govandi West",
+  "lon": 72.9169786,
+  "lat": 19.0499791,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Ballard Estate",
+  "lon": 72.8391325,
+  "lat": 18.9366512,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhavanishankar",
+  "lon": 72.8356574,
+  "lat": 19.022237,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Madh",
+  "lon": 72.7918857,
+  "lat": 19.1375285,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Mandala",
+  "lon": 72.9377326,
+  "lat": 19.0532557,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mulund Colony",
+  "lon": 72.9383511,
+  "lat": 19.1777778,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Shivaji Park",
+  "lon": 72.8391613,
+  "lat": 19.0287453,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tagore Nagar",
+  "lon": 72.9343142,
+  "lat": 19.1196145,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tilak Nagar",
+  "lon": 72.8978464,
+  "lat": 19.0692377,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bangur Nagar",
+  "lon": 72.8336777,
+  "lat": 19.1688142,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Haji Ali",
+  "lon": 72.8090351,
+  "lat": 18.9776392,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mantralaya",
+  "lon": 72.8254342,
+  "lat": 18.9285952,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MIDC",
+  "lon": 72.8646365,
+  "lat": 19.1205119,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Erangal",
+  "lon": 72.7856274,
+  "lat": 19.1632294,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hiradevi Nagar",
+  "lon": 72.7893644,
+  "lat": 19.1516575,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Marve",
+  "lon": 72.7992026,
+  "lat": 19.1946967,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Chuim Village",
+  "lon": 72.8253058,
+  "lat": 19.0742418,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Khar Danda Koliwada",
+  "lon": 72.8244872,
+  "lat": 19.0771365,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sahar Village",
+  "lon": 72.8669299,
+  "lat": 19.1006803,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Union Park",
+  "lon": 72.8244456,
+  "lat": 19.0718905,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anik Nagar",
+  "lon": 72.8761301,
+  "lat": 19.0464843,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Neelkanth Colony",
+  "lon": 72.9039034,
+  "lat": 19.074743,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Saibaba Nagar",
+  "lon": 72.9105915,
+  "lat": 19.0841614,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mankhurd Village",
+  "lon": 72.9293794,
+  "lat": 19.04668,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chhatrapati Nagar",
+  "lon": 72.9366078,
+  "lat": 19.1320512,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "RCF Colony",
+  "lon": 72.9475181,
+  "lat": 19.1530293,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "BDD Chawl",
+  "lon": 72.8305062,
+  "lat": 18.9923128,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Golibar",
+  "lon": 72.8431601,
+  "lat": 19.0702213,
+  "place_type": "suburb"
+ },
+ {
+  "name": "RPF Colony",
+  "lon": 72.8450702,
+  "lat": 19.0692334,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kurar",
+  "lon": 72.8641984,
+  "lat": 19.1878187,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Motilal Nagar II",
+  "lon": 72.8357802,
+  "lat": 19.1654931,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Renuka Nagar",
+  "lon": 72.8361875,
+  "lat": 19.2107529,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jeevan Nagar",
+  "lon": 72.8330052,
+  "lat": 19.1312855,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lokhandwala Complex",
+  "lon": 72.8246055,
+  "lat": 19.1430985,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Charkop Village",
+  "lon": 72.8182221,
+  "lat": 19.2088514,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Adarsh Nagar",
+  "lon": 72.8302884,
+  "lat": 19.1450637,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Surya Nagar",
+  "lon": 72.9234984,
+  "lat": 19.1190441,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gandhi Nagar",
+  "lon": 72.8472584,
+  "lat": 19.05804,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kala Nagar",
+  "lon": 72.8485093,
+  "lat": 19.0546701,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kharodi",
+  "lon": 72.8140978,
+  "lat": 19.191684,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ashish Complex",
+  "lon": 72.8625905,
+  "lat": 19.2609471,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Avdhut Nagar",
+  "lon": 72.8620869,
+  "lat": 19.2592685,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Malvani Koliwada",
+  "lon": 72.8093427,
+  "lat": 19.1982684,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mallapada",
+  "lon": 72.8722221,
+  "lat": 19.2225206,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Talaopada",
+  "lon": 72.8751693,
+  "lat": 19.2222177,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mohli Village",
+  "lon": 72.8916304,
+  "lat": 19.1032332,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tunga Village",
+  "lon": 72.8924338,
+  "lat": 19.119371,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Appapada",
+  "lon": 72.8729839,
+  "lat": 19.189617,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "New BPT Colony",
+  "lon": 72.8617964,
+  "lat": 19.0156614,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nadkarni Park",
+  "lon": 72.8634317,
+  "lat": 19.0173569,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kanjur Gaon",
+  "lon": 72.9381936,
+  "lat": 19.133697,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Model Town",
+  "lon": 72.8690288,
+  "lat": 19.1332555,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Takshila Colony",
+  "lon": 72.8682445,
+  "lat": 19.1318421,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Aghadi Nagar",
+  "lon": 72.8597332,
+  "lat": 19.1268361,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mahul Koliwada",
+  "lon": 72.8892409,
+  "lat": 19.0146179,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Qureshi Nagar Hutment Colony",
+  "lon": 72.8386133,
+  "lat": 19.0509346,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bori Bunder",
+  "lon": 72.8333427,
+  "lat": 18.9394438,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bora Bazaar",
+  "lon": 72.8355736,
+  "lat": 18.9363735,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Cusrow Baug",
+  "lon": 72.8289577,
+  "lat": 18.9204831,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Navjivan Society",
+  "lon": 72.8443699,
+  "lat": 19.0427072,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Telephone Colony",
+  "lon": 72.84528,
+  "lat": 19.0340242,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "VSNL Colony",
+  "lon": 72.8440251,
+  "lat": 19.0325181,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shantinagar",
+  "lon": 72.827801,
+  "lat": 18.983394,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kamaraj Nagar",
+  "lon": 72.9154451,
+  "lat": 19.0725501,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rizvi Nagar",
+  "lon": 72.8358837,
+  "lat": 19.089481,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pali Village",
+  "lon": 72.8304537,
+  "lat": 19.0635061,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Govind Nagar",
+  "lon": 72.8504209,
+  "lat": 19.2338958,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sundar Nagar",
+  "lon": 72.8631867,
+  "lat": 19.0757324,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kala Ghoda",
+  "lon": 72.8325994,
+  "lat": 18.9284581,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chembur Gaothan",
+  "lon": 72.8968948,
+  "lat": 19.0579376,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sardar Vallabhbhai Patel Nagar",
+  "lon": 72.8709317,
+  "lat": 19.032075,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Seven Bungalows",
+  "lon": 72.8213781,
+  "lat": 19.1297617,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Four Bungalows",
+  "lon": 72.8255543,
+  "lat": 19.1287942,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mount Mary",
+  "lon": 72.8227516,
+  "lat": 19.0488129,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bainga Wadi",
+  "lon": 72.9357219,
+  "lat": 19.0537812,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rahul Nagar No.2",
+  "lon": 72.8788545,
+  "lat": 19.0514916,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "New Mhada",
+  "lon": 72.8241873,
+  "lat": 19.1379576,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Milan Colony",
+  "lon": 72.9244301,
+  "lat": 19.0670061,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dharavi",
+  "lon": 72.8586177,
+  "lat": 19.044463,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sarvodaya Nagar",
+  "lon": 72.9463214,
+  "lat": 19.1635438,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Cooperative Housing Society",
+  "lon": 72.8531682,
+  "lat": 19.0389639,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chimbai Village",
+  "lon": 72.8242201,
+  "lat": 19.0565143,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anand nagar",
+  "lon": 72.9115929,
+  "lat": 19.0993828,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nutan Nagar",
+  "lon": 72.9359451,
+  "lat": 19.1301932,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Swami Narayan Nagar",
+  "lon": 72.9163751,
+  "lat": 19.1163289,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Azad Nagar",
+  "lon": 72.8400381,
+  "lat": 19.1283153,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Farid Nagar",
+  "lon": 72.923434,
+  "lat": 19.1395152,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Fort",
+  "lon": 72.8345146,
+  "lat": 18.9332665,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Shindewadi",
+  "lon": 72.843607,
+  "lat": 19.0116844,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Durganagar",
+  "lon": 72.8722454,
+  "lat": 19.1387416,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Aram Nagar 2",
+  "lon": 72.813382,
+  "lat": 19.1339874,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jeet Nagar",
+  "lon": 72.8109705,
+  "lat": 19.1342726,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mangal Nagar",
+  "lon": 72.8091531,
+  "lat": 19.1360715,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nagesh Patil Wadi",
+  "lon": 72.9089703,
+  "lat": 19.0541142,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Aramnagar Part 1",
+  "lon": 72.8147329,
+  "lat": 19.1319501,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sanjay Nagar I",
+  "lon": 72.926869,
+  "lat": 19.0657535,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sanjay Nagar II",
+  "lon": 72.9274567,
+  "lat": 19.0673942,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sangharsh Nagar",
+  "lon": 72.9014595,
+  "lat": 19.1045213,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Antop Hill",
+  "lon": 72.8685474,
+  "lat": 19.0239461,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Sindhi Society",
+  "lon": 72.8890543,
+  "lat": 19.0508747,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anik Gaon",
+  "lon": 72.8984217,
+  "lat": 19.0287526,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Deonar Village",
+  "lon": 72.9209034,
+  "lat": 19.0498829,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "G Block",
+  "lon": 72.8656239,
+  "lat": 19.0631262,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mulund East",
+  "lon": 72.9610447,
+  "lat": 19.1704719,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Mulund West",
+  "lon": 72.9511956,
+  "lat": 19.1719717,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Godrej Hillside Colony",
+  "lon": 72.9209503,
+  "lat": 19.1082081,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Aagri Pada",
+  "lon": 72.8474008,
+  "lat": 19.0837209,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "D'mello Compound",
+  "lon": 72.8496136,
+  "lat": 19.0845244,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dauri Nagar",
+  "lon": 72.8438324,
+  "lat": 19.0822655,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dhobighat",
+  "lon": 72.8492005,
+  "lat": 19.0837995,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dutta Mandir",
+  "lon": 72.8501447,
+  "lat": 19.0835714,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Indira Nagar",
+  "lon": 72.8531326,
+  "lat": 19.0858476,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lasunwadi",
+  "lon": 72.8542216,
+  "lat": 19.0860707,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Madraswadi",
+  "lon": 72.8554447,
+  "lat": 19.0860301,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Milind Nagar",
+  "lon": 72.8542055,
+  "lat": 19.0848793,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Utkarsha Nagar",
+  "lon": 72.8503592,
+  "lat": 19.0844028,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vagri Wada",
+  "lon": 72.8493346,
+  "lat": 19.0852088,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Yashwant Nagar",
+  "lon": 72.8541304,
+  "lat": 19.0772165,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vikhroli Gaon",
+  "lon": 72.9289024,
+  "lat": 19.1048027,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Godrej Creek Side Colony",
+  "lon": 72.932793,
+  "lat": 19.1052091,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Janakalyan Nagar",
+  "lon": 72.8204124,
+  "lat": 19.1974156,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Powai",
+  "lon": 72.9073476,
+  "lat": 19.1187195,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Mahim Parsi Colony",
+  "lon": 72.8427072,
+  "lat": 19.0425635,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramabai Sahakar Nagar",
+  "lon": 72.909933,
+  "lat": 19.0712777,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Malla",
+  "lon": 72.8253892,
+  "lat": 19.0635611,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vaidya Nagar",
+  "lon": 72.8308306,
+  "lat": 19.0519073,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anandgadh",
+  "lon": 72.9144734,
+  "lat": 19.1071458,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jarimari",
+  "lon": 72.8820992,
+  "lat": 19.0920487,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sriput Nagar",
+  "lon": 72.8756297,
+  "lat": 19.1316825,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nityanand Nagar",
+  "lon": 72.9146793,
+  "lat": 19.0938554,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lal Baug",
+  "lon": 72.8424069,
+  "lat": 18.9935288,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Willingdon",
+  "lon": 72.839313,
+  "lat": 19.0782328,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sutar Pakhadi",
+  "lon": 72.8643595,
+  "lat": 19.0963204,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gabriel Wadi",
+  "lon": 72.7906517,
+  "lat": 19.1460094,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gavan Pada Koliwada",
+  "lon": 72.9632085,
+  "lat": 19.1722019,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Amar Nagar",
+  "lon": 72.9324791,
+  "lat": 19.1682298,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rajaram Wadi",
+  "lon": 72.9317201,
+  "lat": 19.1652706,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pratap Nagar",
+  "lon": 72.9204279,
+  "lat": 19.1393605,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shivajinagar",
+  "lon": 72.8433817,
+  "lat": 19.0607777,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kherwadi",
+  "lon": 72.8448733,
+  "lat": 19.0612177,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Vashi Village",
+  "lon": 72.8882146,
+  "lat": 19.0318761,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maraoli Village",
+  "lon": 72.8917015,
+  "lat": 19.0407251,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kirol VIllage",
+  "lon": 72.8970712,
+  "lat": 19.0816423,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kurla Christian Village",
+  "lon": 72.8840089,
+  "lat": 19.0822659,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kalina Village",
+  "lon": 72.8676796,
+  "lat": 19.0753,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kolivery Village",
+  "lon": 72.8643215,
+  "lat": 19.0787881,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tara Village",
+  "lon": 72.8274411,
+  "lat": 19.0842532,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhoiwada",
+  "lon": 72.846061,
+  "lat": 19.0050981,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Parel Village",
+  "lon": 72.8447176,
+  "lat": 18.9999313,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chakala Village",
+  "lon": 72.8597027,
+  "lat": 19.1084739,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sion Koliwada",
+  "lon": 72.8642303,
+  "lat": 19.0407302,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gufa Tekdi",
+  "lon": 72.8573263,
+  "lat": 19.1392946,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Wadavli Village",
+  "lon": 72.9006466,
+  "lat": 19.045266,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vakola Village",
+  "lon": 72.8563178,
+  "lat": 19.079944,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ghatla Village",
+  "lon": 72.9040237,
+  "lat": 19.0526325,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Khardev Nagar",
+  "lon": 72.9081058,
+  "lat": 19.0559726,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jai Ambe Nagar",
+  "lon": 72.9103053,
+  "lat": 19.064942,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Garib Janta Nagar",
+  "lon": 72.9051501,
+  "lat": 19.0615449,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gaikwad Nagar",
+  "lon": 72.9084599,
+  "lat": 19.0599072,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rahul Nagar",
+  "lon": 72.9055524,
+  "lat": 19.0640142,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Patilwadi",
+  "lon": 72.9214874,
+  "lat": 19.0535667,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Agarwadi Gaon",
+  "lon": 72.9260123,
+  "lat": 19.0483871,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Deonar Colony",
+  "lon": 72.9240918,
+  "lat": 19.0536503,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tata Nagar",
+  "lon": 72.9197627,
+  "lat": 19.0526286,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lallubhai Compound",
+  "lon": 72.9273668,
+  "lat": 19.0536782,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dr Zakir Hussain Nagar",
+  "lon": 72.927568,
+  "lat": 19.056363,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Annabhau Sathe Nagar",
+  "lon": 72.9294777,
+  "lat": 19.0535794,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Limboni Baug",
+  "lon": 72.912215,
+  "lat": 19.0592481,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "New Gautam Nagar",
+  "lon": 72.9154444,
+  "lat": 19.0602622,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "New Limboni Baug",
+  "lon": 72.9109007,
+  "lat": 19.059205,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nirankari Nagar",
+  "lon": 72.9261571,
+  "lat": 19.0674872,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shashtri Nagar",
+  "lon": 72.9283351,
+  "lat": 19.0654186,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shanti Nagar",
+  "lon": 72.9311514,
+  "lat": 19.0641916,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bharat Nagar",
+  "lon": 72.9287294,
+  "lat": 19.0601405,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chikalwadi",
+  "lon": 72.9302663,
+  "lat": 19.0617883,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Padma Nagar",
+  "lon": 72.9310709,
+  "lat": 19.0628784,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Chheda Nagar",
+  "lon": 72.9066681,
+  "lat": 19.0669244,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Govandi Village",
+  "lon": 72.9132128,
+  "lat": 19.0551208,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prabhat Colony",
+  "lon": 72.8435397,
+  "lat": 19.0864635,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bajaj Wadi",
+  "lon": 72.8400797,
+  "lat": 19.0816879,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ram Krishna Nagar",
+  "lon": 72.8390229,
+  "lat": 19.0737385,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hastiraj Plot",
+  "lon": 72.8433734,
+  "lat": 19.1050777,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gavni Pada",
+  "lon": 72.9452866,
+  "lat": 19.1652605,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhandup Village West",
+  "lon": 72.9432535,
+  "lat": 19.1510112,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhandup Village East",
+  "lon": 72.9457211,
+  "lat": 19.1505602,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Babu Jagjivan Ram Nagar",
+  "lon": 72.953285,
+  "lat": 19.1788853,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kondivita Village",
+  "lon": 72.8709733,
+  "lat": 19.116452,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Poonam Nagar",
+  "lon": 72.869128,
+  "lat": 19.1369178,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sher e Punjab Colony",
+  "lon": 72.8627819,
+  "lat": 19.1276887,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Filter Pada",
+  "lon": 72.8947484,
+  "lat": 19.1400092,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sai Bangoda Adivasi Gaothan",
+  "lon": 72.8949416,
+  "lat": 19.1470533,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bhavani Nagar",
+  "lon": 72.8827429,
+  "lat": 19.1222707,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Marol Village",
+  "lon": 72.8776145,
+  "lat": 19.1144347,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shyam Nagar",
+  "lon": 72.8614676,
+  "lat": 19.137156,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mali Nagar",
+  "lon": 72.8764129,
+  "lat": 19.1631171,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nagari Niwara Colony",
+  "lon": 72.8808439,
+  "lat": 19.1732562,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Adivasi Nagar",
+  "lon": 72.8873134,
+  "lat": 19.1645055,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Royal Palms Estate",
+  "lon": 72.8863263,
+  "lat": 19.1538287,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Navjeevan Nagar",
+  "lon": 72.8804683,
+  "lat": 19.1530534,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ketli Pada",
+  "lon": 72.8661454,
+  "lat": 19.144403,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hira Nagar",
+  "lon": 72.9462889,
+  "lat": 19.1618156,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Indira Nagar No.2",
+  "lon": 72.9505706,
+  "lat": 19.1649666,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nane Pada",
+  "lon": 72.9523516,
+  "lat": 19.1645131,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Veer Sambhaji Nagar",
+  "lon": 72.938211,
+  "lat": 19.1714017,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hanuman Pada",
+  "lon": 72.9366839,
+  "lat": 19.1776756,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vakola",
+  "lon": 72.853893,
+  "lat": 19.0813635,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Land's End",
+  "lon": 72.820058,
+  "lat": 19.0452872,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramghad Nagar",
+  "lon": 72.9477167,
+  "lat": 19.1695877,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Saint Pius Colony",
+  "lon": 72.9469871,
+  "lat": 19.1663448,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Neelam Nagar",
+  "lon": 72.9651296,
+  "lat": 19.1745887,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ramabai Ambedkar Nagar",
+  "lon": 72.9201221,
+  "lat": 19.1247542,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Tirandaz Village",
+  "lon": 72.9178737,
+  "lat": 19.124241,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Govardhan Nagar",
+  "lon": 72.9471534,
+  "lat": 19.18266,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Railway Colony",
+  "lon": 72.8371802,
+  "lat": 19.001223,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Breach Candy",
+  "lon": 72.8051492,
+  "lat": 18.9714363,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Cuffe Parade",
+  "lon": 72.8189036,
+  "lat": 18.9157866,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ranwar Village Square",
+  "lon": 72.8275798,
+  "lat": 19.0537259,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lal Mati (Lal Mitti)",
+  "lon": 72.8352795,
+  "lat": 19.0509424,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "New Rahul Nagar",
+  "lon": 72.9326151,
+  "lat": 19.1734198,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Highland Park",
+  "lon": 72.9319507,
+  "lat": 19.1705656,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lok Rachna",
+  "lon": 72.9333347,
+  "lat": 19.1674596,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Hiranandani Gardens",
+  "lon": 72.911464,
+  "lat": 19.1183882,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shiv Shakti Nagar",
+  "lon": 72.8896201,
+  "lat": 19.1230766,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kamani",
+  "lon": 72.8891587,
+  "lat": 19.0884102,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nalanda Nagar",
+  "lon": 72.913995,
+  "lat": 19.074891,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jaishankar Nagar",
+  "lon": 72.9297727,
+  "lat": 19.1604517,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Srirampada",
+  "lon": 72.9313016,
+  "lat": 19.1625141,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Trimurti Nagar",
+  "lon": 72.9308778,
+  "lat": 19.161977,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Khadan",
+  "lon": 72.9300195,
+  "lat": 19.1634312,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Naigaon",
+  "lon": 72.8458145,
+  "lat": 19.0107163,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shell Colony",
+  "lon": 72.8941934,
+  "lat": 19.0656414,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dhangar Wadi",
+  "lon": 72.8381109,
+  "lat": 19.1179422,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gaondevi Dongri",
+  "lon": 72.8415334,
+  "lat": 19.1215053,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Irla Gaon",
+  "lon": 72.8436845,
+  "lat": 19.1080937,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dhunbai Wadi",
+  "lon": 72.842086,
+  "lat": 19.1068417,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kamala Nagar",
+  "lon": 72.8416729,
+  "lat": 19.1029994,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gautam Nagar",
+  "lon": 72.9544008,
+  "lat": 19.1782824,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maharashtra Nagar",
+  "lon": 72.9387147,
+  "lat": 19.0483928,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nirmal Lifestyle",
+  "lon": 72.9359176,
+  "lat": 19.1657241,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nahur",
+  "lon": 72.94644,
+  "lat": 19.1591292,
+  "place_type": "suburb"
+ },
+ {
+  "name": "Rohidas Nagar",
+  "lon": 72.9490739,
+  "lat": 19.1702337,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Suman Nagar",
+  "lon": 72.8837675,
+  "lat": 19.0530165,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Swastik Park",
+  "lon": 72.890296,
+  "lat": 19.0565684,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Siddharth Colony",
+  "lon": 72.8920609,
+  "lat": 19.0578284,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ram Raheem Udyog Nagar",
+  "lon": 72.9364571,
+  "lat": 19.1618251,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kokan Nagar",
+  "lon": 72.92885,
+  "lat": 19.1465466,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mirani Nagar",
+  "lon": 72.9501116,
+  "lat": 19.1714739,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Government Colony",
+  "lon": 72.851758,
+  "lat": 19.0630204,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Budhiya Jadhav Wadi",
+  "lon": 72.8904817,
+  "lat": 19.1212432,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Salpadevipada",
+  "lon": 72.9411246,
+  "lat": 19.1672806,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shankar Tekdi",
+  "lon": 72.9315799,
+  "lat": 19.1720487,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Daulat Nagar",
+  "lon": 72.8602311,
+  "lat": 19.2357034,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rawal Camp",
+  "lon": 72.8675611,
+  "lat": 19.0366737,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nath Pai Nagar",
+  "lon": 72.9066628,
+  "lat": 19.07294,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ganesh Pada",
+  "lon": 72.9349382,
+  "lat": 19.1752173,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bodha Pada",
+  "lon": 72.9359217,
+  "lat": 19.1759374,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Juhu Gaothan",
+  "lon": 72.8265882,
+  "lat": 19.1102327,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "JVPD Scheme",
+  "lon": 72.8304076,
+  "lat": 19.1111705,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mora Gaon",
+  "lon": 72.8211969,
+  "lat": 19.1176837,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Bunder Pakhadi Gaon",
+  "lon": 72.8314644,
+  "lat": 19.2135124,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gopinath Colony",
+  "lon": 72.8583401,
+  "lat": 19.0456514,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Maroshi Pada",
+  "lon": 72.8935683,
+  "lat": 19.1481581,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Navjivan Society, Chembur",
+  "lon": 72.8941022,
+  "lat": 19.0482121,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Najma Nagar",
+  "lon": 72.9303535,
+  "lat": 19.1667033,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Jai Ambika Nagar",
+  "lon": 72.9516858,
+  "lat": 19.1671556,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Indira Nagar No.1",
+  "lon": 72.9510196,
+  "lat": 19.1666955,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Indira Nagar No.3",
+  "lon": 72.9495787,
+  "lat": 19.1646267,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rao Wadi",
+  "lon": 72.8414449,
+  "lat": 19.031244,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Malpa Dongri",
+  "lon": 72.8599912,
+  "lat": 19.1231523,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kismat Nagar",
+  "lon": 72.8751385,
+  "lat": 19.0767662,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Vithal Nagar",
+  "lon": 72.8289863,
+  "lat": 19.1109169,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Apollo Bandar",
+  "lon": 72.8336853,
+  "lat": 18.9228809,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Machimar Nagar",
+  "lon": 72.8248018,
+  "lat": 18.9192628,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Anjeer Wadi",
+  "lon": 72.840777,
+  "lat": 18.9736436,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sitaphalwadi",
+  "lon": 72.8391999,
+  "lat": 18.974506,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Khadak",
+  "lon": 72.8358847,
+  "lat": 18.9549487,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Umerkhadi",
+  "lon": 72.8345489,
+  "lat": 18.9601592,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gavhanpada",
+  "lon": 72.8993404,
+  "lat": 19.0096121,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "MMRDA Colony",
+  "lon": 72.8881395,
+  "lat": 19.0174074,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Wanjawadi",
+  "lon": 72.8414771,
+  "lat": 19.0374391,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Police Colony",
+  "lon": 72.842896,
+  "lat": 19.0470382,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mahim Koliwada",
+  "lon": 72.8371668,
+  "lat": 19.0476974,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Prem Nagar",
+  "lon": 72.8708902,
+  "lat": 19.0591872,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Pant Nagar",
+  "lon": 72.9115042,
+  "lat": 19.0833305,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kapol Wadi",
+  "lon": 72.9064053,
+  "lat": 19.0860326,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kadampada",
+  "lon": 72.9456335,
+  "lat": 19.1786705,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Swapna Nagari",
+  "lon": 72.9413072,
+  "lat": 19.1822836,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mahadevchi Wadi",
+  "lon": 72.8471233,
+  "lat": 19.0028763,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ashok Nagar",
+  "lon": 72.8291232,
+  "lat": 19.106702,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Juhu Market",
+  "lon": 72.8264362,
+  "lat": 19.1090438,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Adivasi Colony",
+  "lon": 72.9298712,
+  "lat": 19.1672137,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Sumer Nagar",
+  "lon": 72.8535965,
+  "lat": 19.2202863,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Kora Kendra",
+  "lon": 72.8499175,
+  "lat": 19.2213009,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Shimpoli",
+  "lon": 72.8476854,
+  "lat": 19.2238836,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Haridas Nagar",
+  "lon": 72.8475643,
+  "lat": 19.2219544,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Rajendra Nagar",
+  "lon": 72.8584566,
+  "lat": 19.2207944,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mahavir Nagar",
+  "lon": 72.8378643,
+  "lat": 19.2149882,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Dahisar West",
+  "lon": 72.852959,
+  "lat": 19.248875,
+  "place_type": "suburb"
+ },
+ {
+  "name": "N. L. Complex",
+  "lon": 72.8666023,
+  "lat": 19.2607622,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Gorai",
+  "lon": 72.8258655,
+  "lat": 19.2283752,
+  "place_type": "quarter"
+ },
+ {
+  "name": "Kandarpada",
+  "lon": 72.8528338,
+  "lat": 19.2530859,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Dattapada",
+  "lon": 72.8582698,
+  "lat": 19.2245281,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Howchet Wadi",
+  "lon": 72.9614302,
+  "lat": 19.1762586,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Narayanpada",
+  "lon": 72.8327731,
+  "lat": 18.9437539,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Behram Pada",
+  "lon": 72.8429745,
+  "lat": 19.0562195,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Qismat Nagar",
+  "lon": 72.9330425,
+  "lat": 19.163867,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Wadi Bunder",
+  "lon": 72.8454387,
+  "lat": 18.9657144,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Ekta Nagar",
+  "lon": 72.843985,
+  "lat": 18.9674951,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Matharpacady",
+  "lon": 72.8421316,
+  "lat": 18.9712263,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Navi Wadi",
+  "lon": 72.8254151,
+  "lat": 18.9498896,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Nanshi Munshi Chawl",
+  "lon": 72.8897513,
+  "lat": 19.1123928,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Lumbini Buddha Vihar",
+  "lon": 72.8986535,
+  "lat": 19.1159705,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Mannu Bhai Chawl",
+  "lon": 72.8988736,
+  "lat": 19.1172532,
+  "place_type": "neighbourhood"
+ },
+ {
+  "name": "Navajeevan Society",
+  "lon": 72.8874288,
+  "lat": 19.1086623,
+  "place_type": "neighbourhood"
+ }
+]

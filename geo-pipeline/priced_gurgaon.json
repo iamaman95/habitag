@@ -1,0 +1,3674 @@
+[
+ {
+  "id": "sector-14",
+  "name": "Sector 14",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11900,
+   "max": 18900
+  },
+  "rent_2bhk": {
+   "min": 20700,
+   "max": 30800
+  },
+  "rent_3bhk": {
+   "min": 33100,
+   "max": 48200
+  },
+  "buy_price_per_sqft": {
+   "min": 6900,
+   "max": 10400
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-17",
+  "name": "Sector 17",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11400,
+   "max": 18200
+  },
+  "rent_2bhk": {
+   "min": 19300,
+   "max": 30100
+  },
+  "rent_3bhk": {
+   "min": 33600,
+   "max": 49400
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 9600
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-47",
+  "name": "Sector 47",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11800,
+   "max": 17000
+  },
+  "rent_2bhk": {
+   "min": 20700,
+   "max": 31400
+  },
+  "rent_3bhk": {
+   "min": 30400,
+   "max": 46300
+  },
+  "buy_price_per_sqft": {
+   "min": 6900,
+   "max": 9900
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-31",
+  "name": "Sector 31",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 15000,
+   "max": 22000
+  },
+  "rent_2bhk": {
+   "min": 25000,
+   "max": 35000
+  },
+  "rent_3bhk": {
+   "min": 40000,
+   "max": 55000
+  },
+  "buy_price_per_sqft": {
+   "min": 8000,
+   "max": 11000
+  },
+  "data_confidence": "medium",
+  "notes": "Established old Gurgaon, good connectivity"
+ },
+ {
+  "id": "sector-51",
+  "name": "Sector 51",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16900,
+   "max": 25400
+  },
+  "rent_2bhk": {
+   "min": 31400,
+   "max": 42300
+  },
+  "rent_3bhk": {
+   "min": 47200,
+   "max": 74600
+  },
+  "buy_price_per_sqft": {
+   "min": 9900,
+   "max": 14700
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-56",
+  "name": "Sector 56",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 20000,
+   "max": 28000
+  },
+  "rent_2bhk": {
+   "min": 35000,
+   "max": 50000
+  },
+  "rent_3bhk": {
+   "min": 55000,
+   "max": 80000
+  },
+  "buy_price_per_sqft": {
+   "min": 11000,
+   "max": 15000
+  },
+  "data_confidence": "medium",
+  "notes": "Upscale, near Golf Course Extension"
+ },
+ {
+  "id": "sector-55",
+  "name": "Sector 55",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 27200,
+   "max": 41600
+  },
+  "rent_2bhk": {
+   "min": 48000,
+   "max": 88800
+  },
+  "rent_3bhk": {
+   "min": 92100,
+   "max": 154100
+  },
+  "buy_price_per_sqft": {
+   "min": 17200,
+   "max": 29400
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Road corridor"
+ },
+ {
+  "id": "sector-29",
+  "name": "Sector 29",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16900,
+   "max": 26300
+  },
+  "rent_2bhk": {
+   "min": 31100,
+   "max": 47200
+  },
+  "rent_3bhk": {
+   "min": 49600,
+   "max": 74600
+  },
+  "buy_price_per_sqft": {
+   "min": 10000,
+   "max": 15500
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-30",
+  "name": "Sector 30",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17300,
+   "max": 25200
+  },
+  "rent_2bhk": {
+   "min": 30100,
+   "max": 43400
+  },
+  "rent_3bhk": {
+   "min": 49200,
+   "max": 73800
+  },
+  "buy_price_per_sqft": {
+   "min": 10000,
+   "max": 14100
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-57",
+  "name": "Sector 57",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 14000,
+   "max": 20000
+  },
+  "rent_2bhk": {
+   "min": 24000,
+   "max": 34000
+  },
+  "rent_3bhk": {
+   "min": 38000,
+   "max": 52000
+  },
+  "buy_price_per_sqft": {
+   "min": 7500,
+   "max": 10000
+  },
+  "data_confidence": "medium",
+  "notes": "Good value near Golf Course Extension"
+ },
+ {
+  "id": "sector-40",
+  "name": "Sector 40",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16700,
+   "max": 25700
+  },
+  "rent_2bhk": {
+   "min": 30200,
+   "max": 47700
+  },
+  "rent_3bhk": {
+   "min": 50200,
+   "max": 76100
+  },
+  "buy_price_per_sqft": {
+   "min": 10400,
+   "max": 14800
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-26a",
+  "name": "Sector 26A",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 27400,
+   "max": 40900
+  },
+  "rent_2bhk": {
+   "min": 48400,
+   "max": 86800
+  },
+  "rent_3bhk": {
+   "min": 95100,
+   "max": 151800
+  },
+  "buy_price_per_sqft": {
+   "min": 16200,
+   "max": 28300
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Road corridor"
+ },
+ {
+  "id": "sector-26",
+  "name": "Sector 26",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 26100,
+   "max": 40300
+  },
+  "rent_2bhk": {
+   "min": 51400,
+   "max": 80200
+  },
+  "rent_3bhk": {
+   "min": 87200,
+   "max": 169100
+  },
+  "buy_price_per_sqft": {
+   "min": 17600,
+   "max": 29300
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Road corridor"
+ },
+ {
+  "id": "sector-80",
+  "name": "Sector 80",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 9000,
+   "max": 12300
+  },
+  "rent_2bhk": {
+   "min": 13900,
+   "max": 21700
+  },
+  "rent_3bhk": {
+   "min": 20800,
+   "max": 31900
+  },
+  "buy_price_per_sqft": {
+   "min": 4800,
+   "max": 7500
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-78",
+  "name": "Sector 78",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8000,
+   "max": 13700
+  },
+  "rent_2bhk": {
+   "min": 14300,
+   "max": 21600
+  },
+  "rent_3bhk": {
+   "min": 23000,
+   "max": 33500
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 6800
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-45",
+  "name": "Sector 45",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17700,
+   "max": 24300
+  },
+  "rent_2bhk": {
+   "min": 28900,
+   "max": 47200
+  },
+  "rent_3bhk": {
+   "min": 48700,
+   "max": 76000
+  },
+  "buy_price_per_sqft": {
+   "min": 10300,
+   "max": 14300
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "dlf-phase-1",
+  "name": "DLF Phase 1",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 30000,
+   "max": 45000
+  },
+  "rent_2bhk": {
+   "min": 55000,
+   "max": 90000
+  },
+  "rent_3bhk": {
+   "min": 100000,
+   "max": 180000
+  },
+  "buy_price_per_sqft": {
+   "min": 18000,
+   "max": 28000
+  },
+  "data_confidence": "high",
+  "notes": "Ultra-premium luxury enclave"
+ },
+ {
+  "id": "sector-28",
+  "name": "Sector 28",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 27100,
+   "max": 37700
+  },
+  "rent_2bhk": {
+   "min": 52600,
+   "max": 80200
+  },
+  "rent_3bhk": {
+   "min": 89100,
+   "max": 164400
+  },
+  "buy_price_per_sqft": {
+   "min": 16700,
+   "max": 30600
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Road corridor"
+ },
+ {
+  "id": "sector-27",
+  "name": "Sector 27",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 26900,
+   "max": 38100
+  },
+  "rent_2bhk": {
+   "min": 49000,
+   "max": 85200
+  },
+  "rent_3bhk": {
+   "min": 95000,
+   "max": 154300
+  },
+  "buy_price_per_sqft": {
+   "min": 17500,
+   "max": 31600
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Road corridor"
+ },
+ {
+  "id": "sector-25",
+  "name": "Sector 25",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17700,
+   "max": 26200
+  },
+  "rent_2bhk": {
+   "min": 31500,
+   "max": 43000
+  },
+  "rent_3bhk": {
+   "min": 47700,
+   "max": 75400
+  },
+  "buy_price_per_sqft": {
+   "min": 10800,
+   "max": 15200
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-43",
+  "name": "Sector 43",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 27400,
+   "max": 38800
+  },
+  "rent_2bhk": {
+   "min": 49700,
+   "max": 80800
+  },
+  "rent_3bhk": {
+   "min": 87500,
+   "max": 158900
+  },
+  "buy_price_per_sqft": {
+   "min": 17700,
+   "max": 28300
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Road corridor"
+ },
+ {
+  "id": "sector-24",
+  "name": "Sector 24",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16800,
+   "max": 24100
+  },
+  "rent_2bhk": {
+   "min": 30600,
+   "max": 44700
+  },
+  "rent_3bhk": {
+   "min": 47900,
+   "max": 73400
+  },
+  "buy_price_per_sqft": {
+   "min": 10400,
+   "max": 15500
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-25a",
+  "name": "Sector 25A",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17600,
+   "max": 25700
+  },
+  "rent_2bhk": {
+   "min": 30900,
+   "max": 43200
+  },
+  "rent_3bhk": {
+   "min": 49900,
+   "max": 72100
+  },
+  "buy_price_per_sqft": {
+   "min": 11100,
+   "max": 15800
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-42",
+  "name": "Sector 42",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 26200,
+   "max": 39200
+  },
+  "rent_2bhk": {
+   "min": 52100,
+   "max": 86000
+  },
+  "rent_3bhk": {
+   "min": 92000,
+   "max": 164600
+  },
+  "buy_price_per_sqft": {
+   "min": 17200,
+   "max": 31000
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Road corridor"
+ },
+ {
+  "id": "sector-53",
+  "name": "Sector 53",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 25200,
+   "max": 41800
+  },
+  "rent_2bhk": {
+   "min": 47600,
+   "max": 89200
+  },
+  "rent_3bhk": {
+   "min": 85700,
+   "max": 166000
+  },
+  "buy_price_per_sqft": {
+   "min": 17900,
+   "max": 29500
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Road corridor"
+ },
+ {
+  "id": "sector-54",
+  "name": "Sector 54",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 24600,
+   "max": 40900
+  },
+  "rent_2bhk": {
+   "min": 50600,
+   "max": 86700
+  },
+  "rent_3bhk": {
+   "min": 95000,
+   "max": 155700
+  },
+  "buy_price_per_sqft": {
+   "min": 16600,
+   "max": 31500
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Road corridor"
+ },
+ {
+  "id": "sector-52a",
+  "name": "Sector 52A",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 24700,
+   "max": 38600
+  },
+  "rent_2bhk": {
+   "min": 51500,
+   "max": 88900
+  },
+  "rent_3bhk": {
+   "min": 87900,
+   "max": 150700
+  },
+  "buy_price_per_sqft": {
+   "min": 17000,
+   "max": 31700
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Road corridor"
+ },
+ {
+  "id": "dlf-5",
+  "name": "DLF 5",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 26300,
+   "max": 38500
+  },
+  "rent_2bhk": {
+   "min": 51600,
+   "max": 89000
+  },
+  "rent_3bhk": {
+   "min": 85000,
+   "max": 160500
+  },
+  "buy_price_per_sqft": {
+   "min": 16800,
+   "max": 28400
+  },
+  "data_confidence": "low",
+  "notes": "DLF luxury phase, Golf Course Road adjacent"
+ },
+ {
+  "id": "sector-115",
+  "name": "Sector 115",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8800,
+   "max": 12600
+  },
+  "rent_2bhk": {
+   "min": 13200,
+   "max": 20600
+  },
+  "rent_3bhk": {
+   "min": 21800,
+   "max": 34400
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 7600
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-114",
+  "name": "Sector 114",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8500,
+   "max": 13700
+  },
+  "rent_2bhk": {
+   "min": 14400,
+   "max": 21600
+  },
+  "rent_3bhk": {
+   "min": 21300,
+   "max": 33700
+  },
+  "buy_price_per_sqft": {
+   "min": 4800,
+   "max": 7500
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-112",
+  "name": "Sector 112",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8100,
+   "max": 12500
+  },
+  "rent_2bhk": {
+   "min": 14500,
+   "max": 21600
+  },
+  "rent_3bhk": {
+   "min": 22500,
+   "max": 31400
+  },
+  "buy_price_per_sqft": {
+   "min": 4800,
+   "max": 7000
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-113",
+  "name": "Sector 113",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8700,
+   "max": 13400
+  },
+  "rent_2bhk": {
+   "min": 14800,
+   "max": 22100
+  },
+  "rent_3bhk": {
+   "min": 21800,
+   "max": 33800
+  },
+  "buy_price_per_sqft": {
+   "min": 4500,
+   "max": 7500
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-111",
+  "name": "Sector 111",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8000,
+   "max": 13400
+  },
+  "rent_2bhk": {
+   "min": 14500,
+   "max": 19800
+  },
+  "rent_3bhk": {
+   "min": 21500,
+   "max": 33300
+  },
+  "buy_price_per_sqft": {
+   "min": 4700,
+   "max": 6900
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-100",
+  "name": "Sector 100",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8900,
+   "max": 12400
+  },
+  "rent_2bhk": {
+   "min": 14800,
+   "max": 19900
+  },
+  "rent_3bhk": {
+   "min": 21600,
+   "max": 32500
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 6900
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-101",
+  "name": "Sector 101",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8200,
+   "max": 12900
+  },
+  "rent_2bhk": {
+   "min": 13200,
+   "max": 22000
+  },
+  "rent_3bhk": {
+   "min": 22100,
+   "max": 33400
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 7400
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-102",
+  "name": "Sector 102",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8000,
+   "max": 12500
+  },
+  "rent_2bhk": {
+   "min": 14500,
+   "max": 21700
+  },
+  "rent_3bhk": {
+   "min": 22200,
+   "max": 34700
+  },
+  "buy_price_per_sqft": {
+   "min": 4500,
+   "max": 6800
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-102a",
+  "name": "Sector 102A",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8800,
+   "max": 13700
+  },
+  "rent_2bhk": {
+   "min": 13600,
+   "max": 21800
+  },
+  "rent_3bhk": {
+   "min": 21400,
+   "max": 32100
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 7300
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-103",
+  "name": "Sector 103",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8300,
+   "max": 13200
+  },
+  "rent_2bhk": {
+   "min": 14500,
+   "max": 21700
+  },
+  "rent_3bhk": {
+   "min": 22900,
+   "max": 31100
+  },
+  "buy_price_per_sqft": {
+   "min": 4800,
+   "max": 7200
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-104",
+  "name": "Sector 104",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8200,
+   "max": 13400
+  },
+  "rent_2bhk": {
+   "min": 14700,
+   "max": 19800
+  },
+  "rent_3bhk": {
+   "min": 23000,
+   "max": 35000
+  },
+  "buy_price_per_sqft": {
+   "min": 4500,
+   "max": 7200
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-105",
+  "name": "Sector 105",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8800,
+   "max": 12300
+  },
+  "rent_2bhk": {
+   "min": 14700,
+   "max": 19800
+  },
+  "rent_3bhk": {
+   "min": 22200,
+   "max": 32800
+  },
+  "buy_price_per_sqft": {
+   "min": 4800,
+   "max": 7500
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-106",
+  "name": "Sector 106",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8700,
+   "max": 13200
+  },
+  "rent_2bhk": {
+   "min": 13300,
+   "max": 20100
+  },
+  "rent_3bhk": {
+   "min": 23200,
+   "max": 32600
+  },
+  "buy_price_per_sqft": {
+   "min": 4800,
+   "max": 7300
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-107",
+  "name": "Sector 107",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8000,
+   "max": 13200
+  },
+  "rent_2bhk": {
+   "min": 14100,
+   "max": 22100
+  },
+  "rent_3bhk": {
+   "min": 21400,
+   "max": 33600
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 7100
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-108",
+  "name": "Sector 108",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8500,
+   "max": 12000
+  },
+  "rent_2bhk": {
+   "min": 14000,
+   "max": 20000
+  },
+  "rent_3bhk": {
+   "min": 22000,
+   "max": 32000
+  },
+  "buy_price_per_sqft": {
+   "min": 4800,
+   "max": 6500
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway high-growth corridor"
+ },
+ {
+  "id": "sector-109",
+  "name": "Sector 109",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8600,
+   "max": 13200
+  },
+  "rent_2bhk": {
+   "min": 14300,
+   "max": 21100
+  },
+  "rent_3bhk": {
+   "min": 21800,
+   "max": 34700
+  },
+  "buy_price_per_sqft": {
+   "min": 4500,
+   "max": 7200
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-110",
+  "name": "Sector 110",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8600,
+   "max": 13600
+  },
+  "rent_2bhk": {
+   "min": 14700,
+   "max": 21600
+  },
+  "rent_3bhk": {
+   "min": 20900,
+   "max": 32500
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 6900
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-110a",
+  "name": "Sector 110A",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8400,
+   "max": 12500
+  },
+  "rent_2bhk": {
+   "min": 13400,
+   "max": 21200
+  },
+  "rent_3bhk": {
+   "min": 22600,
+   "max": 31800
+  },
+  "buy_price_per_sqft": {
+   "min": 4500,
+   "max": 6800
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-99",
+  "name": "Sector 99",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8000,
+   "max": 13200
+  },
+  "rent_2bhk": {
+   "min": 14700,
+   "max": 20400
+  },
+  "rent_3bhk": {
+   "min": 23000,
+   "max": 32800
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 7300
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-99a",
+  "name": "Sector 99A",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8300,
+   "max": 12500
+  },
+  "rent_2bhk": {
+   "min": 13500,
+   "max": 20600
+  },
+  "rent_3bhk": {
+   "min": 22800,
+   "max": 34900
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 7000
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway, emerging corridor"
+ },
+ {
+  "id": "sector-1",
+  "name": "Sector 1",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11500,
+   "max": 18300
+  },
+  "rent_2bhk": {
+   "min": 20300,
+   "max": 29400
+  },
+  "rent_3bhk": {
+   "min": 33000,
+   "max": 47000
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 9900
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-10",
+  "name": "Sector 10",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12300,
+   "max": 18400
+  },
+  "rent_2bhk": {
+   "min": 20900,
+   "max": 28800
+  },
+  "rent_3bhk": {
+   "min": 31300,
+   "max": 50000
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 9400
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-10a",
+  "name": "Sector 10A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11600,
+   "max": 18200
+  },
+  "rent_2bhk": {
+   "min": 19700,
+   "max": 31500
+  },
+  "rent_3bhk": {
+   "min": 32900,
+   "max": 48400
+  },
+  "buy_price_per_sqft": {
+   "min": 6400,
+   "max": 9600
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-11",
+  "name": "Sector 11",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12200,
+   "max": 18300
+  },
+  "rent_2bhk": {
+   "min": 20000,
+   "max": 31600
+  },
+  "rent_3bhk": {
+   "min": 31000,
+   "max": 49400
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 10300
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-11a",
+  "name": "Sector 11A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12100,
+   "max": 17200
+  },
+  "rent_2bhk": {
+   "min": 19500,
+   "max": 30300
+  },
+  "rent_3bhk": {
+   "min": 30400,
+   "max": 50600
+  },
+  "buy_price_per_sqft": {
+   "min": 6600,
+   "max": 10000
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-12",
+  "name": "Sector 12",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12400,
+   "max": 18300
+  },
+  "rent_2bhk": {
+   "min": 19200,
+   "max": 29300
+  },
+  "rent_3bhk": {
+   "min": 31700,
+   "max": 49800
+  },
+  "buy_price_per_sqft": {
+   "min": 6400,
+   "max": 10100
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-12a",
+  "name": "Sector 12A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11600,
+   "max": 18800
+  },
+  "rent_2bhk": {
+   "min": 20500,
+   "max": 29900
+  },
+  "rent_3bhk": {
+   "min": 31100,
+   "max": 47900
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 9700
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-15-ii",
+  "name": "Sector 15-II",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11800,
+   "max": 17200
+  },
+  "rent_2bhk": {
+   "min": 19500,
+   "max": 30900
+  },
+  "rent_3bhk": {
+   "min": 31600,
+   "max": 47200
+  },
+  "buy_price_per_sqft": {
+   "min": 6800,
+   "max": 10000
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-15-i",
+  "name": "Sector 15-I",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12500,
+   "max": 17800
+  },
+  "rent_2bhk": {
+   "min": 19100,
+   "max": 29300
+  },
+  "rent_3bhk": {
+   "min": 33400,
+   "max": 45600
+  },
+  "buy_price_per_sqft": {
+   "min": 6800,
+   "max": 9800
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-16",
+  "name": "Sector 16",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11600,
+   "max": 18900
+  },
+  "rent_2bhk": {
+   "min": 18900,
+   "max": 31700
+  },
+  "rent_3bhk": {
+   "min": 32500,
+   "max": 49500
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 10200
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-18",
+  "name": "Sector 18",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12500,
+   "max": 18800
+  },
+  "rent_2bhk": {
+   "min": 20800,
+   "max": 29000
+  },
+  "rent_3bhk": {
+   "min": 32000,
+   "max": 47500
+  },
+  "buy_price_per_sqft": {
+   "min": 6900,
+   "max": 9600
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-19",
+  "name": "Sector 19",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12400,
+   "max": 18100
+  },
+  "rent_2bhk": {
+   "min": 19600,
+   "max": 29600
+  },
+  "rent_3bhk": {
+   "min": 30800,
+   "max": 48600
+  },
+  "buy_price_per_sqft": {
+   "min": 7100,
+   "max": 10000
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-2",
+  "name": "Sector 2",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11500,
+   "max": 17600
+  },
+  "rent_2bhk": {
+   "min": 19100,
+   "max": 30800
+  },
+  "rent_3bhk": {
+   "min": 33000,
+   "max": 48500
+  },
+  "buy_price_per_sqft": {
+   "min": 6900,
+   "max": 9600
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-20",
+  "name": "Sector 20",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12500,
+   "max": 18600
+  },
+  "rent_2bhk": {
+   "min": 19600,
+   "max": 31600
+  },
+  "rent_3bhk": {
+   "min": 33000,
+   "max": 46200
+  },
+  "buy_price_per_sqft": {
+   "min": 7200,
+   "max": 9400
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-21",
+  "name": "Sector 21",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12500,
+   "max": 18600
+  },
+  "rent_2bhk": {
+   "min": 19400,
+   "max": 30200
+  },
+  "rent_3bhk": {
+   "min": 30300,
+   "max": 46300
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 9800
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-22",
+  "name": "Sector 22",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11500,
+   "max": 18200
+  },
+  "rent_2bhk": {
+   "min": 20200,
+   "max": 30400
+  },
+  "rent_3bhk": {
+   "min": 32200,
+   "max": 46600
+  },
+  "buy_price_per_sqft": {
+   "min": 6900,
+   "max": 10200
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-23",
+  "name": "Sector 23",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11900,
+   "max": 18200
+  },
+  "rent_2bhk": {
+   "min": 20100,
+   "max": 30300
+  },
+  "rent_3bhk": {
+   "min": 31900,
+   "max": 47900
+  },
+  "buy_price_per_sqft": {
+   "min": 6600,
+   "max": 9700
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-23a",
+  "name": "Sector 23A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12700,
+   "max": 18500
+  },
+  "rent_2bhk": {
+   "min": 20600,
+   "max": 29800
+  },
+  "rent_3bhk": {
+   "min": 32100,
+   "max": 48400
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 10100
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-3",
+  "name": "Sector 3",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12400,
+   "max": 18100
+  },
+  "rent_2bhk": {
+   "min": 20000,
+   "max": 30800
+  },
+  "rent_3bhk": {
+   "min": 33900,
+   "max": 49600
+  },
+  "buy_price_per_sqft": {
+   "min": 6900,
+   "max": 9900
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-3a",
+  "name": "Sector 3A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12700,
+   "max": 17400
+  },
+  "rent_2bhk": {
+   "min": 21000,
+   "max": 29800
+  },
+  "rent_3bhk": {
+   "min": 33900,
+   "max": 46000
+  },
+  "buy_price_per_sqft": {
+   "min": 6400,
+   "max": 10100
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-4",
+  "name": "Sector 4",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12000,
+   "max": 19000
+  },
+  "rent_2bhk": {
+   "min": 18900,
+   "max": 30000
+  },
+  "rent_3bhk": {
+   "min": 31200,
+   "max": 45400
+  },
+  "buy_price_per_sqft": {
+   "min": 6600,
+   "max": 9800
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-5",
+  "name": "Sector 5",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12600,
+   "max": 17300
+  },
+  "rent_2bhk": {
+   "min": 19500,
+   "max": 30400
+  },
+  "rent_3bhk": {
+   "min": 32300,
+   "max": 49700
+  },
+  "buy_price_per_sqft": {
+   "min": 7100,
+   "max": 9900
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-6",
+  "name": "Sector 6",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12100,
+   "max": 18300
+  },
+  "rent_2bhk": {
+   "min": 19000,
+   "max": 31600
+  },
+  "rent_3bhk": {
+   "min": 31600,
+   "max": 50700
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 9500
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-8",
+  "name": "Sector 8",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11900,
+   "max": 18700
+  },
+  "rent_2bhk": {
+   "min": 20300,
+   "max": 29900
+  },
+  "rent_3bhk": {
+   "min": 31200,
+   "max": 46500
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 9300
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-9",
+  "name": "Sector 9",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11500,
+   "max": 18100
+  },
+  "rent_2bhk": {
+   "min": 20000,
+   "max": 29800
+  },
+  "rent_3bhk": {
+   "min": 32000,
+   "max": 47600
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 9800
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-9a",
+  "name": "Sector 9A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12000,
+   "max": 17100
+  },
+  "rent_2bhk": {
+   "min": 21000,
+   "max": 29300
+  },
+  "rent_3bhk": {
+   "min": 33500,
+   "max": 50800
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 9800
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-33",
+  "name": "Sector 33",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11400,
+   "max": 18200
+  },
+  "rent_2bhk": {
+   "min": 20800,
+   "max": 30900
+  },
+  "rent_3bhk": {
+   "min": 33300,
+   "max": 48700
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 9500
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-82a",
+  "name": "Sector 82A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11600,
+   "max": 18000
+  },
+  "rent_2bhk": {
+   "min": 21200,
+   "max": 29100
+  },
+  "rent_3bhk": {
+   "min": 33000,
+   "max": 45200
+  },
+  "buy_price_per_sqft": {
+   "min": 6600,
+   "max": 9300
+  },
+  "data_confidence": "low",
+  "notes": "Established Gurgaon sector"
+ },
+ {
+  "id": "sector-84",
+  "name": "Sector 84",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8400,
+   "max": 13200
+  },
+  "rent_2bhk": {
+   "min": 13300,
+   "max": 20200
+  },
+  "rent_3bhk": {
+   "min": 23200,
+   "max": 33600
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 6900
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-81",
+  "name": "Sector 81",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8800,
+   "max": 13000
+  },
+  "rent_2bhk": {
+   "min": 14100,
+   "max": 21500
+  },
+  "rent_3bhk": {
+   "min": 21800,
+   "max": 33200
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 7300
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-94",
+  "name": "Sector 94",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8200,
+   "max": 13000
+  },
+  "rent_2bhk": {
+   "min": 13800,
+   "max": 21900
+  },
+  "rent_3bhk": {
+   "min": 21400,
+   "max": 33000
+  },
+  "buy_price_per_sqft": {
+   "min": 5000,
+   "max": 7000
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-87",
+  "name": "Sector 87",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8100,
+   "max": 13300
+  },
+  "rent_2bhk": {
+   "min": 13400,
+   "max": 20700
+  },
+  "rent_3bhk": {
+   "min": 21000,
+   "max": 33700
+  },
+  "buy_price_per_sqft": {
+   "min": 4800,
+   "max": 7300
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-85",
+  "name": "Sector 85",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8700,
+   "max": 13100
+  },
+  "rent_2bhk": {
+   "min": 14700,
+   "max": 21600
+  },
+  "rent_3bhk": {
+   "min": 22000,
+   "max": 34100
+  },
+  "buy_price_per_sqft": {
+   "min": 4700,
+   "max": 6900
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-90",
+  "name": "Sector 90",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8600,
+   "max": 13000
+  },
+  "rent_2bhk": {
+   "min": 14500,
+   "max": 20100
+  },
+  "rent_3bhk": {
+   "min": 22600,
+   "max": 32100
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 7400
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-89",
+  "name": "Sector 89",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8300,
+   "max": 12600
+  },
+  "rent_2bhk": {
+   "min": 14200,
+   "max": 21200
+  },
+  "rent_3bhk": {
+   "min": 21500,
+   "max": 33600
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 7400
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-95",
+  "name": "Sector 95",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 9500,
+   "max": 13500
+  },
+  "rent_2bhk": {
+   "min": 16000,
+   "max": 23000
+  },
+  "rent_3bhk": {
+   "min": 25000,
+   "max": 36000
+  },
+  "buy_price_per_sqft": {
+   "min": 5200,
+   "max": 7000
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway developing sector"
+ },
+ {
+  "id": "sector-86",
+  "name": "Sector 86",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8200,
+   "max": 13000
+  },
+  "rent_2bhk": {
+   "min": 13900,
+   "max": 21400
+  },
+  "rent_3bhk": {
+   "min": 20800,
+   "max": 31300
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 7600
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-91",
+  "name": "Sector 91",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8100,
+   "max": 12500
+  },
+  "rent_2bhk": {
+   "min": 13900,
+   "max": 21800
+  },
+  "rent_3bhk": {
+   "min": 22200,
+   "max": 32300
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 7500
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-88",
+  "name": "Sector 88",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8900,
+   "max": 13400
+  },
+  "rent_2bhk": {
+   "min": 14000,
+   "max": 20800
+  },
+  "rent_3bhk": {
+   "min": 22200,
+   "max": 32800
+  },
+  "buy_price_per_sqft": {
+   "min": 4400,
+   "max": 7500
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-81a",
+  "name": "Sector 81A",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8400,
+   "max": 13200
+  },
+  "rent_2bhk": {
+   "min": 14200,
+   "max": 21100
+  },
+  "rent_3bhk": {
+   "min": 23200,
+   "max": 31400
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 7100
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-83",
+  "name": "Sector 83",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8900,
+   "max": 13300
+  },
+  "rent_2bhk": {
+   "min": 14100,
+   "max": 21400
+  },
+  "rent_3bhk": {
+   "min": 23200,
+   "max": 34400
+  },
+  "buy_price_per_sqft": {
+   "min": 4500,
+   "max": 7500
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-82",
+  "name": "Sector 82",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 9000,
+   "max": 13000
+  },
+  "rent_2bhk": {
+   "min": 15000,
+   "max": 22000
+  },
+  "rent_3bhk": {
+   "min": 24000,
+   "max": 34000
+  },
+  "buy_price_per_sqft": {
+   "min": 5000,
+   "max": 6800
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon growth corridor"
+ },
+ {
+  "id": "sector-92",
+  "name": "Sector 92",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8700,
+   "max": 12900
+  },
+  "rent_2bhk": {
+   "min": 14600,
+   "max": 21500
+  },
+  "rent_3bhk": {
+   "min": 21800,
+   "max": 31600
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 7500
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-77",
+  "name": "Sector 77",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8100,
+   "max": 13400
+  },
+  "rent_2bhk": {
+   "min": 13800,
+   "max": 20700
+  },
+  "rent_3bhk": {
+   "min": 21200,
+   "max": 33300
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 7200
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-75a",
+  "name": "Sector 75A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12500,
+   "max": 18800
+  },
+  "rent_2bhk": {
+   "min": 20100,
+   "max": 29300
+  },
+  "rent_3bhk": {
+   "min": 33100,
+   "max": 48300
+  },
+  "buy_price_per_sqft": {
+   "min": 6600,
+   "max": 10400
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-71",
+  "name": "Sector 71",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12700,
+   "max": 17300
+  },
+  "rent_2bhk": {
+   "min": 20900,
+   "max": 29900
+  },
+  "rent_3bhk": {
+   "min": 31700,
+   "max": 48700
+  },
+  "buy_price_per_sqft": {
+   "min": 7100,
+   "max": 9500
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-76",
+  "name": "Sector 76",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8800,
+   "max": 13000
+  },
+  "rent_2bhk": {
+   "min": 13900,
+   "max": 21500
+  },
+  "rent_3bhk": {
+   "min": 20800,
+   "max": 34300
+  },
+  "buy_price_per_sqft": {
+   "min": 4800,
+   "max": 7600
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-70",
+  "name": "Sector 70",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12400,
+   "max": 18900
+  },
+  "rent_2bhk": {
+   "min": 20100,
+   "max": 29600
+  },
+  "rent_3bhk": {
+   "min": 32200,
+   "max": 46100
+  },
+  "buy_price_per_sqft": {
+   "min": 7100,
+   "max": 9300
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-74a",
+  "name": "Sector 74A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12300,
+   "max": 19000
+  },
+  "rent_2bhk": {
+   "min": 18800,
+   "max": 30600
+  },
+  "rent_3bhk": {
+   "min": 33900,
+   "max": 47600
+  },
+  "buy_price_per_sqft": {
+   "min": 6400,
+   "max": 9900
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-73",
+  "name": "Sector 73",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12400,
+   "max": 19000
+  },
+  "rent_2bhk": {
+   "min": 19100,
+   "max": 30600
+  },
+  "rent_3bhk": {
+   "min": 33700,
+   "max": 45600
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 9500
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-74",
+  "name": "Sector 74",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11700,
+   "max": 18300
+  },
+  "rent_2bhk": {
+   "min": 19800,
+   "max": 30700
+  },
+  "rent_3bhk": {
+   "min": 31100,
+   "max": 48200
+  },
+  "buy_price_per_sqft": {
+   "min": 7100,
+   "max": 9700
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-70a",
+  "name": "Sector 70A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11300,
+   "max": 18000
+  },
+  "rent_2bhk": {
+   "min": 19000,
+   "max": 29300
+  },
+  "rent_3bhk": {
+   "min": 31600,
+   "max": 48900
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 10300
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-35",
+  "name": "Sector 35",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12600,
+   "max": 17200
+  },
+  "rent_2bhk": {
+   "min": 20100,
+   "max": 28900
+  },
+  "rent_3bhk": {
+   "min": 31300,
+   "max": 50400
+  },
+  "buy_price_per_sqft": {
+   "min": 6800,
+   "max": 9300
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-36",
+  "name": "Sector 36",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11300,
+   "max": 17200
+  },
+  "rent_2bhk": {
+   "min": 20000,
+   "max": 31600
+  },
+  "rent_3bhk": {
+   "min": 32500,
+   "max": 49500
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 9600
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-75",
+  "name": "Sector 75",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11500,
+   "max": 18200
+  },
+  "rent_2bhk": {
+   "min": 20500,
+   "max": 30500
+  },
+  "rent_3bhk": {
+   "min": 30100,
+   "max": 45400
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 9800
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-37d",
+  "name": "Sector 37D",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12600,
+   "max": 17800
+  },
+  "rent_2bhk": {
+   "min": 20300,
+   "max": 28700
+  },
+  "rent_3bhk": {
+   "min": 30700,
+   "max": 47000
+  },
+  "buy_price_per_sqft": {
+   "min": 6400,
+   "max": 10100
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-37b",
+  "name": "Sector 37B",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11700,
+   "max": 17700
+  },
+  "rent_2bhk": {
+   "min": 20900,
+   "max": 28800
+  },
+  "rent_3bhk": {
+   "min": 33300,
+   "max": 49700
+  },
+  "buy_price_per_sqft": {
+   "min": 6600,
+   "max": 10200
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-36b",
+  "name": "Sector 36B",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11600,
+   "max": 18300
+  },
+  "rent_2bhk": {
+   "min": 19200,
+   "max": 30100
+  },
+  "rent_3bhk": {
+   "min": 33300,
+   "max": 46500
+  },
+  "buy_price_per_sqft": {
+   "min": 6600,
+   "max": 10100
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-34",
+  "name": "Sector 34",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12200,
+   "max": 17000
+  },
+  "rent_2bhk": {
+   "min": 20200,
+   "max": 30300
+  },
+  "rent_3bhk": {
+   "min": 33300,
+   "max": 46100
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 9800
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-37",
+  "name": "Sector 37",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11700,
+   "max": 18100
+  },
+  "rent_2bhk": {
+   "min": 21100,
+   "max": 30900
+  },
+  "rent_3bhk": {
+   "min": 30100,
+   "max": 47600
+  },
+  "buy_price_per_sqft": {
+   "min": 6600,
+   "max": 9800
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-37a",
+  "name": "Sector 37A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12700,
+   "max": 17800
+  },
+  "rent_2bhk": {
+   "min": 18900,
+   "max": 29800
+  },
+  "rent_3bhk": {
+   "min": 33000,
+   "max": 47700
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 9600
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-68",
+  "name": "Sector 68",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12600,
+   "max": 18200
+  },
+  "rent_2bhk": {
+   "min": 19800,
+   "max": 30400
+  },
+  "rent_3bhk": {
+   "min": 30200,
+   "max": 47800
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 10100
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-72",
+  "name": "Sector 72",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12200,
+   "max": 18400
+  },
+  "rent_2bhk": {
+   "min": 19100,
+   "max": 28900
+  },
+  "rent_3bhk": {
+   "min": 33100,
+   "max": 47100
+  },
+  "buy_price_per_sqft": {
+   "min": 7200,
+   "max": 9500
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-37c",
+  "name": "Sector 37C",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11600,
+   "max": 17700
+  },
+  "rent_2bhk": {
+   "min": 20500,
+   "max": 28400
+  },
+  "rent_3bhk": {
+   "min": 32200,
+   "max": 45300
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 9500
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-9b",
+  "name": "Sector 9B",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11900,
+   "max": 17700
+  },
+  "rent_2bhk": {
+   "min": 20200,
+   "max": 29200
+  },
+  "rent_3bhk": {
+   "min": 31900,
+   "max": 45400
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 9500
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-69",
+  "name": "Sector 69",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11700,
+   "max": 17700
+  },
+  "rent_2bhk": {
+   "min": 20800,
+   "max": 29700
+  },
+  "rent_3bhk": {
+   "min": 30200,
+   "max": 46200
+  },
+  "buy_price_per_sqft": {
+   "min": 7200,
+   "max": 9700
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-72a",
+  "name": "Sector 72A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11500,
+   "max": 18200
+  },
+  "rent_2bhk": {
+   "min": 19600,
+   "max": 28600
+  },
+  "rent_3bhk": {
+   "min": 33900,
+   "max": 48500
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 10000
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-48",
+  "name": "Sector 48",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12500,
+   "max": 17000
+  },
+  "rent_2bhk": {
+   "min": 19100,
+   "max": 31500
+  },
+  "rent_3bhk": {
+   "min": 33400,
+   "max": 46400
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 9900
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-36a",
+  "name": "Sector 36A",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11900,
+   "max": 17000
+  },
+  "rent_2bhk": {
+   "min": 19800,
+   "max": 28900
+  },
+  "rent_3bhk": {
+   "min": 32900,
+   "max": 46800
+  },
+  "buy_price_per_sqft": {
+   "min": 7100,
+   "max": 9700
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-38",
+  "name": "Sector 38",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12600,
+   "max": 17900
+  },
+  "rent_2bhk": {
+   "min": 19800,
+   "max": 29300
+  },
+  "rent_3bhk": {
+   "min": 30600,
+   "max": 48600
+  },
+  "buy_price_per_sqft": {
+   "min": 6800,
+   "max": 10300
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-49",
+  "name": "Sector 49",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16700,
+   "max": 24300
+  },
+  "rent_2bhk": {
+   "min": 30300,
+   "max": 44500
+  },
+  "rent_3bhk": {
+   "min": 49900,
+   "max": 74800
+  },
+  "buy_price_per_sqft": {
+   "min": 10500,
+   "max": 15700
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-65",
+  "name": "Sector 65",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16200,
+   "max": 26200
+  },
+  "rent_2bhk": {
+   "min": 30100,
+   "max": 47100
+  },
+  "rent_3bhk": {
+   "min": 47100,
+   "max": 68700
+  },
+  "buy_price_per_sqft": {
+   "min": 10700,
+   "max": 15400
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Extension Road, upscale"
+ },
+ {
+  "id": "sector-61",
+  "name": "Sector 61",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17600,
+   "max": 26100
+  },
+  "rent_2bhk": {
+   "min": 29000,
+   "max": 46000
+  },
+  "rent_3bhk": {
+   "min": 50200,
+   "max": 76000
+  },
+  "buy_price_per_sqft": {
+   "min": 11100,
+   "max": 14600
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Extension Road, upscale"
+ },
+ {
+  "id": "sector-67",
+  "name": "Sector 67",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16600,
+   "max": 24300
+  },
+  "rent_2bhk": {
+   "min": 30600,
+   "max": 47200
+  },
+  "rent_3bhk": {
+   "min": 46900,
+   "max": 68900
+  },
+  "buy_price_per_sqft": {
+   "min": 9900,
+   "max": 14700
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Extension Road, upscale"
+ },
+ {
+  "id": "sector-59",
+  "name": "Sector 59",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17500,
+   "max": 24700
+  },
+  "rent_2bhk": {
+   "min": 29200,
+   "max": 47100
+  },
+  "rent_3bhk": {
+   "min": 45900,
+   "max": 71800
+  },
+  "buy_price_per_sqft": {
+   "min": 10200,
+   "max": 15700
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Extension Road, upscale"
+ },
+ {
+  "id": "sector-66",
+  "name": "Sector 66",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16400,
+   "max": 24400
+  },
+  "rent_2bhk": {
+   "min": 31200,
+   "max": 44900
+  },
+  "rent_3bhk": {
+   "min": 48100,
+   "max": 68500
+  },
+  "buy_price_per_sqft": {
+   "min": 10000,
+   "max": 14300
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Extension Road, upscale"
+ },
+ {
+  "id": "sector-64",
+  "name": "Sector 64",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11400,
+   "max": 18000
+  },
+  "rent_2bhk": {
+   "min": 20800,
+   "max": 28300
+  },
+  "rent_3bhk": {
+   "min": 30700,
+   "max": 49600
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 10200
+  },
+  "data_confidence": "low",
+  "notes": "Sohna Road extension, corporate-affordable"
+ },
+ {
+  "id": "sector-63",
+  "name": "Sector 63",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17400,
+   "max": 23600
+  },
+  "rent_2bhk": {
+   "min": 30200,
+   "max": 42800
+  },
+  "rent_3bhk": {
+   "min": 48100,
+   "max": 73500
+  },
+  "buy_price_per_sqft": {
+   "min": 9900,
+   "max": 15500
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Extension Road, upscale"
+ },
+ {
+  "id": "sector-58",
+  "name": "Sector 58",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16300,
+   "max": 25700
+  },
+  "rent_2bhk": {
+   "min": 29200,
+   "max": 47000
+  },
+  "rent_3bhk": {
+   "min": 47900,
+   "max": 68800
+  },
+  "buy_price_per_sqft": {
+   "min": 10300,
+   "max": 14900
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Extension Road, upscale"
+ },
+ {
+  "id": "sector-60",
+  "name": "Sector 60",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16400,
+   "max": 25400
+  },
+  "rent_2bhk": {
+   "min": 31500,
+   "max": 47700
+  },
+  "rent_3bhk": {
+   "min": 50300,
+   "max": 75700
+  },
+  "buy_price_per_sqft": {
+   "min": 10600,
+   "max": 15400
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Extension Road, upscale"
+ },
+ {
+  "id": "sector-62",
+  "name": "Sector 62",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17100,
+   "max": 24500
+  },
+  "rent_2bhk": {
+   "min": 28800,
+   "max": 47300
+  },
+  "rent_3bhk": {
+   "min": 46100,
+   "max": 75900
+  },
+  "buy_price_per_sqft": {
+   "min": 10800,
+   "max": 14300
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Extension Road, upscale"
+ },
+ {
+  "id": "sector-13",
+  "name": "Sector 13",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11400,
+   "max": 19000
+  },
+  "rent_2bhk": {
+   "min": 20900,
+   "max": 28900
+  },
+  "rent_3bhk": {
+   "min": 30800,
+   "max": 50500
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 10000
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-41",
+  "name": "Sector 41",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17600,
+   "max": 26400
+  },
+  "rent_2bhk": {
+   "min": 31800,
+   "max": 46800
+  },
+  "rent_3bhk": {
+   "min": 48400,
+   "max": 71500
+  },
+  "buy_price_per_sqft": {
+   "min": 10000,
+   "max": 14400
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-32",
+  "name": "Sector 32",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12100,
+   "max": 18300
+  },
+  "rent_2bhk": {
+   "min": 19300,
+   "max": 29600
+  },
+  "rent_3bhk": {
+   "min": 33500,
+   "max": 48700
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 10300
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-39",
+  "name": "Sector 39",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 11300,
+   "max": 17900
+  },
+  "rent_2bhk": {
+   "min": 19700,
+   "max": 30000
+  },
+  "rent_3bhk": {
+   "min": 31000,
+   "max": 45900
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 9900
+  },
+  "data_confidence": "low",
+  "notes": "Old Gurgaon, established corporate-affordable"
+ },
+ {
+  "id": "sector-46",
+  "name": "Sector 46",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 16400,
+   "max": 26200
+  },
+  "rent_2bhk": {
+   "min": 30100,
+   "max": 43700
+  },
+  "rent_3bhk": {
+   "min": 49000,
+   "max": 69100
+  },
+  "buy_price_per_sqft": {
+   "min": 10900,
+   "max": 15500
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-44",
+  "name": "Sector 44",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17000,
+   "max": 26200
+  },
+  "rent_2bhk": {
+   "min": 29200,
+   "max": 46000
+  },
+  "rent_3bhk": {
+   "min": 45700,
+   "max": 76000
+  },
+  "buy_price_per_sqft": {
+   "min": 9900,
+   "max": 14800
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-52",
+  "name": "Sector 52",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 25600,
+   "max": 40500
+  },
+  "rent_2bhk": {
+   "min": 50400,
+   "max": 82600
+  },
+  "rent_3bhk": {
+   "min": 86100,
+   "max": 158600
+  },
+  "buy_price_per_sqft": {
+   "min": 16300,
+   "max": 30100
+  },
+  "data_confidence": "low",
+  "notes": "Golf Course Road corridor"
+ },
+ {
+  "id": "sector-50",
+  "name": "Sector 50",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17700,
+   "max": 25500
+  },
+  "rent_2bhk": {
+   "min": 29400,
+   "max": 43500
+  },
+  "rent_3bhk": {
+   "min": 48600,
+   "max": 74200
+  },
+  "buy_price_per_sqft": {
+   "min": 9900,
+   "max": 15000
+  },
+  "data_confidence": "low",
+  "notes": "South City / MG Road belt, established premium"
+ },
+ {
+  "id": "sector-88a",
+  "name": "Sector 88A",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8000,
+   "max": 12700
+  },
+  "rent_2bhk": {
+   "min": 14600,
+   "max": 20100
+  },
+  "rent_3bhk": {
+   "min": 21400,
+   "max": 31700
+  },
+  "buy_price_per_sqft": {
+   "min": 4900,
+   "max": 7500
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "sector-88b",
+  "name": "Sector 88B",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8200,
+   "max": 13600
+  },
+  "rent_2bhk": {
+   "min": 14500,
+   "max": 20400
+  },
+  "rent_3bhk": {
+   "min": 22600,
+   "max": 31100
+  },
+  "buy_price_per_sqft": {
+   "min": 4700,
+   "max": 6800
+  },
+  "data_confidence": "low",
+  "notes": "New Gurgaon, Southern Peripheral Road"
+ },
+ {
+  "id": "industrial-modern-township-manesar",
+  "name": "Industrial Modern Township Manesar",
+  "tier_rent": 5,
+  "tier_buy": 5,
+  "rent_1bhk": {
+   "min": 6100,
+   "max": 9400
+  },
+  "rent_2bhk": {
+   "min": 10300,
+   "max": 15100
+  },
+  "rent_3bhk": {
+   "min": 16900,
+   "max": 23100
+  },
+  "buy_price_per_sqft": {
+   "min": 2700,
+   "max": 4300
+  },
+  "data_confidence": "low",
+  "notes": "Industrial township, Manesar belt"
+ },
+ {
+  "id": "palam-vihar-extension",
+  "name": "Palam Vihar Extension",
+  "tier_rent": 3,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 11600,
+   "max": 18400
+  },
+  "rent_2bhk": {
+   "min": 21000,
+   "max": 29700
+  },
+  "rent_3bhk": {
+   "min": 32000,
+   "max": 45200
+  },
+  "buy_price_per_sqft": {
+   "min": 4700,
+   "max": 6800
+  },
+  "data_confidence": "low",
+  "notes": "Extension of established Palam Vihar"
+ },
+ {
+  "id": "iffco-chowk",
+  "name": "IFFCO Chowk",
+  "tier_rent": 2,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 16500,
+   "max": 24300
+  },
+  "rent_2bhk": {
+   "min": 31700,
+   "max": 44600
+  },
+  "rent_3bhk": {
+   "min": 50500,
+   "max": 69700
+  },
+  "buy_price_per_sqft": {
+   "min": 6700,
+   "max": 9300
+  },
+  "data_confidence": "low",
+  "notes": "Metro junction, mixed commercial-residential"
+ },
+ {
+  "id": "m3m-golf-estate",
+  "name": "M3M Golf Estate",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 25700,
+   "max": 41800
+  },
+  "rent_2bhk": {
+   "min": 51400,
+   "max": 86800
+  },
+  "rent_3bhk": {
+   "min": 92700,
+   "max": 169000
+  },
+  "buy_price_per_sqft": {
+   "min": 16200,
+   "max": 29000
+  },
+  "data_confidence": "low",
+  "notes": "Branded luxury project, Golf Course Extension Road"
+ },
+ {
+  "id": "south-dwarka",
+  "name": "South Dwarka",
+  "tier_rent": 4,
+  "tier_buy": 4,
+  "rent_1bhk": {
+   "min": 8300,
+   "max": 13500
+  },
+  "rent_2bhk": {
+   "min": 14200,
+   "max": 20400
+  },
+  "rent_3bhk": {
+   "min": 22900,
+   "max": 32400
+  },
+  "buy_price_per_sqft": {
+   "min": 4600,
+   "max": 6900
+  },
+  "data_confidence": "low",
+  "notes": "Dwarka Expressway adjacent, developing"
+ },
+ {
+  "id": "golf-course-road",
+  "name": "Golf Course Road",
+  "tier_rent": 1,
+  "tier_buy": 1,
+  "rent_1bhk": {
+   "min": 28000,
+   "max": 40000
+  },
+  "rent_2bhk": {
+   "min": 60000,
+   "max": 100000
+  },
+  "rent_3bhk": {
+   "min": 110000,
+   "max": 200000
+  },
+  "buy_price_per_sqft": {
+   "min": 20000,
+   "max": 32000
+  },
+  "data_confidence": "high",
+  "notes": "Premier corridor, high-rise luxury"
+ },
+ {
+  "id": "cyber-city",
+  "name": "Cyber City",
+  "tier_rent": 1,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 25000,
+   "max": 38000
+  },
+  "rent_2bhk": {
+   "min": 45000,
+   "max": 70000
+  },
+  "rent_3bhk": {
+   "min": 80000,
+   "max": 130000
+  },
+  "buy_price_per_sqft": {
+   "min": 14000,
+   "max": 19000
+  },
+  "data_confidence": "high",
+  "notes": "Commercial hub, high rental demand"
+ },
+ {
+  "id": "sushant-lok-1",
+  "name": "Sushant Lok 1",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 18000,
+   "max": 26000
+  },
+  "rent_2bhk": {
+   "min": 32000,
+   "max": 48000
+  },
+  "rent_3bhk": {
+   "min": 50000,
+   "max": 75000
+  },
+  "buy_price_per_sqft": {
+   "min": 10000,
+   "max": 14000
+  },
+  "data_confidence": "medium",
+  "notes": "Established, popular with young professionals"
+ },
+ {
+  "id": "south-city-1",
+  "name": "South City 1",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 19000,
+   "max": 27000
+  },
+  "rent_2bhk": {
+   "min": 33000,
+   "max": 47000
+  },
+  "rent_3bhk": {
+   "min": 52000,
+   "max": 78000
+  },
+  "buy_price_per_sqft": {
+   "min": 10500,
+   "max": 14500
+  },
+  "data_confidence": "medium",
+  "notes": "Mature, leafy, upscale residential"
+ },
+ {
+  "id": "udyog-vihar",
+  "name": "Udyog Vihar",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 13500,
+   "max": 19500
+  },
+  "rent_2bhk": {
+   "min": 23000,
+   "max": 33000
+  },
+  "rent_3bhk": {
+   "min": 36000,
+   "max": 51000
+  },
+  "buy_price_per_sqft": {
+   "min": 7200,
+   "max": 9800
+  },
+  "data_confidence": "medium",
+  "notes": "Industrial/commercial with residential demand"
+ },
+ {
+  "id": "sohna-road",
+  "name": "Sohna Road",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 12000,
+   "max": 18000
+  },
+  "rent_2bhk": {
+   "min": 20000,
+   "max": 30000
+  },
+  "rent_3bhk": {
+   "min": 32000,
+   "max": 48000
+  },
+  "buy_price_per_sqft": {
+   "min": 6500,
+   "max": 9000
+  },
+  "data_confidence": "medium",
+  "notes": "Corporate-affordable corridor, good metro access"
+ },
+ {
+  "id": "manesar",
+  "name": "Manesar",
+  "tier_rent": 5,
+  "tier_buy": 5,
+  "rent_1bhk": {
+   "min": 6000,
+   "max": 9000
+  },
+  "rent_2bhk": {
+   "min": 10000,
+   "max": 15000
+  },
+  "rent_3bhk": {
+   "min": 16000,
+   "max": 22000
+  },
+  "buy_price_per_sqft": {
+   "min": 2800,
+   "max": 4200
+  },
+  "data_confidence": "low",
+  "notes": "Industrial belt, lower density"
+ },
+ {
+  "id": "palam-vihar",
+  "name": "Palam Vihar",
+  "tier_rent": 3,
+  "tier_buy": 3,
+  "rent_1bhk": {
+   "min": 13000,
+   "max": 19000
+  },
+  "rent_2bhk": {
+   "min": 22000,
+   "max": 32000
+  },
+  "rent_3bhk": {
+   "min": 35000,
+   "max": 50000
+  },
+  "buy_price_per_sqft": {
+   "min": 7000,
+   "max": 9500
+  },
+  "data_confidence": "medium",
+  "notes": "Established, family-friendly"
+ },
+ {
+  "id": "golf-course-extension-road",
+  "name": "Golf Course Extension Road",
+  "tier_rent": 2,
+  "tier_buy": 2,
+  "rent_1bhk": {
+   "min": 17000,
+   "max": 24400
+  },
+  "rent_2bhk": {
+   "min": 28500,
+   "max": 46300
+  },
+  "rent_3bhk": {
+   "min": 45600,
+   "max": 76200
+  },
+  "buy_price_per_sqft": {
+   "min": 10500,
+   "max": 14200
+  },
+  "data_confidence": "low",
+  "notes": "Fast-growing premium corridor"
+ }
+]
